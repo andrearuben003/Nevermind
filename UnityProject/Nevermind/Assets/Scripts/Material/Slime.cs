@@ -40,23 +40,30 @@ namespace Nevermind.Material
 
         private void OnTriggerExit2D(Collider2D other)
         {
-            if (other.CompareTag(playerTag))
+            if (other.gameObject.activeInHierarchy) //This code is needed to fix a Unity bug
             {
-                PlayerControllersManager.Instance.ChangeControllerType(ControllerType.Default);
-                Vector2 exitDir = PlayerControllersManager.Instance.OmnidirectionalController.GetInputDir();
-                other.attachedRigidbody.AddForce(exitDir * pushOnExit, ForceMode2D.Impulse);
+                if (other.CompareTag(playerTag))
+                {
+                    if (other.gameObject.activeInHierarchy) 
+                    {
+                        PlayerControllersManager.Instance.ChangeControllerType(ControllerType.Default); 
+                        Vector2 exitDir = PlayerControllersManager.Instance.OmnidirectionalController.GetInputDir();
+                        other.attachedRigidbody.AddForce(exitDir * pushOnExit, ForceMode2D.Impulse);
 
-                if (other.gameObject.activeInHierarchy) //This part is needed to fix a unity bug
-                    other.transform.SetParent(null); 
-            }
+                        other.transform.SetParent(null);
+                    }
+                }
 
-            if (other.CompareTag(boxTag))
-            {
-                other.attachedRigidbody.gravityScale = 1f;
-                other.attachedRigidbody.linearDamping = 0f;
+                if (other.CompareTag(boxTag))
+                {
+                    if (other.gameObject.activeInHierarchy) 
+                    {
+                        other.attachedRigidbody.gravityScale = 1f;
+                        other.attachedRigidbody.linearDamping = 0f;
 
-                if (other.gameObject.activeInHierarchy) //This part is needed to fix a unity bug
-                    other.transform.SetParent(null); 
+                        other.transform.SetParent(null);
+                    }
+                }
             }
         }
     }
