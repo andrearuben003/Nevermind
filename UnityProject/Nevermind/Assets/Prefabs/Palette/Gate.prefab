@@ -92,7 +92,7 @@ GameObject:
   - component: {fileID: 3836151893291677195}
   - component: {fileID: 4025642205638455123}
   - component: {fileID: 861482559422779721}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Bars
   m_TagString: Untagged
   m_Icon: {fileID: 0}

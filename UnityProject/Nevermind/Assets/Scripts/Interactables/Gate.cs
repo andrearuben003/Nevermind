@@ -13,8 +13,12 @@ namespace Nevermind.Interactables
         [SerializeField]
         private Collider2D gateCollider;
 
+        private float initialLocalScaleY;
+
         private void Start()
         {
+            initialLocalScaleY = gatePivot.localScale.y;
+
             CloseGate();
         }
 
@@ -35,7 +39,7 @@ namespace Nevermind.Interactables
             gateCollider.enabled = true;
             
             StopAllCoroutines();
-            StartCoroutine(animateGate(1));
+            StartCoroutine(animateGate(initialLocalScaleY));
         }
 
         private IEnumerator animateGate(float finalScale)

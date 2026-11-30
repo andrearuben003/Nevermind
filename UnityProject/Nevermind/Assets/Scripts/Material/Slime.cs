@@ -1,6 +1,7 @@
 using System;
 using Nevermind.Player.Controller;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace Nevermind.Material 
 {
@@ -21,14 +22,20 @@ namespace Nevermind.Material
         private void OnTriggerEnter2D(Collider2D other)
         {
             if (other.CompareTag(playerTag))
+            {
                 PlayerControllersManager.Instance.ChangeControllerType(ControllerType.Omnidirectional);
+                other.transform.SetParent(transform);
+            }
 
             if (other.CompareTag(boxTag))
             {
                 other.attachedRigidbody.gravityScale = 0f;
                 other.attachedRigidbody.linearVelocityY = 0f;
                 other.attachedRigidbody.linearDamping = 5f;
+                other.transform.SetParent(transform);
             }
+
+            //Setting parenting is needed for slime+moving platform behaviour
         }
 
         private void OnTriggerExit2D(Collider2D other)
@@ -38,12 +45,18 @@ namespace Nevermind.Material
                 PlayerControllersManager.Instance.ChangeControllerType(ControllerType.Default);
                 Vector2 exitDir = PlayerControllersManager.Instance.OmnidirectionalController.GetInputDir();
                 other.attachedRigidbody.AddForce(exitDir * pushOnExit, ForceMode2D.Impulse);
+
+                if (other.gameObject.activeInHierarchy) //This part is needed to fix a unity bug
+                    other.transform.SetParent(null); 
             }
 
             if (other.CompareTag(boxTag))
             {
                 other.attachedRigidbody.gravityScale = 1f;
                 other.attachedRigidbody.linearDamping = 0f;
+
+                if (other.gameObject.activeInHierarchy) //This part is needed to fix a unity bug
+                    other.transform.SetParent(null); 
             }
         }
     }
