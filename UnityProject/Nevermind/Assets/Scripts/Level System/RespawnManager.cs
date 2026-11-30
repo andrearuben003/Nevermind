@@ -71,5 +71,11 @@ namespace Nevermind.LevelSystem
             Debug.Log($"Player recorded as: CamIndex: {recordedCameraIndex}, Position: {recordedPosition}, Memories: " +
                       $"[{recordedMemories.Select(m => m.ToString()).Aggregate("", (m1, m2) => m1 + ", " + m2)}]");
         }
+
+        public void DestroySelf()
+        {
+            Instance = null;
+            Destroy(gameObject);
+        }
     }
 }
