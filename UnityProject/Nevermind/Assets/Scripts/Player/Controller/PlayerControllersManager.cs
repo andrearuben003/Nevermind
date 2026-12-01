@@ -37,7 +37,7 @@ namespace Nevermind.Player.Controller
                 case ControllerType.Default:
                     PlatformerController.enabled = true;
                     OmnidirectionalController.enabled = false;
-                    input.SwitchCurrentActionMap("Base Controller");
+                    input.SwitchCurrentActionMap("Base Controller"); //TO-FIX
                     break;
                 case ControllerType.Omnidirectional:
                     PlatformerController.enabled = false;

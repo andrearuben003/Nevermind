@@ -38,6 +38,9 @@ namespace Nevermind.Player.Controller
         public void OnMovement(InputAction.CallbackContext context)
         {
             inputDir = context.ReadValue<Vector2>();
+
+            if(inputDir != Vector2.zero)
+                transform.localScale = new Vector3(inputDir.x > 0 ? 1 : -1, 1, 1);
         }
 
     }

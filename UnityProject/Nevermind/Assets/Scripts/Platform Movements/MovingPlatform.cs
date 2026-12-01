@@ -47,8 +47,8 @@ namespace Nevermind.PlatformMovements
             if (stopping) return;
             
             Vector2 current = transform.position;
-            Vector2 target = pathTargets[currentTargetIndex];
-            float step = speed * Time.fixedDeltaTime;
+            Vector2 target = getTarget();
+            float step = getStep();
             Vector2 next = Vector2.MoveTowards(current, target, step);
             Vector2 delta = next - current;
 
@@ -110,34 +110,23 @@ namespace Nevermind.PlatformMovements
                 riderEntities.Remove(other.collider.attachedRigidbody);
         }
 
-        /// This piece of codes expands the behaviour to a possible slime attached to the platform
-        private void OnTriggerStay2D(Collider2D other)
-        {
-            if (!other.gameObject.CompareTag("Player") && !other.gameObject.CompareTag("Box"))
-                return;
-
-            Debug.Log(other.name);
-
-            riderEntities.Add(other.attachedRigidbody);
-        }
-
         private void OnCollisionExit2D(Collision2D other)
         {
             if (!other.gameObject.CompareTag("Player") && !other.gameObject.CompareTag("Box") && !other.gameObject.CompareTag("Thought Bubble"))
                 return;
 
-                riderEntities.Remove(other.collider.attachedRigidbody);
+            riderEntities.Remove(other.collider.attachedRigidbody);
         }
 
-        /// This piece of codes expands the behaviour to a possible slime attached to the platform
-        private void OnTriggerExit2D(Collider2D other)
+        public Vector2 getTarget()
         {
-            if (!other.gameObject.CompareTag("Player") && !other.gameObject.CompareTag("Box"))
-                return;
-
-                riderEntities.Remove(other.attachedRigidbody);
+            return pathTargets[currentTargetIndex];
         }
 
+        public float getStep()
+        {
+            return speed * Time.fixedDeltaTime;
+        }
 
     }
 }
