@@ -9,11 +9,11 @@ namespace Nevermind.Gravity
             return ((Vector2)transform.position - point).normalized;
         }
 
-        protected override void OnTriggerStay2D(Collider2D other)
+        /*protected override void OnTriggerStay2D(Collider2D other)
         {
             base.OnTriggerStay2D(other);
             if (other.gameObject.TryGetComponent(out CharacterMovement movement))
                 movement.ExternalInfluences[GetInstanceID()] = GetGravityForce(other.transform.position).x;
-        }
+        }*/
     }
 }
