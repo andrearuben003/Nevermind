@@ -276,8 +276,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.UI.LevelLoader
   levels:
-  - {fileID: 102900000, guid: e0eb99635af43de4eaaf831e58b2d485, type: 3}
-  - {fileID: 0}
+  - {fileID: 102900000, guid: 6b6eaac3028ecc9419f3ffb91a2c597f, type: 3}
+  - {fileID: 102900000, guid: 9c70c12e82ab02344b4c283a5ec19f7e, type: 3}
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
