@@ -52,6 +52,8 @@ public class CharacterJump : MonoBehaviour
     /// If true, stops the component from altering the body's gravity scale.
     public bool LockGravity;
 
+    private CharacterMovement movement;
+
     void Start()
     {
         //Find the character's Rigidbody and ground detection and juice scripts
@@ -62,6 +64,8 @@ public class CharacterJump : MonoBehaviour
         defaultGravityScale = 1f;
 
         groundGravity = new Vector2(0, (-2 * jumpHeight) / (timeToJumpApex * timeToJumpApex));
+        
+        movement = GetComponent<CharacterMovement>();
     }
 
     void Update()
@@ -113,6 +117,15 @@ public class CharacterJump : MonoBehaviour
 
     private void FixedUpdate()
     {
+        
+        if (movement && movement.InHorizontalGravity)
+        {
+            desiredJump = false;
+            currentlyJumping = false;
+            jumpBufferCounter = 0f;
+            return;  
+        }
+        
         //Get velocity from Kit's Rigidbody 
         velocity = body.linearVelocity;
 

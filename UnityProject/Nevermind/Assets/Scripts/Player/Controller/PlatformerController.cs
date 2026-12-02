@@ -56,6 +56,7 @@ namespace Nevermind.Player.Controller {
             if (!movementLimiter.CanMove)
             {
                 movement.directionX = 0f;
+                movement.directionY = 0f;
             }
 
         }
@@ -90,6 +91,8 @@ namespace Nevermind.Player.Controller {
             //This function is called when one of the jump buttons (like space or the A button) is pressed.
             //When we press the jump button, tell the script that we desire a jump.
             //Also, use the started and canceled contexts to know if we're currently holding the button
+            if (movement.InHorizontalGravity) return;
+            
             if (movementLimiter.CanJump)
             {
                 if (context.started)
@@ -105,5 +108,14 @@ namespace Nevermind.Player.Controller {
             }
         }
         #endregion
+        
+        public void OnVerticalMovement(InputAction.CallbackContext context)
+        {
+            if (movementLimiter.CanMove)
+            {
+                movement.directionY = context.ReadValue<float>();
+            }
+        }
     }
+    
 }

@@ -39,6 +39,17 @@ public class CharacterMovement : MonoBehaviour
     [Header("Current State")]
     public bool onGround;
     public bool pressingKey;
+    
+    [Header("Horizontal Gravity Fields")]
+    [SerializeField, Range(0f, 100f)][Tooltip("Vertical acceleration in horizontal gravity fields")] public float fieldAcceleration = 52f;
+    [SerializeField, Range(0f, 100f)][Tooltip("Deceleration in fields")] public float fieldDeceleration = 30f;
+    [SerializeField, Range(0f, 100f)][Tooltip("Direction change velocity")] public float fieldTurnSpeed = 60f;
+    public float directionY;
+    
+    /// 0 = simple gravity.
+    /// +/- 1 = horizontal gravity +/- x.
+    public float HorizontalGravitySign { get; set; }
+    public bool InHorizontalGravity => HorizontalGravitySign != 0f;
 
     private MovementLimiter movementLimiter;
 
@@ -83,6 +94,12 @@ public class CharacterMovement : MonoBehaviour
 
         //Get the Rigidbody's current velocity
         velocity = body.linearVelocity;
+        
+        if (InHorizontalGravity)
+        {
+            RunAlongVerticalAxis();
+            return;
+        }
 
         //Calculate movement, depending on whether "Instant Movement" has been checked
         if (useAcceleration)
@@ -150,6 +167,25 @@ public class CharacterMovement : MonoBehaviour
     {
         body.AddForce(dir * bounceAmount, ForceMode2D.Impulse);
     }
+    
+    private void RunAlongVerticalAxis()
+    {
+        float input = directionY;
+        float target = input * Mathf.Max(maxSpeed - friction, 0f);
 
+        float change;
+        if (input != 0f)
+        {
+            bool turning = velocity.y != 0f && Mathf.Sign(input) != Mathf.Sign(velocity.y);
+            change = (turning ? fieldTurnSpeed : fieldAcceleration) * Time.fixedDeltaTime;
+        }
+        else
+        {
+            change = fieldDeceleration * Time.fixedDeltaTime;
+        }
+        
+        velocity.y = Mathf.MoveTowards(velocity.y, target, change);
+        body.linearVelocity = velocity;
+    }
     
 }
