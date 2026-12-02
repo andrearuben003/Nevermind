@@ -66,7 +66,7 @@ namespace Nevermind.Gravity
 
             if (inertiaDecayTime <= 0f)
             {
-                //Object get captured immediately
+                //Object gets captured immediately if inertia decay time is 0
                 Vector2 unityDown = Physics2D.gravity.normalized;
                 rb.linearVelocity -= unityDown * Vector2.Dot(rb.linearVelocity, unityDown);
             }
