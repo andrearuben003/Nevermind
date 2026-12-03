@@ -278,10 +278,10 @@ MonoBehaviour:
   levels:
   - {fileID: 102900000, guid: 6b6eaac3028ecc9419f3ffb91a2c597f, type: 3}
   - {fileID: 102900000, guid: 9c70c12e82ab02344b4c283a5ec19f7e, type: 3}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 102900000, guid: 9c70c12e82ab02344b4c283a5ec19f7e, type: 3}
+  - {fileID: 102900000, guid: eaccab1cbdd6b1a408d13ba622c33d7d, type: 3}
   - {fileID: 102900000, guid: 8b5a63b3b881b8938b3b0d7768d11be8, type: 3}
+  - {fileID: 102900000, guid: 3695a0783b1dc9745bc5bf66d2696f03, type: 3}
 --- !u!1 &131727040
 GameObject:
   m_ObjectHideFlags: 0
@@ -1130,7 +1130,7 @@ MonoBehaviour:
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 4
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -1421,7 +1421,7 @@ MonoBehaviour:
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 3
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -1974,7 +1974,7 @@ MonoBehaviour:
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 1
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -2525,7 +2525,7 @@ MonoBehaviour:
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
+          m_IntArgument: 2
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -3520,7 +3520,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -337.8, y: 18.9}
+  m_AnchoredPosition: {x: -337.80005, y: 18.900024}
   m_SizeDelta: {x: -736, y: -62.2}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1423356383

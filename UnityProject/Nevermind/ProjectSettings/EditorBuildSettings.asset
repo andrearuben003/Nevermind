@@ -9,11 +9,20 @@ EditorBuildSettings:
     path: Assets/Scenes/Main Menu.unity
     guid: 3739bbddee9505d4c8e31e0097d073fd
   - enabled: 1
-    path: Assets/Scenes/Levels/level0.unity
-    guid: e0eb99635af43de4eaaf831e58b2d485
+    path: Assets/Scenes/Levels/Level 0/level0_final.unity
+    guid: 6b6eaac3028ecc9419f3ffb91a2c597f
   - enabled: 1
-    path: Assets/Scenes/level5.unity
+    path: Assets/Scenes/Levels/Level 1/level1_v3.unity
+    guid: 9c70c12e82ab02344b4c283a5ec19f7e
+  - enabled: 1
+    path: Assets/Scenes/Levels/Level 3/SlimeV2.unity
+    guid: eaccab1cbdd6b1a408d13ba622c33d7d
+  - enabled: 1
+    path: Assets/Scenes/Levels/Level 5/level5.unity
     guid: 8b5a63b3b881b8938b3b0d7768d11be8
+  - enabled: 1
+    path: Assets/Scenes/Levels/Level 6/Level 6.unity
+    guid: 3695a0783b1dc9745bc5bf66d2696f03
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
