@@ -1,4 +1,7 @@
+#if UNITY_EDITOR
 using UnityEditor;
+#endif
+
 using UnityEngine;
 
 namespace Nevermind.LevelSystem
@@ -22,7 +25,8 @@ namespace Nevermind.LevelSystem
                 killable.Killed += spawn;
             }
         }
-        
+
+#if UNITY_EDITOR
         private void OnDrawGizmos()
         {
             GUIStyle style = new GUIStyle
@@ -35,5 +39,7 @@ namespace Nevermind.LevelSystem
             };
             Handles.Label(transform.position + Vector3.down * 0.5f, new GUIContent(Prefab ? Prefab.name : "EMPTY"), style);
         }
+#endif
     }
+
 }

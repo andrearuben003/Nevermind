@@ -1,5 +1,7 @@
 using Nevermind.LevelSystem;
+#if UNITY_EDITOR
 using UnityEditor;
+#endif
 using UnityEngine;
 
 namespace Nevermind.MemorySystem
@@ -34,6 +36,7 @@ namespace Nevermind.MemorySystem
             bubble.GetComponent<ThoughtBubble>().Initialize(memory, true);
         }
 
+#if UNITY_EDITOR
         private void OnDrawGizmos()
         {
             GUIStyle style = new GUIStyle
@@ -46,5 +49,6 @@ namespace Nevermind.MemorySystem
             };
             Handles.Label(transform.position + Vector3.down * 0.5f, new GUIContent(memory.ToString()), style);
         }
+#endif
     }
 }
