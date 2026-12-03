@@ -107,10 +107,10 @@ MonoBehaviour:
     instantiationMode: 1
   - dependency: {fileID: 2800000, guid: 5b1edfa57f5894944b67c92938645ec5, type: 3}
     instantiationMode: 1
-  - dependency: {fileID: 2800000, guid: b670ab75dde984907b8570040daa08c5, type: 3}
-    instantiationMode: 1
   - dependency: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
     instantiationMode: 1
+  - dependency: {fileID: 2800000, guid: 1dc8dde15bb1ed24e8ef676bed00e964, type: 3}
+    instantiationMode: 0
   - dependency: {fileID: 7400000, guid: 353c9ef1dd7407e448c37a55705514fb, type: 2}
     instantiationMode: 1
   - dependency: {fileID: -944628639613478452, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
