@@ -12,6 +12,8 @@ namespace Nevermind.Interactables
         private Vector2 carryOffset;
         [SerializeField, Min(0)]
         private float throwForce = 2f;
+        [SerializeField]
+        private Vector2 throwDirection = new Vector2(0.25f, 5f);
         
         private Rigidbody2D rb;
         private TargetJoint2D joint;
@@ -75,7 +77,7 @@ namespace Nevermind.Interactables
             if (overlapCount > 0) return;
             
             IsGrabbed = false;
-            rb.linearVelocity = Vector2.right * (playerTransform.localScale.x * throwForce);
+            rb.linearVelocity = new Vector2(throwDirection.x * playerTransform.localScale.x, throwDirection.y) * throwForce;
         }
         public override void InteractHoldEnd() {}
 

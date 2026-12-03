@@ -7979,7 +7979,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c278c3e70558b904bb04a42b79627427, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.GlobalInputMapEnabler
-  menuModeContainer: {fileID: 0}
+  menuModeContainer: {fileID: 11400000, guid: c931da498e31521458d414dda172ebd0, type: 2}
 --- !u!114 &1103834508
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8188,6 +8188,10 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: 7227bf5b-91e9-4330-b6e3-69b7827552c2
     m_ActionName: 'Global/Reload[/Keyboard/r]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 9f4f3707-197f-4f56-8a5d-944328783947
+    m_ActionName: 'Global/Interact[/Keyboard/f]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Base Controller
