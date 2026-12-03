@@ -24348,11 +24348,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2748121743132405048, guid: 6698fc16b39912748b5df185da5b5ca1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9.05
+      value: 9.33
       objectReference: {fileID: 0}
     - target: {fileID: 2748121743132405048, guid: 6698fc16b39912748b5df185da5b5ca1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.15
+      value: 1.06
       objectReference: {fileID: 0}
     - target: {fileID: 2748121743132405048, guid: 6698fc16b39912748b5df185da5b5ca1, type: 3}
       propertyPath: m_LocalPosition.z
@@ -27970,6 +27970,10 @@ CompositeCollider2D:
       - X: 2640000000
         Y: 100000000
       - X: 2640000000
+        Y: 130000000
+      - X: 2649999872
+        Y: 130000000
+      - X: 2649999872
         Y: 150000000
       - X: 2630000128
         Y: 150000000
@@ -28059,7 +28063,9 @@ CompositeCollider2D:
       - {x: 263.00003, y: 8}
       - {x: 263.00003, y: 10}
       - {x: 264, y: 10}
-      - {x: 264, y: 15}
+      - {x: 264, y: 13}
+      - {x: 265, y: 13}
+      - {x: 265, y: 15}
       - {x: 263.00003, y: 15}
       - {x: 263.00003, y: 16}
       - {x: 262, y: 16}
@@ -28929,6 +28935,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: 264, y: 13, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 58
+      m_TileMatrixIndex: 2
+      m_TileColorIndex: 3
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: 252, y: 14, z: 0}
     second:
       serializedVersion: 2
@@ -28989,6 +29005,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: 264, y: 14, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 58
+      m_TileMatrixIndex: 2
+      m_TileColorIndex: 3
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: 254, y: 15, z: 0}
     second:
       serializedVersion: 2
@@ -29021,7 +29047,7 @@ Tilemap:
     m_Data: {fileID: 0}
   - m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 78
+  - m_RefCount: 80
     m_Data: {fileID: 11400000, guid: f602392da7ec9ea4c9182657333c05ad, type: 2}
   m_TileSpriteArray:
   - m_RefCount: 0
@@ -29140,7 +29166,7 @@ Tilemap:
     m_Data: {fileID: 0}
   - m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 78
+  - m_RefCount: 80
     m_Data: {fileID: 21300000, guid: 8570ef37f27110f418a43f18167ba1ee, type: 3}
   m_TileMatrixArray:
   - m_RefCount: 0
@@ -29179,7 +29205,7 @@ Tilemap:
       e31: 0
       e32: 6.71e-43
       e33: 6.68e-43
-  - m_RefCount: 78
+  - m_RefCount: 80
     m_Data:
       e00: 1
       e01: 0
@@ -29204,7 +29230,7 @@ Tilemap:
     m_Data: {r: 4.5e-44, g: 4.5e-44, b: 4.5e-44, a: 4.5e-44}
   - m_RefCount: 0
     m_Data: {r: NaN, g: NaN, b: NaN, a: NaN}
-  - m_RefCount: 78
+  - m_RefCount: 80
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray:
   - m_RefCount: 0
@@ -29214,7 +29240,7 @@ Tilemap:
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Origin: {x: -18, y: -16, z: 0}
-  m_Size: {x: 282, y: 33, z: 1}
+  m_Size: {x: 283, y: 33, z: 1}
   m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
   m_TileOrientation: 0
   m_TileOrientationMatrix:
@@ -35390,22 +35416,6 @@ MonoBehaviour:
     m_ActionName: 'OmnidirectionalController/Movement[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d,/Keyboard/upArrow,/Keyboard/downArrow,/Keyboard/leftArrow,/Keyboard/rightArrow]'
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1295499353}
-        m_TargetAssemblyTypeName: Nevermind.Player.PlayerInteraction, Assembly-CSharp
-        m_MethodName: TryInteract
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-    m_ActionId: ddbfaf8a-c7b0-4446-bf52-85eee754a26c
-    m_ActionName: 'BaseController/Grab[/Keyboard/z]'
-  - m_PersistentCalls:
-      m_Calls:
       - m_Target: {fileID: 539898061}
         m_TargetAssemblyTypeName: Nevermind.UI.MemoryMenu, Assembly-CSharp
         m_MethodName: Toggle
@@ -35520,6 +35530,26 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: 7227bf5b-91e9-4330-b6e3-69b7827552c2
     m_ActionName: 'Global/Reload[/Keyboard/r]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1295499353}
+        m_TargetAssemblyTypeName: Nevermind.Player.PlayerInteraction, Assembly-CSharp
+        m_MethodName: TryInteract
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 9f4f3707-197f-4f56-8a5d-944328783947
+    m_ActionName: 'Global/Interact[/Keyboard/f]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 86ec1a51-35ae-4c5a-a260-c5b4404462aa
+    m_ActionName: 'Base Controller/VerticalMovement[/Keyboard/s,/Keyboard/w,/Keyboard/downArrow,/Keyboard/upArrow]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Base Controller
