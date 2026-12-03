@@ -11,10 +11,11 @@ namespace Nevermind.UI
         
         public void LoadLevel(int level)
         {
-            Debug.Log("Loading: " + levelNames[level]);
-            SceneManager.LoadScene(levelNames[level]);
+            //Debug.Log("Loading: " + levelNames[level]);
+            SceneManager.LoadScene(level);
         }
         
+        //TODO: it's broken
         #if UNITY_EDITOR
         [SerializeField]
         private SceneAsset[] levels;

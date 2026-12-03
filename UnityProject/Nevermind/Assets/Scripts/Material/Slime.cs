@@ -30,7 +30,7 @@ namespace Nevermind.Material
             if (other.CompareTag(boxTag))
             {
                 other.attachedRigidbody.gravityScale = 0f;
-                other.attachedRigidbody.linearVelocityY = 0f;
+                other.attachedRigidbody.linearVelocity = Vector2.zero;
                 other.attachedRigidbody.linearDamping = 5f;
                 other.transform.SetParent(transform);
             }

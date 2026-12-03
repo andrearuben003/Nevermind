@@ -12,13 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fb4af54d2aae4f9795a7c328f317d408, type: 3}
   m_Name: Memory Graphics Settings
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.UI.MemoryGraphicsSettingsSO
-  typeColors:
-  - Item1: 2
-    Item2: {r: 1, g: 1, b: 0, a: 1}
-  - Item1: 1
-    Item2: {r: 0, g: 0.6, b: 1, a: 1}
-  - Item1: 0
-    Item2: {r: 1, g: 0, b: 0.4, a: 1}
   memoryIcons:
   - Item1: 0
     Item2: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}

@@ -12,13 +12,23 @@ namespace Nevermind.UI
         private List<SerTuple<Memory, Sprite>> memoryIcons = new ();
         
         public readonly Dictionary<Memory, Sprite> MemoryIcons = new Dictionary<Memory, Sprite>();
+        
 
-        private void OnValidate()
+        private void OnEnable()
         {
             MemoryIcons.Clear();
             foreach (var memoryIcon in memoryIcons)
                 MemoryIcons.Add(memoryIcon.Item1, memoryIcon.Item2);
         }
+
+        /*
+        //This won't work on build mode :(
+        private void OnValidate()
+        {
+            MemoryIcons.Clear();
+            foreach (var memoryIcon in memoryIcons)
+                MemoryIcons.Add(memoryIcon.Item1, memoryIcon.Item2);
+        }*/
 
         [Serializable]
         private class SerTuple<T1, T2>

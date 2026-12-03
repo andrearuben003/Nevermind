@@ -12458,7 +12458,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c278c3e70558b904bb04a42b79627427, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.GlobalInputMapEnabler
-  menuModeContainer: {fileID: 0}
+  menuModeContainer: {fileID: 11400000, guid: c931da498e31521458d414dda172ebd0, type: 2}
 --- !u!114 &1103834508
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12535,22 +12535,6 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: 5dc41093-c527-41c6-aba7-3b193e4aa5a5
     m_ActionName: 'OmnidirectionalController/Movement[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d,/Keyboard/upArrow,/Keyboard/downArrow,/Keyboard/leftArrow,/Keyboard/rightArrow]'
-  - m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1025292514}
-        m_TargetAssemblyTypeName: Nevermind.Player.PlayerInteraction, Assembly-CSharp
-        m_MethodName: TryInteract
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-    m_ActionId: ddbfaf8a-c7b0-4446-bf52-85eee754a26c
-    m_ActionName: 'BaseController/Grab[/Keyboard/z]'
   - m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1729233588}
@@ -12668,7 +12652,19 @@ MonoBehaviour:
     m_ActionId: 7227bf5b-91e9-4330-b6e3-69b7827552c2
     m_ActionName: 'Global/Reload[/Keyboard/r]'
   - m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1025292514}
+        m_TargetAssemblyTypeName: Nevermind.Player.PlayerInteraction, Assembly-CSharp
+        m_MethodName: TryInteract
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
     m_ActionId: 9f4f3707-197f-4f56-8a5d-944328783947
     m_ActionName: 'Global/Interact[/Keyboard/f]'
   - m_PersistentCalls:
@@ -13390,11 +13386,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2238501270171639480, guid: 8b567595447b81043bdaf8ca16951fbd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 127
+      value: 125.07
       objectReference: {fileID: 0}
     - target: {fileID: 2238501270171639480, guid: 8b567595447b81043bdaf8ca16951fbd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.63
+      value: 2.82
       objectReference: {fileID: 0}
     - target: {fileID: 2238501270171639480, guid: 8b567595447b81043bdaf8ca16951fbd, type: 3}
       propertyPath: m_LocalPosition.z
@@ -14625,11 +14621,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2748121743132405048, guid: 6698fc16b39912748b5df185da5b5ca1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.8
+      value: 0.86
       objectReference: {fileID: 0}
     - target: {fileID: 2748121743132405048, guid: 6698fc16b39912748b5df185da5b5ca1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.6
+      value: -0.94
       objectReference: {fileID: 0}
     - target: {fileID: 2748121743132405048, guid: 6698fc16b39912748b5df185da5b5ca1, type: 3}
       propertyPath: m_LocalPosition.z

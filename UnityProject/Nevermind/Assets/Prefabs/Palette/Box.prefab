@@ -193,6 +193,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.Interactables.Grabbable
   carryOffset: {x: 1.5, y: 1.2}
   throwForce: 10
+  throwDirection: {x: 0.5, y: 1}
 --- !u!114 &1082745481477291200
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -217,6 +218,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7cd0f2c8f18a4c4aab87ead5d2f40ffc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.Gravity.GravityReceiver
+  inertiaDecayTime: 0.25
+  terminalSpeed: 20
 --- !u!1 &7961630474587915875
 GameObject:
   m_ObjectHideFlags: 0
