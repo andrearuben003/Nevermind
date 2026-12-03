@@ -11,7 +11,7 @@ namespace Nevermind.Interactables
         
         public virtual void Interact() {}
         public virtual void InteractHoldStart() => Interact();
-        public virtual void InteractHoldEnd() => Interact();
+        public virtual void InteractHoldEnd() {}
 
         public virtual void Select() => Selected?.Invoke();
         public virtual void Deselect() => Deselected?.Invoke();

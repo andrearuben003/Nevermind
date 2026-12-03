@@ -18,8 +18,8 @@ namespace Nevermind.Testing
 
         private void Update()
         {
-            if (Input.GetKeyDown(KeyCode.M))
-                menu.Toggle();
+           // if (Input.GetKeyDown(KeyCode.M))
+           //     menu.Toggle();
 
             if (verticalInput)
             {

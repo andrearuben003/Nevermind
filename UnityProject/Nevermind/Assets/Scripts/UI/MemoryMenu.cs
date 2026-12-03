@@ -41,8 +41,10 @@ namespace Nevermind.UI
         
         private Dictionary<Memory, GameObject> menuEntries = new();
 
-        public void Toggle()
+        public void Toggle(InputAction.CallbackContext context)
         {
+            if (!context.started) return;
+            
             foreach (Transform child in transform)
                 child.gameObject.SetActive(!child.gameObject.activeSelf);
         }
