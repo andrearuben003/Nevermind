@@ -8797,7 +8797,7 @@ PrefabInstance:
     - target: {fileID: 3313356356325395864, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: Prefab
       value: 
-      objectReference: {fileID: 7704980309683930774, guid: fcc4e11dfaac5f248bc8b7180152fdc4, type: 3}
+      objectReference: {fileID: 7704980309683930774, guid: 23231b357ab22214ea5dbea6cb5ef7b4, type: 3}
     - target: {fileID: 3608696120236783947, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: m_Name
       value: Object Spawner
@@ -13843,6 +13843,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1448639626}
     m_Modifications:
+    - target: {fileID: 1110498055840438490, guid: fcc4e11dfaac5f248bc8b7180152fdc4, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5628273081902026944, guid: fcc4e11dfaac5f248bc8b7180152fdc4, type: 3}
+      propertyPath: Interactable
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 7704980309683930774, guid: fcc4e11dfaac5f248bc8b7180152fdc4, type: 3}
       propertyPath: m_Name
       value: Box
@@ -13903,7 +13911,8 @@ PrefabInstance:
       propertyPath: m_LocalPosition.x
       value: -0.0473
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1110498055840438490, guid: fcc4e11dfaac5f248bc8b7180152fdc4, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
