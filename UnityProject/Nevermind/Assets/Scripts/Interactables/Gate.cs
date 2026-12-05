@@ -39,7 +39,9 @@ namespace Nevermind.Interactables
             gateCollider.enabled = true;
             
             StopAllCoroutines();
-            StartCoroutine(animateGate(initialLocalScaleY)); //Bug quando muori
+
+            if(gameObject.activeInHierarchy) // Trying to solve a bug
+                StartCoroutine(animateGate(initialLocalScaleY)); 
         }
 
         private IEnumerator animateGate(float finalScale)

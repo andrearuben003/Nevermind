@@ -9,7 +9,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2559044161210033913}
-  - component: {fileID: 5628273081902026944}
   m_Layer: 10
   m_Name: Graphics
   m_TagString: Untagged
@@ -33,21 +32,6 @@ Transform:
   - {fileID: 9011739122718527566}
   m_Father: {fileID: 7965153529086502016}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &5628273081902026944
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6405524728176388191}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14878232bd0e178429dcdd415225bafb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.Interactables.InteractableGraphics
-  Interactable: {fileID: 0}
-  objectSprites:
-  - {fileID: 7493206987517883727}
 --- !u!1 &7704980309683930774
 GameObject:
   m_ObjectHideFlags: 0
