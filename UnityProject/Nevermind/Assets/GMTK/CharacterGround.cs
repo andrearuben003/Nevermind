@@ -1,4 +1,5 @@
 using Nevermind.Interactables;
+using Nevermind.PlatformSurfaces;
 using UnityEngine;
 
 //This script is used by both movement and jump to detect when the character is touching the ground
@@ -13,15 +14,15 @@ public class CharacterGround : MonoBehaviour
 
         [Header("Layer Masks")]
         [SerializeField][Tooltip("Which layers are read as the ground")] public LayerMask groundLayer;
- 
 
-        private void Update()
+
+    private void Update()
         {
             //Determine if the player is stood on objects on the ground layer, using a pair of raycasts
             RaycastHit2D hit1 = Physics2D.Raycast(transform.position + colliderOffset, Vector2.down, groundLength, groundLayer);
             RaycastHit2D hit2 = Physics2D.Raycast(transform.position - colliderOffset, Vector2.down, groundLength, groundLayer);
 
-            onGround = hit1 || hit2;
+            onGround = (hit1 || hit2);
 
             //This part of the code is needed to solve infinite box jump bug!!!
             //The player cannot jump on grabbed object

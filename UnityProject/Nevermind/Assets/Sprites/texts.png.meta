@@ -117,6 +117,19 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -151,7 +164,7 @@ TextureImporter:
         width: 400
         height: 82
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -160,6 +173,292 @@ TextureImporter:
       bones: []
       spriteID: 5bdc49961782532419c8215abfb69373
       internalID: -1035143950857452663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: texts_2
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 662
+        width: 234
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4512ea97527b01042bc354653afffc02
+      internalID: 730603280679375990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: texts_3
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 559
+        width: 331
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62ca4ef3c38a14543a40489fc8f66c25
+      internalID: 6381810313360354381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: texts_4
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 468
+        width: 473
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 783ba0ab2f5f6794d982a8611fd3488d
+      internalID: 8538603994666389021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: texts_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 367
+        width: 395
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c44f0ca5bfe0dd4fa515b3f8e607d02
+      internalID: 3867517442098813646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: texts_6
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 848
+        width: 133
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1a6a082f6247e041976a8fbfbe4cb85
+      internalID: 8091622408865112417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: texts_7
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 235
+        width: 508
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 055766ab388ddd2468628ff06f26dde8
+      internalID: -3845344137881022108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: texts_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 132
+        width: 389
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f51e1041683a234f8f1e81d8b9544f3
+      internalID: 1378967345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: texts_9
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 32
+        width: 465
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 681ef130742a73441a8ecf2a08f1f579
+      internalID: 604785988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: texts_10
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 180
+        width: 476
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39d5eca187908f047a33d7ef75d7d810
+      internalID: 963160387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: texts_11
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 250
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb0b63e17209625448f743f89bf1756e
+      internalID: 1158463801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: texts_12
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 254
+        width: 53
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba8b89c501764624abb02761569be5d6
+      internalID: 1781913744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: texts_13
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 35
+        width: 407
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2130db36250c88942801b1d379e5ee5b
+      internalID: -216165499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: texts_14
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 658
+        width: 174
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fee7415ecb026814ca9975bb4c60c891
+      internalID: -1507343369
       vertices: []
       indices: 
       edges: []
@@ -180,12 +479,19 @@ TextureImporter:
     nameFileIdTable:
       texts_0: 2125949696445395195
       texts_1: -1035143950857452663
+      texts_10: 963160387
+      texts_11: 1158463801
+      texts_12: 1781913744
+      texts_13: -216165499
+      texts_14: -1507343369
       texts_2: 730603280679375990
       texts_3: 6381810313360354381
       texts_4: 8538603994666389021
       texts_5: 3867517442098813646
       texts_6: 8091622408865112417
       texts_7: -3845344137881022108
+      texts_8: 1378967345
+      texts_9: 604785988
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
