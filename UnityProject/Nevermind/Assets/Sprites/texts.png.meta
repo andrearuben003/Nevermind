@@ -507,6 +507,50 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: texts_17
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 564
+        width: 324
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba6e2f5f4430bb844bad672d93724640
+      internalID: 943924006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: texts_18
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 467
+        width: 406
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e66a624f3c0f01f46982f52435835be3
+      internalID: -26096312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -530,6 +574,8 @@ TextureImporter:
       texts_14: -1507343369
       texts_15: 452735660
       texts_16: -1822452845
+      texts_17: 943924006
+      texts_18: -26096312
       texts_2: 730603280679375990
       texts_3: 6381810313360354381
       texts_4: 8538603994666389021
