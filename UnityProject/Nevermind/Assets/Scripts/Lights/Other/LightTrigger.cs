@@ -1,19 +1,21 @@
-using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.Serialization;
+using UnityEngine.Events;
 
 namespace Nevermind.Lights
 {
     [SelectionBase]
     [RequireComponent(typeof(Collider2D))]
-    public class LightTrigger : LightTriggerTarget, 
+    public class LightTrigger : MonoBehaviour, 
         ISolidLightTrigger, IToxicLightTrigger, IDefaultLightTrigger
     {
         [SerializeField, Tooltip("Trigger sprite")]
         private SpriteRenderer triggerSprite;
-
-        [SerializeField] private List<LightTriggerTarget> targets = new();
-
+        
+        [SerializeField]
+        private UnityEvent OnHit;
+        [SerializeField]
+        private UnityEvent OnUnhit;
+        
         private bool _hit = false;
         private bool _lastHit = false;
         
@@ -21,16 +23,10 @@ namespace Nevermind.Lights
         {
             triggerSprite.color = _hit ? Color.green : Color.red;
             
-            // Note that FixedUpdate is always called in the interfaces before it called here,
-            // so this should hold
-            foreach (LightTriggerTarget target in targets)
-                target.OnLightTriggerHit();
-            foreach (LightTriggerTarget target in targets)
-                if (!_lastHit && _hit)
-                    target.OnLightTriggerJustHit();
-            foreach (LightTriggerTarget target in targets)
-                if (_lastHit && !_hit)
-                    target.OnLightTriggerJustStoppedBeingHit();
+            if (!_lastHit && _hit)
+                OnHit?.Invoke();
+            else if (_lastHit && !_hit)
+                OnUnhit?.Invoke();
             
             _lastHit = _hit;
             _hit = false;
