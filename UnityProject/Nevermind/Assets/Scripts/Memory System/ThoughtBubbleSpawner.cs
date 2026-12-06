@@ -31,7 +31,9 @@ namespace Nevermind.MemorySystem
         
         protected override void spawn()
         {
-            GameObject bubble = Instantiate(Prefab, transform.position, Quaternion.identity);
+            if (transform.childCount > 0) return;
+            
+            GameObject bubble = Instantiate(Prefab, transform);
             bubble.transform.parent = transform;
             bubble.GetComponent<ThoughtBubble>().Initialize(memory, true);
         }
