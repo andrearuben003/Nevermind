@@ -65,6 +65,16 @@
                     "interactions": "Hold(duration=0.2),Tap",
                     "initialStateCheck": false,
                     "priority": 0
+                },
+                {
+                    "name": "OpenMainMenu",
+                    "type": "Button",
+                    "id": "7af2d745-ee7d-4cb2-8fc0-cc511a009392",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -153,6 +163,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "Interact",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b0518917-3a94-4843-84f2-bf14ce1bb3a7",
+                    "path": "<Keyboard>/escape",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "OpenMainMenu",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

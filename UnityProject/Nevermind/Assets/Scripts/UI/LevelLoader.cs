@@ -15,7 +15,7 @@ namespace Nevermind.UI
             SceneManager.LoadScene(level);
         }
         
-        //TODO: it's broken
+        //TODO: don't work in the build
         #if UNITY_EDITOR
         [SerializeField]
         private SceneAsset[] levels;
