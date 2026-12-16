@@ -10947,7 +10947,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.PlatformSurfaces.RubberSurface
   bounceSpeed: 10
+  bounceGravity: 5
   playerMultiplier: 4
+  holdJumpMultiplier: 6
 --- !u!114 &895871485
 MonoBehaviour:
   m_ObjectHideFlags: 0

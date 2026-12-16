@@ -11,6 +11,7 @@ TagManager:
   - Thought Bubble
   - Gravity
   - Wall
+  - Rubber
   layers:
   - Default
   - TransparentFX
@@ -24,7 +25,7 @@ TagManager:
   - Slime
   - Interactable
   - Destroiable
-  - 
+  - Rubber
   - 
   - 
   - 

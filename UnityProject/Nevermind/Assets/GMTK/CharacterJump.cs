@@ -51,6 +51,9 @@ public class CharacterJump : MonoBehaviour
 
     /// If true, stops the component from altering the body's gravity scale.
     public bool LockGravity;
+    /// If true, stops the component from altering the body's gravity scale.
+    /// Is set to false once the player touches the ground.
+    public bool LockGravityUntilGrounded;
 
     private CharacterMovement movement;
 
@@ -74,7 +77,9 @@ public class CharacterJump : MonoBehaviour
 
         //Check if we're on ground, using Kit's Ground script
         onGround = ground.GetOnGround();
-
+        if (onGround)
+            LockGravityUntilGrounded = false;
+        
         //Jump buffer allows us to queue up a jump, which will play when we next hit the ground
         if (jumpBuffer > 0)
         {
@@ -111,7 +116,7 @@ public class CharacterJump : MonoBehaviour
         //Determine the character's gravity scale, using the stats provided. Multiply it by a gravMultiplier, used later
         
         // ( Ground Gravity ) * ( Gravity Multiplier).
-        if (!LockGravity)
+        if (!LockGravity && !LockGravityUntilGrounded)
             body.gravityScale = (groundGravity.y / Physics2D.gravity.y) * gravMultiplier;
     }
 
@@ -193,6 +198,7 @@ public class CharacterJump : MonoBehaviour
                 gravMultiplier = downwardMovementMultiplier;
             }
 
+            currentlyJumping = false;
         }
         //Else not moving vertically at all
         else
@@ -213,7 +219,7 @@ public class CharacterJump : MonoBehaviour
     private void DoAJump()
     {
         //Create the jump, provided we are on the ground, in coyote time, or have a double jump available
-        if (onGround  || (coyoteTimeCounter > 0.03f && coyoteTimeCounter < coyoteTime) || canJumpAgain)
+        if (onGround || (coyoteTimeCounter > 0.03f && coyoteTimeCounter < coyoteTime) || canJumpAgain)
         {
             desiredJump = false;
             jumpBufferCounter = 0;

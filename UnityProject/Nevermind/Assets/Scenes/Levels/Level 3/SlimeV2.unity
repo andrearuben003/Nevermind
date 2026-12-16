@@ -17407,7 +17407,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.PlatformSurfaces.RubberSurface
   bounceSpeed: 15
-  playerMultiplier: 3.5
+  bounceGravity: 5
+  playerMultiplier: 4
+  holdJumpMultiplier: 6
 --- !u!114 &895871485
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19199,7 +19201,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomCamera: {fileID: 2111006577}
-  autoCollectBodies: 1
+  autoCollectBodies: 0
   controlledBodies: []
   controlledComponents:
   - {fileID: 1832823993}

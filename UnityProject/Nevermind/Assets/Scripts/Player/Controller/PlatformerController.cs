@@ -49,6 +49,7 @@ namespace Nevermind.Player.Controller {
             ground.groundLength = config.groundLength;
             ground.colliderOffset = config.colliderOffset;
             ground.groundLayer = config.groundLayer;
+            ground.nonGroundLayer = config.noJumpLayer;
         }
 
         private void Update()

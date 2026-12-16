@@ -36,6 +36,9 @@ MonoBehaviour:
   groundLayer:
     serializedVersion: 2
     m_Bits: 3136
+  noJumpLayer:
+    serializedVersion: 2
+    m_Bits: 4096
   grabRange: 1.5
   grabLayer:
     serializedVersion: 2
