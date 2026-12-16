@@ -7,7 +7,7 @@ namespace Nevermind.LevelSystem
     [SelectionBase, RequireComponent(typeof(Collider2D))]
     public class LevelGoal : MonoBehaviour
     {
-        private const string MenuSceneName = "Main Menu";
+        // private const string MenuSceneName = "Main Menu";
         
         private TagHandle playerTag;
 
@@ -22,7 +22,7 @@ namespace Nevermind.LevelSystem
             
             RespawnManager.Instance.DestroySelf();
             
-            SceneManager.LoadScene(MenuSceneName);
+            SceneManager.LoadScene(6);
         }
     }
 }
