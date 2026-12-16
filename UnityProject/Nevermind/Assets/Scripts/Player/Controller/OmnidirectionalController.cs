@@ -39,7 +39,7 @@ namespace Nevermind.Player.Controller
         {
             inputDir = context.ReadValue<Vector2>();
 
-            if(inputDir != Vector2.zero)
+            if (inputDir.x != 0)
                 transform.localScale = new Vector3(inputDir.x > 0 ? 1 : -1, 1, 1);
         }
 

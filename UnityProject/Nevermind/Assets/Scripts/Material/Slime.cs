@@ -12,11 +12,13 @@ namespace Nevermind.Material
 
         private TagHandle playerTag;
         private TagHandle boxTag;
+        private TagHandle bubbleTag;
 
         private void Awake()
         {
             playerTag = TagHandle.GetExistingTag("Player");
             boxTag = TagHandle.GetExistingTag("Box");
+            bubbleTag = TagHandle.GetExistingTag("Thought Bubble");
         }
 
         private void OnTriggerEnter2D(Collider2D other)
@@ -27,7 +29,7 @@ namespace Nevermind.Material
                 other.transform.SetParent(transform);
             }
 
-            if (other.CompareTag(boxTag))
+            if (other.CompareTag(boxTag) || other.CompareTag(bubbleTag))
             {
                 other.attachedRigidbody.gravityScale = 0f;
                 other.attachedRigidbody.linearVelocity = Vector2.zero;
@@ -54,7 +56,7 @@ namespace Nevermind.Material
                     }
                 }
 
-                if (other.CompareTag(boxTag))
+                if (other.CompareTag(boxTag) || other.CompareTag(bubbleTag))
                 {
                     if (other.gameObject.activeInHierarchy) 
                     {
