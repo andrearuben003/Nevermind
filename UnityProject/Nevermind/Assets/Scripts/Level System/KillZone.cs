@@ -18,8 +18,6 @@ namespace Nevermind.LevelSystem
                 RespawnManager.Instance.Reload();
             else if (other.gameObject.TryGetComponent(out Killable killable))
                 killable.Kill();
-
-            Debug.Log("Hello");
         }
     }
 }

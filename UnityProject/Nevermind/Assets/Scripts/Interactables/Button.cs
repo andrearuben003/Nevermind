@@ -14,10 +14,11 @@ namespace Nevermind.Interactables
         
         public event Action<float> TimerProgressed;
 
-        public override void Interact()
+        public override bool Interact()
         {
             StopAllCoroutines();
             StartCoroutine(pressButton());
+            return false;
         }
 
         private IEnumerator pressButton()

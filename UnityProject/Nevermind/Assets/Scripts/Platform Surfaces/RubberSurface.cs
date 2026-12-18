@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 namespace Nevermind.PlatformSurfaces
 {
@@ -9,10 +10,16 @@ namespace Nevermind.PlatformSurfaces
         [SerializeField, Min(0)] 
         private float bounceSpeed = 10;
 
+        [Header("Player Modifiers")]
+        [SerializeField, Range(4, 10)]
+        private float bounceGravity = 5;
         [SerializeField, Min(0)]
         private float playerMultiplier = 2;
+        [SerializeField, Min(0)]
+        private float holdJumpMultiplier = 4;
 
         private Rigidbody2D rb;
+        private CharacterJump jump;
         private TagHandle playerTag;
         
         void Awake()
@@ -36,7 +43,15 @@ namespace Nevermind.PlatformSurfaces
                 rb.AddForce(-bounce, ForceMode2D.Impulse);
         
             if (col.gameObject.CompareTag(playerTag))
-                bounce *= playerMultiplier;
+            {
+                if (!jump)
+                    jump = col.GetComponent<CharacterJump>();
+                
+                bounce *= !jump.pressingJump ? playerMultiplier : holdJumpMultiplier;
+                
+                jump.LockGravityUntilGrounded = true;
+                col.attachedRigidbody.gravityScale = bounceGravity;
+            }
             
             if(col.attachedRigidbody.bodyType == RigidbodyType2D.Dynamic)
                 col.attachedRigidbody.AddForce(bounce, ForceMode2D.Impulse);

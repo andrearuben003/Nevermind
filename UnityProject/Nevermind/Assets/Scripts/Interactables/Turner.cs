@@ -28,14 +28,16 @@ namespace Nevermind.Interactables
             target.Rotate(target.forward, turn);
         }
 
-        public override void InteractHoldStart()
+        public override bool InteractHoldStart()
         {
             turning = true;
+            return true;
         }
 
-        public override void InteractHoldEnd()
+        public override bool InteractHoldEnd()
         {
             turning = false;
+            return false;
         }
 
         public override void Deselect()
