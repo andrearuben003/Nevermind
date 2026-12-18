@@ -1,3 +1,4 @@
+using System;
 using Nevermind.LevelSystem;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -13,7 +14,12 @@ namespace Nevermind.UI
         private GameObject settingsMenu;
 
         private bool isPaused;
-        
+
+        private void Start()
+        {
+            Cursor.lockState = CursorLockMode.Locked;
+        }
+
         public void TogglePause(InputAction.CallbackContext context)
         {
             if(!context.started) return;
@@ -25,6 +31,7 @@ namespace Nevermind.UI
         {
             isPaused = !isPaused;
             
+            Cursor.lockState = isPaused ? CursorLockMode.None : CursorLockMode.Locked;
             Time.timeScale = isPaused ? 0 : 1;
             timeMemoryIcon.SetActive(!isPaused);
             gameObject.SetActive(isPaused);
@@ -40,12 +47,14 @@ namespace Nevermind.UI
         public void ResetRoom()
         {
             Time.timeScale = 1;
+            Cursor.lockState = CursorLockMode.Locked;
             RespawnManager.Instance.Reload();
         }
 
         public void ToTitleScreen()
         {
             Time.timeScale = 1;
+            Cursor.lockState = CursorLockMode.None;
             RespawnManager.Instance.DestroySelf();
             SceneManager.LoadScene("Main Menu"); 
         }
