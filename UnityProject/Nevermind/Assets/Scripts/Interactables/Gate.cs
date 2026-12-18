@@ -24,8 +24,6 @@ namespace Nevermind.Interactables
 
         public void OpenGate()
         {
-            Debug.Log("Gate OPENED");
-            
             gateCollider.enabled = false;
             
             StopAllCoroutines();
@@ -34,8 +32,6 @@ namespace Nevermind.Interactables
 
         public void CloseGate()
         {
-            Debug.Log("Gate CLOSED");
-            
             gateCollider.enabled = true;
             
             StopAllCoroutines();

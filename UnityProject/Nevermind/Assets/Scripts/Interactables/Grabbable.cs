@@ -2,8 +2,7 @@ using UnityEngine;
 
 namespace Nevermind.Interactables
 {
-    [SelectionBase]
-    [RequireComponent(typeof(TargetJoint2D))]
+    [SelectionBase, RequireComponent(typeof(TargetJoint2D))]
     public class Grabbable : Interactable
     {
         private static Transform playerTransform;
@@ -31,13 +30,10 @@ namespace Nevermind.Interactables
                 joint.enabled = isGrabbed;
             
                 coll.isTrigger = isGrabbed;
-
-                overlapCount = 0;
             }
         }
-
-        private TagHandle playerTag;
-        private int overlapCount;
+        
+        private bool isOverlapping;
 
         private void Awake()
         {
@@ -47,52 +43,51 @@ namespace Nevermind.Interactables
             rb = GetComponent<Rigidbody2D>();
             joint = GetComponent<TargetJoint2D>();
             coll =  GetComponent<Collider2D>();
-            
-            playerTag = TagHandle.GetExistingTag("Player");
         }
 
         private void FixedUpdate()
         {
             if (!IsGrabbed) return;
-            
+
             Vector2 targ = playerTransform.TransformPoint(carryOffset);
             joint.target = targ;
         }
-
-        public override void Interact()
+        
+        public override bool Interact()
         {
-            if (overlapCount > 0) return;
+            if (isOverlapping) return true;
             
             IsGrabbed = !IsGrabbed;
+            return IsGrabbed;
         }
 
-        public override void InteractHoldStart()
+        public override bool InteractHoldStart()
         {
             if (!isGrabbed)
             {
                 IsGrabbed = true;
-                return;
+                return true;
             }
             
-            if (overlapCount > 0) return;
+            if (isOverlapping) return true;
             
             IsGrabbed = false;
-            rb.linearVelocity = new Vector2(throwDirection.x * playerTransform.localScale.x, throwDirection.y) * throwForce;
+            rb.linearVelocity = new Vector2(throwDirection.x * playerTransform.localScale.x, throwDirection.y).normalized * throwForce;
+            return false;
         }
-        public override void InteractHoldEnd() {}
 
-        private void OnTriggerEnter2D(Collider2D other)
-        {
-            if (other.CompareTag(playerTag) || other.isTrigger) return;
-            
-            overlapCount++;
-        }
+        public override bool InteractHoldEnd() => false;
 
         private void OnTriggerExit2D(Collider2D other)
         {
-            if (other.CompareTag(playerTag) || other.isTrigger) return;
-            
-            overlapCount--;
+            if (other.isTrigger) return;
+            isOverlapping = false;
+        }
+
+        private void OnTriggerStay2D(Collider2D other)
+        {
+            if (other.isTrigger) return;
+            isOverlapping = true;
         }
     }
 }

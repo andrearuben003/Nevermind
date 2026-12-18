@@ -10,7 +10,7 @@ namespace Nevermind.Interactables
 
         private bool isActivated;
 
-        public override void Interact()
+        public override bool Interact()
         {
             if (!isActivated)
                 OnActivated.Invoke();
@@ -18,6 +18,7 @@ namespace Nevermind.Interactables
                 OnDeactivated.Invoke();
 
             isActivated = !isActivated;
+            return false;
         }
     }
 }

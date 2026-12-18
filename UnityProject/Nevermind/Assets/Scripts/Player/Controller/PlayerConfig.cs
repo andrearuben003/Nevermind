@@ -34,6 +34,7 @@ namespace Nevermind.Player.Controller
         [SerializeField][Tooltip("Length of the ground-checking collider")] public float groundLength = 0.95f;
         [SerializeField][Tooltip("Distance between the ground-checking colliders")] public Vector3 colliderOffset;
         [SerializeField][Tooltip("Which layers are read as the ground")] public LayerMask groundLayer;
+        [SerializeField][Tooltip("Which layers stop the player from jumping")] public LayerMask noJumpLayer;
 
         [Header("GRAB")]
         [SerializeField][Tooltip("Maximum distance at which the player is able to grab object")] public float grabRange = 1f;
