@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4778fa1c61e895c4ea6fc5fdffca8f34, type: 3}
+  m_Name: SoundsSO
+  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.Audio.SoundsSO
+  audioClips:
+  - Item1: 0
+    Item2: {fileID: 8300000, guid: f08deec46a17c2e45b88301f76e1086f, type: 3}
