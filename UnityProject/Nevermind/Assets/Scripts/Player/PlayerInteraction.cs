@@ -1,3 +1,4 @@
+using System;
 using Nevermind.Interactables;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -13,8 +14,10 @@ namespace Nevermind.Player
         [SerializeField]
         private Vector2 offset;
         
-        [SerializeField, Min(0)]
-        private float checkInterval;
+        [SerializeField, Range(0, 1)]
+        private float checkInterval = 0.07f;
+        [SerializeField, Range(0, 1)]
+        private float bufferLength = 0.1f;
         
         [SerializeField]
         private LayerMask interactableLayer;
@@ -23,12 +26,21 @@ namespace Nevermind.Player
         private float offsetMag;
         private Interactable selectedInteractable;
         private bool lockInteraction;
-
+        private bool bufferedInteraction;
+        private float bufferTimer;
+        
         private void Start()
         {
             offsetNorm = offset.normalized;
             offsetMag = offset.magnitude;
             InvokeRepeating(nameof(checkInteractionRange), 0f, checkInterval);
+        }
+
+        private void Update()
+        {
+            bufferTimer += Time.deltaTime;
+            if (bufferTimer >= bufferLength)
+                bufferedInteraction = false;
         }
 
         private void checkInteractionRange()
@@ -44,14 +56,28 @@ namespace Nevermind.Player
             if (interactable != selectedInteractable)
             {
                 selectedInteractable?.Deselect();
-                selectedInteractable =  interactable;
+                selectedInteractable = interactable;
                 selectedInteractable?.Select();
+
+                if (bufferedInteraction && selectedInteractable)
+                {
+                    bufferedInteraction = false;
+                    lockInteraction = selectedInteractable.Interact();
+                }
             }
         }
         
         public void TryInteract(InputAction.CallbackContext context)
         {
-            if (!selectedInteractable) return;
+            if (!selectedInteractable)
+            {
+                if (context is { interaction: TapInteraction, performed: true })
+                {
+                    bufferedInteraction = true;
+                    bufferTimer = 0;
+                }
+                return;
+            }
 
             switch (context.interaction)
             {
