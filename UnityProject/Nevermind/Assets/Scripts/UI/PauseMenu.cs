@@ -1,6 +1,6 @@
-using System;
 using Nevermind.LevelSystem;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
@@ -13,10 +13,15 @@ namespace Nevermind.UI
         [SerializeField]
         private GameObject settingsMenu;
 
+        [SerializeField]
+        private GameObject resumeButton;
+
+        private EventSystem eventSystem;
         private bool isPaused;
 
         private void Start()
         {
+            eventSystem = FindFirstObjectByType<EventSystem>();
             Cursor.lockState = CursorLockMode.Locked;
         }
 
@@ -36,6 +41,12 @@ namespace Nevermind.UI
             timeMemoryIcon.SetActive(!isPaused);
             gameObject.SetActive(isPaused);
             settingsMenu.SetActive(false);
+            
+            if (!eventSystem)
+                eventSystem = FindFirstObjectByType<EventSystem>();
+            
+            if (isPaused)
+                eventSystem.SetSelectedGameObject(resumeButton);
         }
         
         public void ShowSettingsMenu()

@@ -46,9 +46,17 @@ namespace Nevermind.UI
         }
         public void SetMasterVolume(string volume)
         {
-            int vol = int.Parse(volume);
-            vol = Mathf.Clamp(vol, 0, 100);
-            SetMasterVolume(vol);
+            int vol = 0;
+            try
+            {
+                vol = int.Parse(volume);
+            }
+            catch {}
+            finally
+            {
+                vol = Mathf.Clamp(vol, 0, 100);
+                SetMasterVolume(vol);
+            }
         }
 
         public void SetMusicVolume(float volume)
@@ -59,9 +67,17 @@ namespace Nevermind.UI
         }
         public void SetMusicVolume(string volume)
         {
-            int vol = int.Parse(volume);
-            vol = Mathf.Clamp(vol, 0, 100);
-            SetMusicVolume(vol);
+            int vol = 0;
+            try
+            {
+                vol = int.Parse(volume);
+            }
+            catch {}
+            finally
+            {
+                vol = Mathf.Clamp(vol, 0, 100);
+                SetMusicVolume(vol);
+            }
         }
 
         public void SetSfxVolume(float volume)
@@ -72,9 +88,17 @@ namespace Nevermind.UI
         }
         public void SetSfxVolume(string volume)
         {
-            int vol = int.Parse(volume);
-            vol = Mathf.Clamp(vol, 0, 100);
-            SetSfxVolume(vol);
+            int vol = 0;
+            try
+            {
+                vol = int.Parse(volume);
+            }
+            catch {}
+            finally
+            {
+                vol = Mathf.Clamp(vol, 0, 100);
+                SetSfxVolume(vol);
+            }
         }
 
         public void SetInputScheme(int scheme)
