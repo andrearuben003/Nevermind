@@ -11674,6 +11674,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b239d35a354301a45b4b2be552998dce, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.UI.SettingsMenu
+--- !u!114 &76054975 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2607856420054072643, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
+  m_PrefabInstance: {fileID: 76054971}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5526db9ebbc915e43aa98044b5022d87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ReloadAnimation
 --- !u!1001 &95902935
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17866,7 +17877,19 @@ MonoBehaviour:
     m_ActionId: 48a3a8d5-1dc1-4305-8326-5f43b01cbb2f
     m_ActionName: 'Global/Forget Selected[/Keyboard/o]'
   - m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 76054975}
+        m_TargetAssemblyTypeName: ReloadAnimation, Assembly-CSharp
+        m_MethodName: PressReload
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
     m_ActionId: 7227bf5b-91e9-4330-b6e3-69b7827552c2
     m_ActionName: 'Global/Reload[/Keyboard/r]'
   - m_PersistentCalls:
@@ -17967,6 +17990,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d673321b2ca3c474f98023c40ba5d20e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.LevelManager
+  reloadPressSeconds: 2
 --- !u!4 &1132469010
 Transform:
   m_ObjectHideFlags: 0
