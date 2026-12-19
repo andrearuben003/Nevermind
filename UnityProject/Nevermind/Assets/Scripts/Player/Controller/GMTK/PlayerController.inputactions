@@ -7,7 +7,7 @@
             "id": "7aaa6722-0abe-4678-8fa1-4e4c614967ac",
             "actions": [
                 {
-                    "name": "Open Menu",
+                    "name": "Pause Game",
                     "type": "Button",
                     "id": "5b191b32-559a-4534-a221-a51d7de0926d",
                     "expectedControlType": "",
@@ -17,7 +17,7 @@
                     "priority": 0
                 },
                 {
-                    "name": "Select Previous",
+                    "name": "Select Previous Memory",
                     "type": "Button",
                     "id": "810452c6-2db8-492c-8f7f-15c61c2e42e3",
                     "expectedControlType": "",
@@ -27,7 +27,7 @@
                     "priority": 0
                 },
                 {
-                    "name": "Select Next",
+                    "name": "Select Next Memory",
                     "type": "Button",
                     "id": "2130ad59-c8ac-4bf9-b1a2-7ad0a8dd76e8",
                     "expectedControlType": "",
@@ -37,19 +37,9 @@
                     "priority": 0
                 },
                 {
-                    "name": "Forget Selected",
+                    "name": "Forget Selected Memory",
                     "type": "Button",
                     "id": "48a3a8d5-1dc1-4305-8326-5f43b01cbb2f",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
-                },
-                {
-                    "name": "Reload",
-                    "type": "Button",
-                    "id": "7227bf5b-91e9-4330-b6e3-69b7827552c2",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -67,9 +57,9 @@
                     "priority": 0
                 },
                 {
-                    "name": "OpenMainMenu",
+                    "name": "Reload",
                     "type": "Button",
-                    "id": "7af2d745-ee7d-4cb2-8fc0-cc511a009392",
+                    "id": "7227bf5b-91e9-4330-b6e3-69b7827552c2",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -81,66 +71,66 @@
                 {
                     "name": "",
                     "id": "e1ca96c2-f15a-412d-b0cb-ed94b4059591",
-                    "path": "<Keyboard>/m",
+                    "path": "<Keyboard>/p",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
-                    "action": "Open Menu",
+                    "groups": ";WASD Movement;Arrow Movement",
+                    "action": "Pause Game",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "c928adb9-261d-4386-9c8e-2d84a518c92e",
-                    "path": "<Keyboard>/j",
+                    "id": "2f03edae-6298-4368-9e25-61b6c4b84cb3",
+                    "path": "<Gamepad>/select",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
-                    "action": "Select Previous",
+                    "groups": ";Controller",
+                    "action": "Pause Game",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "2fdadb38-5a1c-4ae6-beac-1ba01b904c2d",
-                    "path": "<Keyboard>/i",
+                    "id": "04286851-2ac4-44b3-b54e-39d3597feca1",
+                    "path": "<Keyboard>/downArrow",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
-                    "action": "Select Previous",
+                    "groups": ";WASD Movement",
+                    "action": "Forget Selected Memory",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "5265f7e4-a5db-4136-a64e-9a46263659e8",
-                    "path": "<Keyboard>/l",
+                    "id": "063d21a8-f71e-4f6c-8754-8777b67e30cb",
+                    "path": "<Keyboard>/g",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
-                    "action": "Select Next",
+                    "groups": ";WASD Movement",
+                    "action": "Forget Selected Memory",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "5620114c-4320-43c3-b089-833a1d111a45",
-                    "path": "<Keyboard>/k",
+                    "id": "232020ca-bbeb-444d-bb85-04ce1e0aa11b",
+                    "path": "<Keyboard>/q",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
-                    "action": "Select Next",
+                    "groups": ";Arrow Movement",
+                    "action": "Forget Selected Memory",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "7b288673-659e-4d38-a883-65ea75f02969",
-                    "path": "<Keyboard>/o",
+                    "id": "c5fb156d-53ff-461a-b179-4eadad844e90",
+                    "path": "<Gamepad>/buttonEast",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
-                    "action": "Forget Selected",
+                    "groups": ";Controller",
+                    "action": "Forget Selected Memory",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -148,9 +138,20 @@
                     "name": "",
                     "id": "0ee8ccda-ebdd-4ac7-ac15-f4de9688bca3",
                     "path": "<Keyboard>/r",
-                    "interactions": "",
+                    "interactions": "Hold(duration=0.2)",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";WASD Movement;Arrow Movement",
+                    "action": "Reload",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "345b5627-89af-4b22-81ea-edc4d8c8a7f7",
+                    "path": "<Gamepad>/start",
+                    "interactions": "Hold(duration=0.2)",
+                    "processors": "",
+                    "groups": ";Controller",
                     "action": "Reload",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -159,21 +160,109 @@
                     "name": "",
                     "id": "5dc0460d-ba1d-4bf9-ba79-1c81eca142d6",
                     "path": "<Keyboard>/f",
-                    "interactions": "",
+                    "interactions": "Hold(duration=0.2),Tap",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";WASD Movement",
                     "action": "Interact",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "b0518917-3a94-4843-84f2-bf14ce1bb3a7",
+                    "id": "02335b00-7afa-48b2-9784-e9e548f68a97",
+                    "path": "<Keyboard>/e",
+                    "interactions": "Hold(duration=0.2),Tap",
+                    "processors": "",
+                    "groups": ";Arrow Movement",
+                    "action": "Interact",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "57f05e8f-2465-43e2-89c8-ac41289a8d89",
+                    "path": "<Gamepad>/buttonWest",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Controller",
+                    "action": "Interact",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "dc3395e5-dc4b-4644-b0a1-b8861ff7764c",
+                    "path": "<Keyboard>/leftArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";WASD Movement",
+                    "action": "Select Previous Memory",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "ba5a73d5-720f-4895-97ce-f25aa2742f37",
                     "path": "<Keyboard>/q",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
-                    "action": "OpenMainMenu",
+                    "groups": ";WASD Movement",
+                    "action": "Select Previous Memory",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "9763d21b-9c3c-4fcf-a363-25815f0a92a7",
+                    "path": "<Gamepad>/leftShoulder",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Controller",
+                    "action": "Select Previous Memory",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b2356203-0b01-4135-b503-c489ccbba01f",
+                    "path": "<Keyboard>/rightArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";WASD Movement",
+                    "action": "Select Next Memory",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a2838f77-c4f5-4307-8bf1-597fc10fa9bc",
+                    "path": "<Keyboard>/e",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";WASD Movement",
+                    "action": "Select Next Memory",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7964ca69-1dfe-4129-b615-1ae0284a2245",
+                    "path": "<Keyboard>/tab",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Arrow Movement",
+                    "action": "Select Next Memory",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "31a1fa4b-bd57-4d2a-af27-ef51ada19f54",
+                    "path": "<Gamepad>/rightShoulder",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Controller",
+                    "action": "Select Next Memory",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
@@ -232,7 +321,7 @@
                     "path": "<Keyboard>/a",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";WASD Movement",
                     "action": "Movement",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -243,7 +332,7 @@
                     "path": "<Keyboard>/d",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";WASD Movement",
                     "action": "Movement",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -265,7 +354,7 @@
                     "path": "<Keyboard>/leftArrow",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";Arrow Movement",
                     "action": "Movement",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -276,7 +365,73 @@
                     "path": "<Keyboard>/rightArrow",
                     "interactions": "",
                     "processors": "",
+                    "groups": ";Arrow Movement",
+                    "action": "Movement",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "1D Axis",
+                    "id": "c382b724-d42c-48ac-92c5-6026a4eafcf3",
+                    "path": "1DAxis",
+                    "interactions": "",
+                    "processors": "",
                     "groups": "",
+                    "action": "Movement",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "negative",
+                    "id": "9f2207ea-91ce-4721-9742-79bc8fdd1f60",
+                    "path": "<Gamepad>/dpad/left",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Controller",
+                    "action": "Movement",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "positive",
+                    "id": "5f7c60f4-5a5c-4f50-a383-321ac985bdcd",
+                    "path": "<Gamepad>/dpad/right",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Controller",
+                    "action": "Movement",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "1D Axis",
+                    "id": "ac43c64c-27de-4a91-846f-566402585930",
+                    "path": "1DAxis",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Movement",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "negative",
+                    "id": "1a9af7fb-724b-4f36-a1d2-b84c58feec4a",
+                    "path": "<Gamepad>/leftStick/left",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Controller",
+                    "action": "Movement",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "positive",
+                    "id": "bc8e0030-b9c8-4415-bd37-40e81fc13b5c",
+                    "path": "<Gamepad>/leftStick/right",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Controller",
                     "action": "Movement",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -287,7 +442,29 @@
                     "path": "<Keyboard>/space",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";WASD Movement",
+                    "action": "Jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "dfb5bf6f-ab3b-43c2-a33d-5c2d45133fff",
+                    "path": "<Keyboard>/upArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Arrow Movement",
+                    "action": "Jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "876d0649-fc43-4555-982c-9ea9f0837ccc",
+                    "path": "<Gamepad>/buttonSouth",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Controller",
                     "action": "Jump",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -309,7 +486,7 @@
                     "path": "<Keyboard>/s",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";WASD Movement",
                     "action": "VerticalMovement",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -320,7 +497,7 @@
                     "path": "<Keyboard>/w",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";WASD Movement",
                     "action": "VerticalMovement",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -342,7 +519,7 @@
                     "path": "<Keyboard>/downArrow",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";Arrow Movement",
                     "action": "VerticalMovement",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -353,7 +530,73 @@
                     "path": "<Keyboard>/upArrow",
                     "interactions": "",
                     "processors": "",
+                    "groups": ";Arrow Movement",
+                    "action": "VerticalMovement",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "1D Axis",
+                    "id": "9daeb76d-0bdf-42e0-a8a8-539503e3924e",
+                    "path": "1DAxis",
+                    "interactions": "",
+                    "processors": "",
                     "groups": "",
+                    "action": "VerticalMovement",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "negative",
+                    "id": "ccd4f5a0-4aa2-42e2-810c-ddad83a9ad93",
+                    "path": "<Gamepad>/dpad/down",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Controller",
+                    "action": "VerticalMovement",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "positive",
+                    "id": "ae77e9b1-8e93-48d5-a3c2-5b2f38dd66de",
+                    "path": "<Gamepad>/dpad/up",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Controller",
+                    "action": "VerticalMovement",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "1D Axis",
+                    "id": "1207aee7-f46a-438d-95dd-23e94505a809",
+                    "path": "1DAxis",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "VerticalMovement",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "negative",
+                    "id": "cc777d40-8144-4b89-9fb0-747cd7c51959",
+                    "path": "<Gamepad>/leftStick/down",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Controller",
+                    "action": "VerticalMovement",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "positive",
+                    "id": "e80c61cd-b5f4-409a-bc17-00bed3564d53",
+                    "path": "<Gamepad>/leftStick/up",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Controller",
                     "action": "VerticalMovement",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -393,7 +636,7 @@
                     "path": "<Keyboard>/w",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";WASD Movement",
                     "action": "Movement",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -404,7 +647,7 @@
                     "path": "<Keyboard>/s",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";WASD Movement",
                     "action": "Movement",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -415,7 +658,7 @@
                     "path": "<Keyboard>/a",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";WASD Movement",
                     "action": "Movement",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -426,7 +669,7 @@
                     "path": "<Keyboard>/d",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";WASD Movement",
                     "action": "Movement",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -448,7 +691,7 @@
                     "path": "<Keyboard>/upArrow",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";Arrow Movement",
                     "action": "Movement",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -459,7 +702,7 @@
                     "path": "<Keyboard>/downArrow",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";Arrow Movement",
                     "action": "Movement",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -470,7 +713,7 @@
                     "path": "<Keyboard>/leftArrow",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";Arrow Movement",
                     "action": "Movement",
                     "isComposite": false,
                     "isPartOfComposite": true
@@ -481,13 +724,58 @@
                     "path": "<Keyboard>/rightArrow",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";Arrow Movement",
                     "action": "Movement",
                     "isComposite": false,
                     "isPartOfComposite": true
+                },
+                {
+                    "name": "",
+                    "id": "02dfc156-a97f-4214-be77-55b4818ad7a6",
+                    "path": "<Gamepad>/leftStick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Controller",
+                    "action": "Movement",
+                    "isComposite": false,
+                    "isPartOfComposite": false
                 }
             ]
         }
     ],
-    "controlSchemes": []
+    "controlSchemes": [
+        {
+            "name": "WASD Movement",
+            "bindingGroup": "WASD Movement",
+            "devices": [
+                {
+                    "devicePath": "<Keyboard>",
+                    "isOptional": false,
+                    "isOR": false
+                }
+            ]
+        },
+        {
+            "name": "Arrow Movement",
+            "bindingGroup": "Arrow Movement",
+            "devices": [
+                {
+                    "devicePath": "<Keyboard>",
+                    "isOptional": false,
+                    "isOR": false
+                }
+            ]
+        },
+        {
+            "name": "Controller",
+            "bindingGroup": "Controller",
+            "devices": [
+                {
+                    "devicePath": "<Gamepad>",
+                    "isOptional": false,
+                    "isOR": false
+                }
+            ]
+        }
+    ]
 }

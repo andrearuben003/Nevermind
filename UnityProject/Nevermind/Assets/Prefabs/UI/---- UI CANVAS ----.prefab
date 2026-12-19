@@ -464,6 +464,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 4840488194483279094}
     m_Modifications:
     - target: {fileID: 2543443944515663849, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
+      propertyPath: pauseMenu
+      value: 
+      objectReference: {fileID: 6752070377949895212}
+    - target: {fileID: 2543443944515663849, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
       propertyPath: settingsMenu
       value: 
       objectReference: {fileID: 6752070377949895212}
