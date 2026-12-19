@@ -3,19 +3,49 @@
     "name": "PlayerController",
     "maps": [
         {
-            "name": "Global",
-            "id": "7aaa6722-0abe-4678-8fa1-4e4c614967ac",
+            "name": "Pause",
+            "id": "e9affe84-a046-40f0-8a5b-dac233d8ebd1",
             "actions": [
                 {
                     "name": "Pause Game",
                     "type": "Button",
-                    "id": "5b191b32-559a-4534-a221-a51d7de0926d",
+                    "id": "145880d9-c17a-455d-9966-423f0859c54c",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false,
                     "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "8ff8ffa6-6eb0-4139-9b7d-ba2b977fd0a6",
+                    "path": "<Keyboard>/p",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";WASD Movement;Arrow Movement",
+                    "action": "Pause Game",
+                    "isComposite": false,
+                    "isPartOfComposite": false
                 },
+                {
+                    "name": "",
+                    "id": "6e066406-427b-41be-970e-a9fd4ce63496",
+                    "path": "<Gamepad>/select",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Controller",
+                    "action": "Pause Game",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "Global",
+            "id": "7aaa6722-0abe-4678-8fa1-4e4c614967ac",
+            "actions": [
                 {
                     "name": "Select Previous Memory",
                     "type": "Button",
@@ -68,28 +98,6 @@
                 }
             ],
             "bindings": [
-                {
-                    "name": "",
-                    "id": "e1ca96c2-f15a-412d-b0cb-ed94b4059591",
-                    "path": "<Keyboard>/p",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";WASD Movement;Arrow Movement",
-                    "action": "Pause Game",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "2f03edae-6298-4368-9e25-61b6c4b84cb3",
-                    "path": "<Gamepad>/select",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Controller",
-                    "action": "Pause Game",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
                 {
                     "name": "",
                     "id": "04286851-2ac4-44b3-b54e-39d3597feca1",

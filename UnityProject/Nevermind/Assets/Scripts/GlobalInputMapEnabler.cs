@@ -12,6 +12,7 @@ namespace Nevermind
         {
             playerInput = GetComponent<PlayerInput>();
             playerInput.actions.FindActionMap("Global").Enable();
+            playerInput.actions.FindActionMap("Pause").Enable();
         }
     }
 }

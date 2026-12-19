@@ -2671,10 +2671,34 @@ MonoBehaviour:
   m_UIInputModule: {fileID: 0}
   m_DeviceLostEvent:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1717030666}
+        m_TargetAssemblyTypeName: Nevermind.UI.SettingsMenu, Assembly-CSharp
+        m_MethodName: UpdateControlOptions
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_DeviceRegainedEvent:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1717030666}
+        m_TargetAssemblyTypeName: Nevermind.UI.SettingsMenu, Assembly-CSharp
+        m_MethodName: UpdateControlOptions
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_ControlsChangedEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -2730,22 +2754,6 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: 5dc41093-c527-41c6-aba7-3b193e4aa5a5
     m_ActionName: 'OmnidirectionalController/Movement[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d,/Keyboard/upArrow,/Keyboard/downArrow,/Keyboard/leftArrow,/Keyboard/rightArrow]'
-  - m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2100003616}
-        m_TargetAssemblyTypeName: Nevermind.UI.PauseMenu, Assembly-CSharp
-        m_MethodName: TogglePause
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-    m_ActionId: 5b191b32-559a-4534-a221-a51d7de0926d
-    m_ActionName: 'Global/Open Menu[/Keyboard/m]'
   - m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1616251125}
@@ -2832,45 +2840,21 @@ MonoBehaviour:
     m_ActionId: 86ec1a51-35ae-4c5a-a260-c5b4404462aa
     m_ActionName: 'Base Controller/VerticalMovement[/Keyboard/s,/Keyboard/w,/Keyboard/downArrow,/Keyboard/upArrow]'
   - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: baa4107e-6106-4b1d-9ec7-e40696e7ea78
-    m_ActionName: 'UI Nav/Navigate[/Keyboard/w,/Keyboard/upArrow,/Keyboard/s,/Keyboard/downArrow,/Keyboard/a,/Keyboard/leftArrow,/Keyboard/d,/Keyboard/rightArrow]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 3e0b3702-5952-40a0-9343-c5ba3a567069
-    m_ActionName: 'UI Nav/Submit[/Keyboard/enter,/Keyboard/space]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 7fd6e95d-5bfb-4de0-af07-7ebb6c368d81
-    m_ActionName: 'UI Nav/Cancel[/Keyboard/escape]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 0cb27bf2-1672-42d7-af47-aa1a2182cbaf
-    m_ActionName: 'UI Nav/Point[/Mouse/position]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: e2159d33-9b3c-41a1-a262-b37a6d85aa5f
-    m_ActionName: 'UI Nav/Click[/Mouse/leftButton]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: c21dce60-c15f-4314-9e3c-ce3603467fcb
-    m_ActionName: 'UI Nav/ScrollWheel[/Mouse/scroll]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 050759cd-7515-4c02-b5d8-4dd49b558ebf
-    m_ActionName: 'UI Nav/MiddleClick[/Mouse/middleButton]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: f1a884f7-d903-42ad-8ee6-98c53cedce1a
-    m_ActionName: 'UI Nav/RightClick[/Mouse/rightButton]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: aaf6bb33-1639-4701-aea7-dbe0e4fc3ee1
-    m_ActionName: UI Nav/TrackedDevicePosition
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 7c2f5cad-0b59-473f-90a0-988cfb0aa1ba
-    m_ActionName: UI Nav/TrackedDeviceOrientation
+      m_Calls:
+      - m_Target: {fileID: 2100003616}
+        m_TargetAssemblyTypeName: Nevermind.UI.PauseMenu, Assembly-CSharp
+        m_MethodName: TogglePause
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 145880d9-c17a-455d-9966-423f0859c54c
+    m_ActionName: 'Pause/Pause Game[/Keyboard/p]'
   m_NeverAutoSwitchControlSchemes: 1
   m_DefaultControlScheme: WASD Movement
   m_DefaultActionMap: Base Controller
@@ -3083,6 +3067,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc4db03255306d04d9159a0ae135ef6b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.UI.MemoryMenuV2
+--- !u!114 &1717030666 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5832185951174506041, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
+  m_PrefabInstance: {fileID: 6650873961657551853}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b239d35a354301a45b4b2be552998dce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.UI.SettingsMenu
 --- !u!1001 &1721385130
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4689,50 +4684,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 3519506341377007807, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
-      propertyPath: m_MoveAction
-      value: 
-      objectReference: {fileID: -8784545083839296357, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-    - target: {fileID: 3519506341377007807, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
-      propertyPath: m_PointAction
-      value: 
-      objectReference: {fileID: -1654692200621890270, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-    - target: {fileID: 3519506341377007807, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
-      propertyPath: m_ActionsAsset
-      value: 
-      objectReference: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-    - target: {fileID: 3519506341377007807, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
-      propertyPath: m_CancelAction
-      value: 
-      objectReference: {fileID: 7727032971491509709, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-    - target: {fileID: 3519506341377007807, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
-      propertyPath: m_SubmitAction
-      value: 
-      objectReference: {fileID: 392368643174621059, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-    - target: {fileID: 3519506341377007807, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
-      propertyPath: m_LeftClickAction
-      value: 
-      objectReference: {fileID: 3001919216989983466, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-    - target: {fileID: 3519506341377007807, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
-      propertyPath: m_RightClickAction
-      value: 
-      objectReference: {fileID: -4090225696740746782, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-    - target: {fileID: 3519506341377007807, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
-      propertyPath: m_MiddleClickAction
-      value: 
-      objectReference: {fileID: -2185481485913320682, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-    - target: {fileID: 3519506341377007807, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
-      propertyPath: m_ScrollWheelAction
-      value: 
-      objectReference: {fileID: 6240969308177333660, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-    - target: {fileID: 3519506341377007807, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
-      propertyPath: m_TrackedDevicePositionAction
-      value: 
-      objectReference: {fileID: 6564999863303420839, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-    - target: {fileID: 3519506341377007807, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
-      propertyPath: m_TrackedDeviceOrientationAction
-      value: 
-      objectReference: {fileID: 7970375526676320489, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
     - target: {fileID: 4840488194483279094, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
       propertyPath: m_Pivot.x
       value: 0

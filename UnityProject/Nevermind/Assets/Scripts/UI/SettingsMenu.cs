@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -27,6 +28,8 @@ namespace Nevermind.UI
         private Slider sfxSlider;
         [SerializeField]
         private TMP_InputField sfxIF;
+        [SerializeField]
+        private TMP_Dropdown controlSchemeDropdown;
 
         private PlayerInput playerInput;
 
@@ -42,6 +45,8 @@ namespace Nevermind.UI
                 SetSfxVolume(PlayerPrefs.GetFloat(SfxVol));
             if (PlayerPrefs.HasKey(ControlScheme))
                 SetInputScheme(PlayerPrefs.GetInt(ControlScheme));
+            
+            UpdateControlOptions();
         }
 
         public void Close()
@@ -119,6 +124,15 @@ namespace Nevermind.UI
             playerInput.SwitchCurrentControlScheme(scheme.name, schemeInd < 2 ? Keyboard.current : Gamepad.current);
             PlayerPrefs.SetInt(ControlScheme, schemeInd);
             Debug.Log("Switched to scheme: " + scheme.name);
+            
+            controlSchemeDropdown.value = schemeInd;
+        }
+
+        public void UpdateControlOptions()
+        {
+            // Assume that if the player connected a gamepad they want to use it
+            if (Gamepad.current != null)
+                SetInputScheme(2);
         }
     }
 }

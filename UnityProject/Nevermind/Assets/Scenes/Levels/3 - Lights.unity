@@ -29847,6 +29847,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc4db03255306d04d9159a0ae135ef6b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.UI.MemoryMenuV2
+--- !u!114 &1114032439 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5832185951174506041, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
+  m_PrefabInstance: {fileID: 1114032436}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b239d35a354301a45b4b2be552998dce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.UI.SettingsMenu
 --- !u!1 &1132469008
 GameObject:
   m_ObjectHideFlags: 0
@@ -35854,7 +35865,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c278c3e70558b904bb04a42b79627427, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.GlobalInputMapEnabler
-  menuModeContainer: {fileID: 11400000, guid: c931da498e31521458d414dda172ebd0, type: 2}
 --- !u!114 &1982665830
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35872,10 +35882,34 @@ MonoBehaviour:
   m_UIInputModule: {fileID: 0}
   m_DeviceLostEvent:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1114032439}
+        m_TargetAssemblyTypeName: Nevermind.UI.SettingsMenu, Assembly-CSharp
+        m_MethodName: UpdateControlOptions
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_DeviceRegainedEvent:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1114032439}
+        m_TargetAssemblyTypeName: Nevermind.UI.SettingsMenu, Assembly-CSharp
+        m_MethodName: UpdateControlOptions
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_ControlsChangedEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -35931,22 +35965,6 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: 5dc41093-c527-41c6-aba7-3b193e4aa5a5
     m_ActionName: 'OmnidirectionalController/Movement[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d,/Keyboard/upArrow,/Keyboard/downArrow,/Keyboard/leftArrow,/Keyboard/rightArrow]'
-  - m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1114032437}
-        m_TargetAssemblyTypeName: Nevermind.UI.PauseMenu, Assembly-CSharp
-        m_MethodName: TogglePause
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-    m_ActionId: 5b191b32-559a-4534-a221-a51d7de0926d
-    m_ActionName: 'Global/Open Menu[/Keyboard/m]'
   - m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1114032438}
@@ -36021,9 +36039,9 @@ MonoBehaviour:
     m_ActionName: 'Base Controller/VerticalMovement[/Keyboard/s,/Keyboard/w,/Keyboard/downArrow,/Keyboard/upArrow]'
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1982665829}
-        m_TargetAssemblyTypeName: Nevermind.GlobalInputMapEnabler, Assembly-CSharp
-        m_MethodName: OnOpenMainMenu
+      - m_Target: {fileID: 1114032437}
+        m_TargetAssemblyTypeName: Nevermind.UI.PauseMenu, Assembly-CSharp
+        m_MethodName: TogglePause
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -36033,8 +36051,8 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-    m_ActionId: 7af2d745-ee7d-4cb2-8fc0-cc511a009392
-    m_ActionName: 'Global/Quit[/Keyboard/q]'
+    m_ActionId: 145880d9-c17a-455d-9966-423f0859c54c
+    m_ActionName: 'Pause/Pause Game[/Keyboard/p]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Base Controller
