@@ -197,8 +197,6 @@ public class CharacterJump : MonoBehaviour
                 //Otherwise, apply the downward gravity multiplier as Kit comes back to Earth
                 gravMultiplier = downwardMovementMultiplier;
             }
-
-            currentlyJumping = false;
         }
         //Else not moving vertically at all
         else

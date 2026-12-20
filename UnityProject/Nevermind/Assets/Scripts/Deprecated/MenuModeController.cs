@@ -12,12 +12,12 @@ namespace Nevermind.UI
 
         private void Awake()
         {
-            dropdown.SetValueWithoutNotify((int)menuModeContainer.MenuMode);
+            // dropdown.SetValueWithoutNotify((int)menuModeContainer.MenuMode);
         }
 
         public void SetMenuMode(int mode)
         {
-            menuModeContainer.MenuMode = (MenuMode)mode;
+            // menuModeContainer.MenuMode = (MenuMode)mode;
         }
     }
 
