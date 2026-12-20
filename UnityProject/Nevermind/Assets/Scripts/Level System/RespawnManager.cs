@@ -3,6 +3,7 @@ using System.Linq;
 using Nevermind.MemorySystem;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.Interactions;
 using UnityEngine.SceneManagement;
 
 namespace Nevermind.LevelSystem
@@ -10,6 +11,9 @@ namespace Nevermind.LevelSystem
     public class RespawnManager : MonoBehaviour
     {
         public static RespawnManager Instance;
+
+        [SerializeField, Min(1)]
+        private float reloadPressSeconds = 2f;
         
         private int recordedCameraIndex = -1;
         private Vector3 recordedPosition;
@@ -41,6 +45,7 @@ namespace Nevermind.LevelSystem
             //Bind to the reload input
             PlayerInput input = GameObject.Find("Input Manager").GetComponent<PlayerInput>();
             input.actions["Reload"].started += reload;
+            input.actions["Reload"].canceled += reload;
             
             if (recordedMemories == null) return;
             
@@ -49,10 +54,13 @@ namespace Nevermind.LevelSystem
             RoomManager.Instance.SwitchRoom(recordedCameraIndex);
         }
 
+        private float holdTimer;
         private void reload(InputAction.CallbackContext context)
         {
-            if (!context.started) return;
-            Reload();
+            if (context.started)
+                holdTimer = Time.time;
+            else if (context.canceled && Time.time - holdTimer > reloadPressSeconds)
+                Reload();
         }
         
         public void Reload()

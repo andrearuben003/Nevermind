@@ -12,16 +12,18 @@ namespace Nevermind.UI
         private GameObject timeMemoryIcon;
         [SerializeField]
         private GameObject settingsMenu;
-
         [SerializeField]
         private GameObject resumeButton;
 
+        private bool gameIsPaused;
         private EventSystem eventSystem;
-        private bool isPaused;
+        private PlayerInput playerInput;
+        private string actionMap;
 
         private void Start()
         {
             eventSystem = FindFirstObjectByType<EventSystem>();
+            playerInput = FindFirstObjectByType<PlayerInput>();
             Cursor.lockState = CursorLockMode.Locked;
         }
 
@@ -34,19 +36,33 @@ namespace Nevermind.UI
 
         public void TogglePause()
         {
-            isPaused = !isPaused;
+            gameIsPaused = !gameIsPaused;
             
-            Cursor.lockState = isPaused ? CursorLockMode.None : CursorLockMode.Locked;
-            Time.timeScale = isPaused ? 0 : 1;
-            timeMemoryIcon.SetActive(!isPaused);
-            gameObject.SetActive(isPaused);
+            Cursor.lockState = gameIsPaused ? CursorLockMode.None : CursorLockMode.Locked;
+            Time.timeScale = gameIsPaused ? 0 : 1;
+            timeMemoryIcon.SetActive(!gameIsPaused);
+            gameObject.SetActive(gameIsPaused);
             settingsMenu.SetActive(false);
             
             if (!eventSystem)
                 eventSystem = FindFirstObjectByType<EventSystem>();
-            
-            if (isPaused)
+            if (gameIsPaused)
                 eventSystem.SetSelectedGameObject(resumeButton);
+            
+            if (!playerInput)
+                playerInput = FindFirstObjectByType<PlayerInput>();
+
+            if (gameIsPaused)
+            {
+                actionMap = playerInput.currentActionMap.name;
+                playerInput.currentActionMap.Disable();
+                playerInput.actions.FindActionMap("Global").Disable();
+            }
+            else
+            {
+                playerInput.actions.FindActionMap("Global").Enable();
+                playerInput.actions.FindActionMap(actionMap).Enable();
+            }
         }
         
         public void ShowSettingsMenu()

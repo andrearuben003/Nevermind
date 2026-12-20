@@ -1,13 +1,21 @@
+using System;
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
 namespace Nevermind.UI
 {
     public class SettingsMenu : MonoBehaviour
     {
+        private const string MasterVol = "MasterVolume";
+        private const string MusicVol = "MusicVolume";
+        private const string SfxVol = "SfxVolume";
+        private const string ControlScheme = "ControlScheme";
+        
         [SerializeField]
-        private GameObject settingsMenu;
+        private GameObject pauseMenu;
         [SerializeField]
         private Slider masterSlider;
         [SerializeField]
@@ -20,29 +28,38 @@ namespace Nevermind.UI
         private Slider sfxSlider;
         [SerializeField]
         private TMP_InputField sfxIF;
+        [SerializeField]
+        private TMP_Dropdown controlSchemeDropdown;
 
-        private void Start()
+        private PlayerInput playerInput;
+
+        private void Awake()
         {
-            //TODO bind to actual settings
-            /*
-            SetMasterVolume();
-            SetMusicVolume();
-            SetSfxVolume();
-            SetInputScheme();
-            */
+            playerInput = FindFirstObjectByType<PlayerInput>();
+            
+            if (PlayerPrefs.HasKey(MasterVol))
+                SetMasterVolume(PlayerPrefs.GetFloat(MasterVol));
+            if (PlayerPrefs.HasKey(MusicVol))
+                SetMusicVolume(PlayerPrefs.GetFloat(MusicVol));
+            if (PlayerPrefs.HasKey(SfxVol))
+                SetSfxVolume(PlayerPrefs.GetFloat(SfxVol));
+            if (PlayerPrefs.HasKey(ControlScheme))
+                SetInputScheme(PlayerPrefs.GetInt(ControlScheme));
+            
+            UpdateControlOptions();
         }
 
         public void Close()
         {
             gameObject.SetActive(false);
-            settingsMenu.SetActive(true);
+            pauseMenu.SetActive(true);
         }
         
         public void SetMasterVolume(float volume)
         {
             masterSlider.value = volume;
             masterIF.text = volume.ToString();
-            //TODO bind to actual settings
+            PlayerPrefs.SetFloat(MasterVol, volume);
         }
         public void SetMasterVolume(string volume)
         {
@@ -63,7 +80,7 @@ namespace Nevermind.UI
         {
             musicSlider.value = volume;
             musicIF.text = volume.ToString();
-            //TODO bind to actual settings
+            PlayerPrefs.SetFloat(MusicVol, volume);
         }
         public void SetMusicVolume(string volume)
         {
@@ -84,7 +101,7 @@ namespace Nevermind.UI
         {
             sfxSlider.value = volume;
             sfxIF.text = volume.ToString();
-            //TODO bind to actual settings
+            PlayerPrefs.SetFloat(SfxVol, volume);
         }
         public void SetSfxVolume(string volume)
         {
@@ -101,9 +118,21 @@ namespace Nevermind.UI
             }
         }
 
-        public void SetInputScheme(int scheme)
+        public void SetInputScheme(int schemeInd)
         {
-            //TODO bind to actual settings
+            InputControlScheme scheme = playerInput.actions.controlSchemes[schemeInd];
+            playerInput.SwitchCurrentControlScheme(scheme.name, schemeInd < 2 ? Keyboard.current : Gamepad.current);
+            PlayerPrefs.SetInt(ControlScheme, schemeInd);
+            Debug.Log("Switched to scheme: " + scheme.name);
+            
+            controlSchemeDropdown.value = schemeInd;
+        }
+
+        public void UpdateControlOptions()
+        {
+            // Assume that if the player connected a gamepad they want to use it
+            if (Gamepad.current != null)
+                SetInputScheme(2);
         }
     }
 }
