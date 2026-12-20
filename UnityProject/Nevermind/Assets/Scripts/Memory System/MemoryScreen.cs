@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+using System;
 using UnityEngine;
 
 namespace Nevermind.MemorySystem
@@ -17,10 +17,7 @@ namespace Nevermind.MemorySystem
         {
             if (!other.CompareTag(playerTag)) return;
 
-            List<Memory> mems = MemoryManager.Instance.GetMemories();
-            foreach (Memory mem in mems)
-                MemoryManager.Instance.Forget(mem, false);
-            
+            MemoryManager.Instance.SetMemories(Array.Empty<Memory>());
         }
     }
 }

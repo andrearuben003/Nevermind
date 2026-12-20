@@ -82,7 +82,6 @@ namespace Nevermind.UI
         {
             Time.timeScale = 1;
             Cursor.lockState = CursorLockMode.None;
-            RespawnManager.Instance.DestroySelf();
             SceneManager.LoadScene("Main Menu"); 
         }
     }

@@ -33,6 +33,9 @@ namespace Nevermind.UI
 
         private void Awake()
         {
+            if (PlayerPrefs.HasKey(PlayerPrefsKeys.Completed))
+                shownReserveSlots = Mathf.Max(PlayerPrefs.GetInt(PlayerPrefsKeys.Completed), shownReserveSlots);
+            
             for (int i = shownReserveSlots + 1; i < memoryIcons.Length; i++)
                 memoryIcons[i].transform.parent.gameObject.SetActive(false);
         }

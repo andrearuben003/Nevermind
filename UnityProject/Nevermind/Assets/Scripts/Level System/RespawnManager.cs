@@ -1,9 +1,7 @@
-using System.Collections.Generic;
 using System.Linq;
 using Nevermind.MemorySystem;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.InputSystem.Interactions;
 using UnityEngine.SceneManagement;
 
 namespace Nevermind.LevelSystem
@@ -15,47 +13,33 @@ namespace Nevermind.LevelSystem
         [SerializeField, Min(1)]
         private float reloadPressSeconds = 2f;
         
-        private int recordedCameraIndex = -1;
-        private Vector3 recordedPosition;
-        private List<Memory> recordedMemories;
-        
         private void Awake()
         {
             if (Instance == null)
-            {
                 Instance = this;
-                DontDestroyOnLoad(gameObject);
-            }
             else
                 Destroy(gameObject);
         }
 
-        private void OnEnable()
+        private void Start()
         {
-            SceneManager.sceneLoaded += onSceneLoaded;
-        }
+            if (!PlayerPrefs.HasKey(PlayerPrefsKeys.Checkpoint)) return;
+            
+            CheckpointRecording recording = JsonUtility.FromJson<CheckpointRecording>(PlayerPrefs.GetString(PlayerPrefsKeys.Checkpoint));
 
-        private void OnDisable()
-        {
-            SceneManager.sceneLoaded -= onSceneLoaded;
-        }
-        
-        private void onSceneLoaded(Scene scene, LoadSceneMode mode)
-        {
-            //Bind to the reload input
-            PlayerInput input = GameObject.Find("Input Manager").GetComponent<PlayerInput>();
-            input.actions["Reload"].started += reload;
-            input.actions["Reload"].canceled += reload;
-            
-            if (recordedMemories == null) return;
-            
-            MemoryManager.Instance.transform.position = recordedPosition;
-            MemoryManager.Instance.SetMemories(recordedMemories);
-            RoomManager.Instance.SwitchRoom(recordedCameraIndex);
+            if (recording.LevelName != SceneManager.GetActiveScene().name)
+            {
+                Debug.LogWarning("Checkpoint recording has different level name: " + recording.LevelName);
+                return;
+            }
+                
+            RoomManager.Instance.SwitchRoom(recording.CameraIndex);
+            MemoryManager.Instance.transform.position = recording.Position;
+            MemoryManager.Instance.SetMemories(recording.Memories);
         }
 
         private float holdTimer;
-        private void reload(InputAction.CallbackContext context)
+        public void Reload(InputAction.CallbackContext context)
         {
             if (context.started)
                 holdTimer = Time.time;
@@ -72,18 +56,26 @@ namespace Nevermind.LevelSystem
 
         public void RecordPlayer(Vector3 respawnPosition)
         {
-            recordedCameraIndex = RoomManager.Instance.CurrentRoomIndex;
-            recordedPosition = respawnPosition;
-            recordedMemories = MemoryManager.Instance.GetMemories();
+            CheckpointRecording recording = new()
+            {
+                LevelName = SceneManager.GetActiveScene().name,
+                CameraIndex = RoomManager.Instance.CurrentRoomIndex,
+                Position = respawnPosition,
+                Memories = MemoryManager.Instance.GetMemories()
+            };
+            PlayerPrefs.SetString(PlayerPrefsKeys.Checkpoint, JsonUtility.ToJson(recording));
             
-            Debug.Log($"Player recorded as: CamIndex: {recordedCameraIndex}, Position: {recordedPosition}, Memories: " +
-                      $"[{recordedMemories.Select(m => m.ToString()).Aggregate("", (m1, m2) => m1 + ", " + m2)}]");
+            Debug.Log($"Player recorded as: CamIndex: {recording.CameraIndex}, Position: {recording.Position}, Memories: " +
+                      $"[{recording.Memories.Select(m => m.ToString()).Aggregate("", (m1, m2) => m1 + ", " + m2)}]");
         }
-
-        public void DestroySelf()
-        {
-            Instance = null;
-            Destroy(gameObject);
-        }
+    }
+    
+    [System.Serializable]
+    public class CheckpointRecording
+    {
+        public string LevelName;
+        public int CameraIndex;
+        public Vector3 Position;
+        public Memory[] Memories;
     }
 }
