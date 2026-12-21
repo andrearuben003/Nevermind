@@ -80,11 +80,11 @@ namespace Nevermind.MemorySystem
             bubble.GetComponent<ThoughtBubble>().Initialize(memory);
         }
         
-        public List<Memory> GetMemories() => rememberedMemories.ToList();
+        public Memory[] GetMemories() => rememberedMemories.ToArray();
 
         /// Makes the player forget all their current memories and replaces them with new ones.
         /// <param name="newMemories">The memories the player should have.</param>
-        public void SetMemories(List<Memory> newMemories)
+        public void SetMemories(Memory[] newMemories)
         {
             foreach (Memory memory in rememberedMemories.ToList())
                 Forget(memory, false);
