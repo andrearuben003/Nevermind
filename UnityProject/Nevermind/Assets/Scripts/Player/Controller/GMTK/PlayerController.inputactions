@@ -82,7 +82,7 @@
                     "id": "9f4f3707-197f-4f56-8a5d-944328783947",
                     "expectedControlType": "",
                     "processors": "",
-                    "interactions": "Hold(duration=0.2),Tap",
+                    "interactions": "Tap(duration=0.2),Hold(duration=0.2)",
                     "initialStateCheck": false,
                     "priority": 0
                 },

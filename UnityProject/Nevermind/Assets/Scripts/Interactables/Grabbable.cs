@@ -58,6 +58,7 @@ namespace Nevermind.Interactables
             if (isOverlapping) return true;
             
             IsGrabbed = !IsGrabbed;
+            rb.linearVelocity = Vector2.zero;
             return IsGrabbed;
         }
 
