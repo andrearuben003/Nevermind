@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Nevermind.Audio;
 using UnityEngine;
 
 namespace Nevermind.MemorySystem
@@ -18,8 +19,13 @@ namespace Nevermind.MemorySystem
             if (!other.CompareTag(playerTag)) return;
 
             List<Memory> mems = MemoryManager.Instance.GetMemories();
+
+            if (mems.Count > 0)
+                AudioManager.Play(SFX.MemoryScreen);
+            
             foreach (Memory mem in mems)
                 MemoryManager.Instance.Forget(mem, false);
+            
             
         }
     }

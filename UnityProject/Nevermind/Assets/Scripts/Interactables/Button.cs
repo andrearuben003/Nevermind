@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using System.Collections;
+using Nevermind.Audio;
 using UnityEngine.Events;
 
 namespace Nevermind.Interactables
@@ -24,6 +25,8 @@ namespace Nevermind.Interactables
         private IEnumerator pressButton()
         {
             OnPressed?.Invoke();
+
+            AudioManager.Play(SFX.Button);
 
             float timeRemaining = activeDurationSeconds;
             

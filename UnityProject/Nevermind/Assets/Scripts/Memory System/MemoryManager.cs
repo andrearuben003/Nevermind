@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using Nevermind.Audio;
 using UnityEngine;
 
 namespace Nevermind.MemorySystem
@@ -51,6 +52,8 @@ namespace Nevermind.MemorySystem
             if (rememberedMemories.Contains(memory)) return;
             
             Debug.Log("Remembering memory: " + memory);
+
+            AudioManager.Play(SFX.MemoryTaken);
             
             rememberedMemories.Add(memory);
             RememberedMemory?.Invoke(memory);

@@ -15,3 +15,17 @@ MonoBehaviour:
   audioClips:
   - Item1: 0
     Item2: {fileID: 8300000, guid: f08deec46a17c2e45b88301f76e1086f, type: 3}
+  - Item1: 1
+    Item2: {fileID: 8300000, guid: f4caa40228299744f91eafb7fab4bfac, type: 3}
+  - Item1: 2
+    Item2: {fileID: 8300000, guid: 36ab823dbbd4b0847a336192d3025f9e, type: 3}
+  - Item1: 4
+    Item2: {fileID: 8300000, guid: f960dcfa9d921724fb99f526e31203e3, type: 3}
+  - Item1: 3
+    Item2: {fileID: 8300000, guid: 8737643aa45be6941b04846b4b1670e4, type: 3}
+  - Item1: 10
+    Item2: {fileID: 8300000, guid: 36088215b455cef4388e414f5a829a1d, type: 3}
+  - Item1: 11
+    Item2: {fileID: 8300000, guid: 407cb08cc74f8fa4a866fe9b1517b110, type: 3}
+  - Item1: 9
+    Item2: {fileID: 8300000, guid: 3ab138fdf6554b8498ba221fe23981d0, type: 3}

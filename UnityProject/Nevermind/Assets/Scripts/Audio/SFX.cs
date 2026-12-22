@@ -9,6 +9,7 @@ namespace Nevermind.Audio
         Step,
         MemoryTaken,
         MemoryDrop,
+        MemoryScreen,
         BoxGrab,
         BoxLaunch,
         BoxBreak,

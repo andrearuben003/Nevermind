@@ -60,6 +60,7 @@ namespace Nevermind.UI
             masterSlider.value = volume;
             masterIF.text = volume.ToString();
             PlayerPrefs.SetFloat(MasterVol, volume);
+            Debug.Log("SetMasVolumeString: " + volume + " - " + PlayerPrefs.GetFloat("MasterVolume"));
         }
         public void SetMasterVolume(string volume)
         {
@@ -124,7 +125,6 @@ namespace Nevermind.UI
             playerInput.SwitchCurrentControlScheme(scheme.name, schemeInd < 2 ? Keyboard.current : Gamepad.current);
             PlayerPrefs.SetInt(ControlScheme, schemeInd);
             Debug.Log("Switched to scheme: " + scheme.name);
-            
             controlSchemeDropdown.value = schemeInd;
         }
 

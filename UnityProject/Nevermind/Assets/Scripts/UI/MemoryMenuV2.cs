@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
+using Nevermind.Audio;
 using Nevermind.MemorySystem;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -76,6 +77,8 @@ namespace Nevermind.UI
         public void ForgetSelected(InputAction.CallbackContext context)
         {
             if (!context.started || rememberedMemories.Count == 0) return;
+            
+            AudioManager.Play(SFX.MemoryDrop);
             
             MemoryManager.Instance.Forget(rememberedMemories.First());
         }
