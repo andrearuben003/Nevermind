@@ -1,7 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 namespace Nevermind.PlatformSurfaces
 {
@@ -9,7 +8,9 @@ namespace Nevermind.PlatformSurfaces
     {
         [SerializeField, Min(0)] 
         private float bounceSpeed = 10;
-
+        [SerializeField, Tooltip("If true, bounces will occur only along the surfaces vertical, instead of along the contact normal.")]
+        private bool verticalBouncing = true;
+        
         [Header("Player Modifiers")]
         [SerializeField, Range(4, 10)]
         private float bounceGravity = 5;
@@ -33,11 +34,23 @@ namespace Nevermind.PlatformSurfaces
             Collider2D col = other.collider;
             if (col.attachedRigidbody == rb || !col.attachedRigidbody)
                 return;
-        
+
+            Vector2 bounce;
             List<ContactPoint2D> contacts = new();
             other.GetContacts(contacts);
-            Vector2 normalAvg = contacts.Aggregate(Vector2.zero, (current, contact) => current + contact.normal) / contacts.Count;
-            Vector2 bounce = -normalAvg * bounceSpeed;
+            Vector2 normalAvg = contacts.Aggregate(Vector2.zero, (current, contact) => current + contact.normal) /
+                                contacts.Count;
+            if (verticalBouncing)
+            {
+                const float VERT_THRESHOLD = 0.1f;
+                if (Vector2.Dot(transform.up, -normalAvg) <= VERT_THRESHOLD) return;
+
+                bounce = transform.up;
+            }
+            else 
+                bounce = -normalAvg;
+            
+            bounce *= bounceSpeed;
 
             if(rb.bodyType == RigidbodyType2D.Dynamic)
                 rb.AddForce(-bounce, ForceMode2D.Impulse);
