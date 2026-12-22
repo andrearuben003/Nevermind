@@ -31,7 +31,11 @@ namespace Nevermind.LevelSystem
             regularBlend = cinemachineBrain.DefaultBlend;
             for (int i = 0; i < rooms.Count; i++)
             {
-                if (i == CurrentRoomIndex) continue;
+                if (i == CurrentRoomIndex)
+                {
+                    rooms[i].EnableRoom();
+                    continue;
+                }
                 rooms[i].DisableRoom();
             }
         }

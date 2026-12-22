@@ -1,3 +1,4 @@
+using System;
 using Unity.Cinemachine;
 using UnityEngine;
 
@@ -5,6 +6,11 @@ namespace Nevermind.LevelSystem
 {
     public class Room : MonoBehaviour
     {
+        public static event Action<int, string> RoomActivated;
+        
+        [SerializeField]
+        private string roomTitle = "Add Room Title";
+        [Space]
         [SerializeField]
         private CinemachineCamera roomCamera;
         [SerializeField, Tooltip("If true, the controlled Bodies will contain all of the rigidbodies in the room's children.")]
@@ -31,6 +37,8 @@ namespace Nevermind.LevelSystem
             
             foreach (Behaviour component in controlledComponents)
                 component.enabled = true;
+            
+            RoomActivated?.Invoke((transform.GetSiblingIndex() + 1) / 2, roomTitle);
         }
 
         /// Disables the room's camera and its controlled components and sets its controlled bodies to kinematic.

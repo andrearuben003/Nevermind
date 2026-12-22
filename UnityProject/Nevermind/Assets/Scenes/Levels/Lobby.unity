@@ -10814,6 +10814,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 309729613889395827, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
+      propertyPath: levelChar
+      value: L
+      objectReference: {fileID: 0}
+    - target: {fileID: 309729613889395827, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
+      propertyPath: ignoreRoomNum
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4561684191077281294, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
       propertyPath: shownReserveSlots
       value: 4
@@ -10896,6 +10904,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4840488194483279094, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606718875559367387, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
+      propertyPath: m_SizeDelta.x
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8052305027620668959, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
@@ -14163,6 +14175,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0fcb9ee960f57a40b76ecd3f559b58d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
+  roomTitle: Temple Hub
   roomCamera: {fileID: 1501545212}
   autoCollectBodies: 1
   controlledBodies: []

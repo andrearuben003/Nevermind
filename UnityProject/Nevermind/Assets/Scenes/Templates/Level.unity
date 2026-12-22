@@ -3003,6 +3003,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0fcb9ee960f57a40b76ecd3f559b58d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
+  roomTitle: Room Title Sample
   roomCamera: {fileID: 1501545212}
   autoCollectBodies: 1
   controlledBodies: []
