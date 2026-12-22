@@ -12893,6 +12893,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 678c3432d70f6704b89300853ef0910f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.RoomManager
+  cinemachineBrain: {fileID: 468135425}
   rooms:
   - {fileID: 1261253164}
   - {fileID: 150392194}
@@ -13694,6 +13695,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.PlatformSurfaces.RubberSurface
   bounceSpeed: 10
+  verticalBouncing: 1
   bounceGravity: 5
   playerMultiplier: 4
   holdJumpMultiplier: 4

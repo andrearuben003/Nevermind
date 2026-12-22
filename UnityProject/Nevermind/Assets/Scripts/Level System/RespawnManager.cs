@@ -33,7 +33,7 @@ namespace Nevermind.LevelSystem
                 return;
             }
                 
-            RoomManager.Instance.SwitchRoom(recording.CameraIndex);
+            RoomManager.Instance.CutToRoom(recording.CameraIndex);
             MemoryManager.Instance.transform.position = recording.Position;
             MemoryManager.Instance.SetMemories(recording.Memories);
         }
