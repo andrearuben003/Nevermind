@@ -195,6 +195,7 @@ MonoBehaviour:
     m_RotationOrder: 4
   rightOffset: 40
   levelChar: 
+  ignoreRoomNum: 0
   titleText: {fileID: 5629976695931072940}
   backgroundImage: {fileID: 1143820064911457261}
 --- !u!1 &5064215679084834113
@@ -1363,33 +1364,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7845173877644267326, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 3802216352561944065}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
 --- !u!224 &1624555048967856278 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7293477101073932614, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
   m_PrefabInstance: {fileID: 8339601024490586576}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &2261826130750721774 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7845173877644267326, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
-  m_PrefabInstance: {fileID: 8339601024490586576}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &3802216352561944065
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2261826130750721774}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d9361635d4491c041afcf49cad42c4d2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.UI.ControlSchemeToggle
 --- !u!114 &2357469441365395855 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5983981005849135199, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}

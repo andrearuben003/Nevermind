@@ -113,10 +113,14 @@ namespace Nevermind.UI
 
         public void SetInputScheme(int schemeInd)
         {
-            InputControlScheme scheme = playerInput.actions.controlSchemes[schemeInd];
-            playerInput.SwitchCurrentControlScheme(scheme.name, schemeInd < 2 ? Keyboard.current : Gamepad.current);
+            if (playerInput)
+            {
+                InputControlScheme scheme = playerInput.actions.controlSchemes[schemeInd];
+                playerInput.SwitchCurrentControlScheme(scheme.name, schemeInd < 2 ? Keyboard.current : Gamepad.current);
+                Debug.Log("Switched to scheme: " + scheme.name);
+            }
+
             PlayerPrefs.SetInt(PlayerPrefsKeys.ControlScheme, schemeInd);
-            Debug.Log("Switched to scheme: " + scheme.name);
             
             controlSchemeDropdown.value = schemeInd;
         }
