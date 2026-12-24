@@ -101,8 +101,10 @@ namespace Nevermind.Lights
                     return i;
                 }
                 
-                // Skip triggers
-                if (currentCollider.isTrigger) continue;
+                // Skip triggers, but not screens or mirrors
+                if (currentCollider.isTrigger && 
+                    !currentCollider.CompareTag("Screen") &&
+                    !currentCollider.CompareTag("Mirror")) continue;
 
                 return i;
             }
@@ -153,17 +155,23 @@ namespace Nevermind.Lights
                 }
 
                 RaycastHit2D hit = RaycastHits[hitIndex];
-                BeamPoints.Add(hit.point);
                 
                 if (JustEnteredGravity) {
                     // don't stop after hitting gravity
                     currentOrigin = hit.point + currentDirection * hitCollisionEpsilon;
+                    BeamPoints.Add(currentOrigin);
                     continue;
                 }
 
-                if (!hit.collider.CompareTag("Mirror")) break;
+                if (!hit.collider.CompareTag("Mirror"))
+                {
+                    currentOrigin = hit.point;
+                    BeamPoints.Add(currentOrigin);
+                    break;
+                }
 
                 currentOrigin = hit.point + hit.normal * hitCollisionEpsilon;
+                BeamPoints.Add(currentOrigin);
                 currentDirection = Vector2.Reflect(currentDirection, hit.normal);
             }
         }

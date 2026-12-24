@@ -12,6 +12,7 @@ TagManager:
   - Gravity
   - Wall
   - Rubber
+  - Screen
   layers:
   - Default
   - TransparentFX
