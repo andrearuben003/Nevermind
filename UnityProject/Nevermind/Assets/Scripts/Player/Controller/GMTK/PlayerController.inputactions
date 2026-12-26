@@ -122,6 +122,17 @@
                 },
                 {
                     "name": "",
+                    "id": "484ec00c-80d3-426c-9288-53cde5746a3f",
+                    "path": "<Keyboard>/c",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";WASD Movement",
+                    "action": "Forget Selected Memory",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "232020ca-bbeb-444d-bb85-04ce1e0aa11b",
                     "path": "<Keyboard>/q",
                     "interactions": "",
