@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 4476046739365065726}
   - component: {fileID: 5158818251587979674}
   - component: {fileID: 5513168196016887470}
-  m_Layer: 6
+  m_Layer: 7
   m_Name: Light Em.
   m_TagString: Light
   m_Icon: {fileID: 0}
@@ -223,7 +223,7 @@ GameObject:
   - component: {fileID: 400536359798528749}
   - component: {fileID: 6301328395622036587}
   - component: {fileID: 5238598896441141817}
-  m_Layer: 6
+  m_Layer: 7
   m_Name: Contaminated Em.
   m_TagString: Light
   m_Icon: {fileID: 0}
@@ -429,7 +429,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1023161424766754773}
   - component: {fileID: 7779598670807112559}
-  m_Layer: 6
+  m_Layer: 7
   m_Name: Base
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -519,7 +519,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2610458827471073398}
-  m_Layer: 6
+  m_Layer: 7
   m_Name: Graphics
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -553,7 +553,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7109100275710861905}
   - component: {fileID: 6624923884032894766}
-  m_Layer: 6
+  m_Layer: 7
   m_Name: Tip
   m_TagString: Untagged
   m_Icon: {fileID: 0}
