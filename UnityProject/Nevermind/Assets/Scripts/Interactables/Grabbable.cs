@@ -33,7 +33,8 @@ namespace Nevermind.Interactables
             }
         }
         
-        private bool isOverlapping;
+        [HideInInspector]
+        public bool IsOverlapping;
 
         private void Awake()
         {
@@ -55,7 +56,7 @@ namespace Nevermind.Interactables
         
         public override bool Interact()
         {
-            if (isOverlapping) return true;
+            if (IsOverlapping) return true;
             
             IsGrabbed = !IsGrabbed;
             
@@ -73,7 +74,7 @@ namespace Nevermind.Interactables
                 return true;
             }
             
-            if (isOverlapping) return true;
+            if (IsOverlapping) return true;
             
             IsGrabbed = false;
             rb.linearVelocity = new Vector2(throwDirection.x * playerTransform.localScale.x, throwDirection.y).normalized * throwForce;
@@ -85,13 +86,13 @@ namespace Nevermind.Interactables
         private void OnTriggerExit2D(Collider2D other)
         {
             if (other.isTrigger) return;
-            isOverlapping = false;
+            IsOverlapping = false;
         }
 
         private void OnTriggerStay2D(Collider2D other)
         {
             if (other.isTrigger) return;
-            isOverlapping = true;
+            IsOverlapping = true;
         }
     }
 }
