@@ -43,7 +43,7 @@ public class RadialLayout : LayoutGroup {
     protected override void OnValidate()
     {
         base.OnValidate();
-        CalculateRadial();
+        //CalculateRadial();
     }
     #endif
     void CalculateRadial()
