@@ -8,7 +8,9 @@ namespace Nevermind.UI
     public class SettingsMenu : MonoBehaviour
     {
         [SerializeField]
-        private GameObject pauseMenu;
+        private GameObject menuPanel;
+        [SerializeField]
+        private GameObject pauseMenuPanel;
         [SerializeField]
         private Slider masterSlider;
         [SerializeField]
@@ -44,8 +46,8 @@ namespace Nevermind.UI
 
         public void Close()
         {
-            gameObject.SetActive(false);
-            pauseMenu.SetActive(true);
+            menuPanel.SetActive(false);
+            pauseMenuPanel.SetActive(true);
         }
         
         public void SetMasterVolume(float volume)

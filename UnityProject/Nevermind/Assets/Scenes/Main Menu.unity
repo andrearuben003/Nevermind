@@ -642,10 +642,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2129518102944542825, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -300
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2543443944515663849, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
       propertyPath: pauseMenu
+      value: 
+      objectReference: {fileID: 984824688}
+    - target: {fileID: 2543443944515663849, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
+      propertyPath: pauseMenuPanel
       value: 
       objectReference: {fileID: 984824688}
     - target: {fileID: 2961035560270216928, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
@@ -734,7 +738,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4226987684052494497, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -380
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4688559743404969901, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
       propertyPath: m_Name
@@ -742,7 +746,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4688559743404969901, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4753288572792312570, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
       propertyPath: m_AnchorMax.x
@@ -790,7 +794,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5297662726966307274, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -100
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5432820518802299566, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
       propertyPath: m_AnchorMax.y
@@ -810,7 +814,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5432820518802299566, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -220
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6455227560969261563, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
       propertyPath: m_AnchorMax.y
@@ -982,7 +986,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7674374470730787308, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7861454892593701155, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
       propertyPath: m_AnchorMax.y
@@ -1146,7 +1150,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9141355724206545895, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -160
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1425,11 +1429,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 500, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!1 &619628295 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4688559743404969901, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
-  m_PrefabInstance: {fileID: 296103520}
-  m_PrefabAsset: {fileID: 0}
 --- !u!224 &619628296 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7293477101073932614, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
@@ -1908,7 +1907,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 619628295}
+      - m_Target: {fileID: 832251158}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
@@ -2015,6 +2014,11 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 500, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &832251158 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7674374470730787308, guid: 7a1882292edb7bb40a3451c69d38a556, type: 3}
+  m_PrefabInstance: {fileID: 296103520}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &984824688
 GameObject:
   m_ObjectHideFlags: 0
