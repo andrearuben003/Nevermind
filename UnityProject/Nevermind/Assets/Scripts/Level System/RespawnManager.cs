@@ -63,7 +63,7 @@ namespace Nevermind.LevelSystem
                 Position = respawnPosition,
                 Memories = MemoryManager.Instance.GetMemories()
             };
-            PlayerPrefs.SetString(PlayerPrefsKeys.Checkpoint, JsonUtility.ToJson(recording));
+            PlayerPrefs.SetString(PlayerPrefsKeys.Checkpoint, JsonUtility.ToJson(recording, true));
             
             Debug.Log($"Player recorded as: CamIndex: {recording.CameraIndex}, Position: {recording.Position}, Memories: " +
                       $"[{recording.Memories.Select(m => m.ToString()).Aggregate("", (m1, m2) => m1 + ", " + m2)}]");
