@@ -154,6 +154,7 @@ GameObject:
   - component: {fileID: 3227675242414009789}
   - component: {fileID: 6748989200338140357}
   - component: {fileID: 8298351731987293234}
+  - component: {fileID: -1563812393342459911}
   m_Layer: 10
   m_Name: "Mirror 45\xB0"
   m_TagString: Mirror
@@ -290,3 +291,15 @@ MonoBehaviour:
   throwForce: 10
   throwDirection: {x: 0.25, y: 5}
   IsOverlapping: 0
+--- !u!114 &-1563812393342459911
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5852385372732570457}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b14b7c74ca02840468b6e56ab77b63f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Killable
