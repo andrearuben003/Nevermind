@@ -21,6 +21,8 @@ namespace Nevermind.MemorySystem
         private List<Memory> rememberedMemories = new();
         [SerializeField]
         private GameObject thoughtBubblePrefab;
+        [SerializeField]
+        private Vector3 bubbleSpawnOffset = new(0, 1.2f, 0);
         
         private void Awake()
         {
@@ -76,7 +78,7 @@ namespace Nevermind.MemorySystem
         
         private void spawnThoughtBubble(Memory memory)
         {
-            GameObject bubble = Instantiate(thoughtBubblePrefab, transform.position, Quaternion.identity);
+            GameObject bubble = Instantiate(thoughtBubblePrefab, transform.position + bubbleSpawnOffset, Quaternion.identity);
             bubble.GetComponent<ThoughtBubble>().Initialize(memory);
         }
         
