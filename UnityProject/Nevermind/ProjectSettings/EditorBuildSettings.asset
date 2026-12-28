@@ -27,7 +27,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Levels/Lobby.unity
     guid: d6fd3fcb160b91e009c085fafc4499bc
   - enabled: 0
-    path: Assets/Scenes/Levels/1 - Boxes.unity
+    path: Assets/Scenes/Levels/Deprecated/1 - Boxes.unity
     guid: 9c70c12e82ab02344b4c283a5ec19f7e
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
