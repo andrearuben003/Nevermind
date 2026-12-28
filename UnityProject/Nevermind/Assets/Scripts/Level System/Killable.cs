@@ -11,6 +11,7 @@ namespace Nevermind.LevelSystem
         /// Invoke the Killed event and destroy the gameObject.
         public virtual void Kill()
         {
+            transform.parent = null;
             Killed?.Invoke();
             AudioManager.Play(SFX.BoxBreak);
             Destroy(gameObject);
