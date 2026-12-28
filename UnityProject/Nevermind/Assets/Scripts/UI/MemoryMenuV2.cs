@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using Nevermind.Audio;
 using Nevermind.MemorySystem;
+using Nevermind.SaveSystem;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
@@ -34,8 +35,7 @@ namespace Nevermind.UI
 
         private void Awake()
         {
-            if (PlayerPrefs.HasKey(PlayerPrefsKeys.Completed))
-                shownReserveSlots = Mathf.Max(PlayerPrefs.GetInt(PlayerPrefsKeys.Completed), shownReserveSlots);
+            shownReserveSlots = Mathf.Max(SaveManager.CompletedLevelCount, shownReserveSlots);
             
             for (int i = shownReserveSlots + 1; i < memoryIcons.Length; i++)
                 memoryIcons[i].transform.parent.gameObject.SetActive(false);

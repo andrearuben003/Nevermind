@@ -7,6 +7,9 @@ namespace Nevermind.LevelSystem
     {
         private TagHandle playerTag;
         
+        [SerializeField]
+        private Vector2 respawnOffset = Vector2.up;
+        
         private void Awake()
         {
             playerTag = TagHandle.GetExistingTag("Player");
@@ -18,7 +21,18 @@ namespace Nevermind.LevelSystem
             
             Debug.Log("Checkpoint reached");
             
-            RespawnManager.Instance.RecordPlayer(transform.position);
+            RespawnManager.Instance.RecordPlayer();
+            gameObject.SetActive(false);
         }
+        
+        public Vector3 GetRespawnPosition() => transform.position + new Vector3(respawnOffset.x, respawnOffset.y);
+        
+        #if UNITY_EDITOR
+        private void OnDrawGizmos()
+        {
+            Gizmos.color = Color.cornflowerBlue;
+            Gizmos.DrawSphere(GetRespawnPosition(), 0.1f);
+        }
+        #endif
     }
 }
