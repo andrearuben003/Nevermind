@@ -1,4 +1,5 @@
 using System.Collections;
+using Nevermind.Audio;
 using UnityEngine;
 
 namespace Nevermind.Interactables
@@ -28,6 +29,7 @@ namespace Nevermind.Interactables
             
             StopAllCoroutines();
             StartCoroutine(animateGate(0));
+            AudioManager.Play(SFX.GateOpened);
         }
 
         public void CloseGate()
@@ -36,8 +38,12 @@ namespace Nevermind.Interactables
             
             StopAllCoroutines();
 
-            if(gameObject.activeInHierarchy) // Trying to solve a bug
-                StartCoroutine(animateGate(initialLocalScaleY)); 
+            if(gameObject.activeInHierarchy)
+            {
+                // Trying to solve a bug
+                StartCoroutine(animateGate(initialLocalScaleY));
+                AudioManager.Play(SFX.GateClosed);
+            } 
         }
 
         private IEnumerator animateGate(float finalScale)

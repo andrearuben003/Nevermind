@@ -92,10 +92,10 @@ namespace Nevermind.Interactables
             
             if (!isPressed && press)
             {
+                AudioManager.Play(SFX.PressurePlatePressed);
                 OnPressed.Invoke();
                 isPressed = true;
-                AudioManager.Play(SFX.PressurePlatePressed);
-            }
+                }
         }
 
         private void checkUnpress()
@@ -106,9 +106,10 @@ namespace Nevermind.Interactables
             
             if (isPressed && unpress)
             {
+                AudioManager.Play(SFX.PressurePlateReleased);
                 OnReleased.Invoke();
                 isPressed = false;
-                AudioManager.Play(SFX.PressurePlateReleased);
+                
             }
         }
 

@@ -11,7 +11,7 @@ namespace Nevermind.Audio
         MemoryDrop,
         MemoryScreen,
         BoxGrab,
-        BoxLaunch,
+        BoxThrow,
         BoxBreak,
         Death,
         Button,

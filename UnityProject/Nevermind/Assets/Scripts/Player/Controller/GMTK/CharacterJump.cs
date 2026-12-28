@@ -220,6 +220,7 @@ public class CharacterJump : MonoBehaviour
         //Create the jump, provided we are on the ground, in coyote time, or have a double jump available
         if (onGround || (coyoteTimeCounter > 0.03f && coyoteTimeCounter < coyoteTime) || canJumpAgain)
         {
+            AudioManager.Play(SFX.Jump);
             desiredJump = false;
             jumpBufferCounter = 0;
             coyoteTimeCounter = 0;
@@ -251,7 +252,7 @@ public class CharacterJump : MonoBehaviour
                 juice.jumpEffects();
             }
             
-            AudioManager.Play(SFX.Jump);
+            
             Debug.Log("Playing jump");
         }
 

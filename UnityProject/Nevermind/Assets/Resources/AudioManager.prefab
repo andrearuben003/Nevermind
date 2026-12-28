@@ -45,3 +45,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.Audio.AudioManager
   soundsSO: {fileID: 11400000, guid: 9e12bedc931bdc948bb821dc74c2ffd7, type: 2}
+  musicSO: {fileID: 11400000, guid: b4b3f1c8937b43b4381ea0dbbd09f00f, type: 2}
