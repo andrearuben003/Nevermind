@@ -1,3 +1,4 @@
+using System.Linq;
 using Nevermind.Audio;
 using UnityEngine;
 
@@ -58,6 +59,9 @@ namespace Nevermind.Interactables
         public override bool Interact()
         {
             if (IsOverlapping) return true;
+
+            // Block the interaction if there is an object between grabbable and player (e.g. a gate)
+            if (lineToPlayerIsBlocked()) return IsGrabbed;
             
             IsGrabbed = !IsGrabbed;
             
@@ -71,6 +75,9 @@ namespace Nevermind.Interactables
 
         public override bool InteractHoldStart()
         {
+            // Block the interaction if there is an object between grabbable and player (e.g. a gate)
+            if (lineToPlayerIsBlocked()) return IsGrabbed;
+            
             if (!isGrabbed)
             {
                 IsGrabbed = true;
@@ -97,6 +104,13 @@ namespace Nevermind.Interactables
         {
             if (other.isTrigger) return;
             IsOverlapping = true;
+        }
+
+        private bool lineToPlayerIsBlocked()
+        {
+            Vector2 toPlayer = playerTransform.position - transform.position;
+            return Physics2D.RaycastAll(transform.position, toPlayer.normalized, toPlayer.magnitude)
+                .Any(hit => hit.transform != playerTransform && hit.transform != transform && !hit.collider.isTrigger);
         }
     }
 }
