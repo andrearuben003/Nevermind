@@ -74,6 +74,7 @@ namespace Nevermind.UI
             
             if (SelectedIndex < 0 || SelectedIndex >= menuEntries.Count) return;
             
+            
             Memory selectedMem = memoryEntryParent.GetChild(SelectedIndex).GetComponent<MemoryMenuItem>().Memory;
             MemoryManager.Instance.Forget(selectedMem);
         }

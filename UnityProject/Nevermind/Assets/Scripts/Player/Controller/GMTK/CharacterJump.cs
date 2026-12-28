@@ -1,3 +1,4 @@
+using Nevermind.Audio;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -219,10 +220,11 @@ public class CharacterJump : MonoBehaviour
         //Create the jump, provided we are on the ground, in coyote time, or have a double jump available
         if (onGround || (coyoteTimeCounter > 0.03f && coyoteTimeCounter < coyoteTime) || canJumpAgain)
         {
+            AudioManager.Play(SFX.Jump);
             desiredJump = false;
             jumpBufferCounter = 0;
             coyoteTimeCounter = 0;
-
+    
             //If we have double jump on, allow us to jump again (but only once)
             canJumpAgain = (maxAirJumps == 1 && canJumpAgain == false);
 
@@ -249,6 +251,9 @@ public class CharacterJump : MonoBehaviour
                 //Apply the jumping effects on the juice script
                 juice.jumpEffects();
             }
+            
+            
+            Debug.Log("Playing jump");
         }
 
         if (jumpBuffer == 0)
@@ -256,6 +261,8 @@ public class CharacterJump : MonoBehaviour
             //If we don't have a jump buffer, then turn off desiredJump immediately after hitting jumping
             desiredJump = false;
         }
+
+        
     }
 
     /*

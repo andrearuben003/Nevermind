@@ -1,3 +1,4 @@
+using Nevermind.Audio;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -27,6 +28,7 @@ namespace Nevermind.LevelSystem
             PlayerPrefs.SetInt(PlayerPrefsKeys.Completed, completion);
             PlayerPrefs.DeleteKey(PlayerPrefsKeys.Checkpoint);
             
+            AudioManager.Play(SFX.FinishLevel);
             SceneManager.LoadScene(LobbySceneIndex);
         }
     }

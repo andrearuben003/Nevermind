@@ -1,3 +1,4 @@
+using Nevermind.Audio;
 using UnityEngine;
 
 namespace Nevermind.LevelSystem
@@ -15,7 +16,10 @@ namespace Nevermind.LevelSystem
         private void OnCollisionEnter2D(Collision2D other)
         {
             if (other.gameObject.CompareTag(playerTag))
+            {
+                AudioManager.Play(SFX.Death);
                 RespawnManager.Instance.Reload();
+            }
             else if (other.gameObject.TryGetComponent(out Killable killable))
                 killable.Kill();
         }

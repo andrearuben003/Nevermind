@@ -1,3 +1,6 @@
+using System;
+using System.Collections.Generic;
+using Nevermind.Audio;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -55,6 +58,7 @@ namespace Nevermind.UI
             masterSlider.value = volume;
             masterIF.text = volume.ToString();
             PlayerPrefs.SetFloat(PlayerPrefsKeys.MasterVol, volume);
+            AudioManager.CheckMusicVolume();
         }
         public void SetMasterVolume(string volume)
         {
@@ -76,6 +80,7 @@ namespace Nevermind.UI
             musicSlider.value = volume;
             musicIF.text = volume.ToString();
             PlayerPrefs.SetFloat(PlayerPrefsKeys.MusicVol, volume);
+            AudioManager.CheckMusicVolume();
         }
         public void SetMusicVolume(string volume)
         {

@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using Nevermind.Audio;
 using Nevermind.Gravity;
 using UnityEngine;
 using UnityEngine.Events;
@@ -91,9 +92,10 @@ namespace Nevermind.Interactables
             
             if (!isPressed && press)
             {
+                AudioManager.Play(SFX.PressurePlatePressed);
                 OnPressed.Invoke();
                 isPressed = true;
-            }
+                }
         }
 
         private void checkUnpress()
@@ -104,8 +106,10 @@ namespace Nevermind.Interactables
             
             if (isPressed && unpress)
             {
+                AudioManager.Play(SFX.PressurePlateReleased);
                 OnReleased.Invoke();
                 isPressed = false;
+                
             }
         }
 

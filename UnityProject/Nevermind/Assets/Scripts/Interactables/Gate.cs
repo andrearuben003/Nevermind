@@ -1,4 +1,5 @@
 using System.Collections;
+using Nevermind.Audio;
 using UnityEngine;
 
 namespace Nevermind.Interactables
@@ -14,6 +15,8 @@ namespace Nevermind.Interactables
         private Collider2D gateCollider;
         [SerializeField] 
         private bool startOpen = false;
+
+        private bool starting = true;
 
         private float initialLocalScaleY;
 
@@ -33,6 +36,7 @@ namespace Nevermind.Interactables
             
             StopAllCoroutines();
             StartCoroutine(animateGate(0));
+            AudioManager.Play(SFX.GateOpened);
         }
 
         public void CloseGate()
@@ -41,8 +45,17 @@ namespace Nevermind.Interactables
             
             StopAllCoroutines();
 
-            if(gameObject.activeInHierarchy) // Trying to solve a bug
-                StartCoroutine(animateGate(initialLocalScaleY)); 
+            if(gameObject.activeInHierarchy)
+            {
+                // Trying to solve a bug
+                StartCoroutine(animateGate(initialLocalScaleY));
+                if (starting)
+                {
+                    starting = false;
+                    return;
+                } 
+                AudioManager.Play(SFX.GateClosed);
+            } 
         }
 
         private IEnumerator animateGate(float finalScale)
