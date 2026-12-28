@@ -1,4 +1,6 @@
 using System;
+using System.Collections.Generic;
+using System.Linq;
 using Unity.Cinemachine;
 using UnityEngine;
 
@@ -7,25 +9,48 @@ namespace Nevermind.LevelSystem
     public class Room : MonoBehaviour
     {
         public static event Action<int, string> RoomActivated;
+
+        private enum BodyCollectionMode
+        {
+            Manual,
+            AutomaticOnce,
+            AutomaticOnRoomChange
+        }
+
+        private enum ComponentCollectionMode
+        {
+            Manual,
+            AddSpawners
+        }
         
         [SerializeField]
         private string roomTitle = "Add Room Title";
         [Space]
         [SerializeField]
         private CinemachineCamera roomCamera;
-        [SerializeField, Tooltip("If true, the controlled Bodies will contain all of the rigidbodies in the room's children.")]
-        private bool autoCollectBodies = true;
+        [SerializeField, Tooltip("How should bodies be added to the controlled list:\n" +
+                                 "MANUAL: Insert the bodies manually\n" +
+                                 "AUTOMATIC ONCE: Add all the rigidbodies in the room's children once on Awake\n" +
+                                 "AUTOMATIC ON ROOM CHANGE: Add all the rigidbodies in the room's children whenever the player enters/exits the room")]
+        private BodyCollectionMode bodyCollectionMode = BodyCollectionMode.AutomaticOnce;
         [SerializeField, Tooltip("Rigidbodies that will be set to dynamic/kinematic when the player enters/exits the room.")]
-        private Rigidbody2D[] controlledBodies;
+        private List<Rigidbody2D> controlledBodies = new();
+        [SerializeField, Tooltip("How should components be added to the controlled list:\n" +
+                                 "MANUAL: Insert the components manually\n" +
+                                 "ADD SPAWNERS: Add all the spawner components in the room's children automatically once on Awake")]
+        private ComponentCollectionMode componentCollectionMode = ComponentCollectionMode.AddSpawners;
         [SerializeField, Tooltip("Components that will be enabled/disabled when player enters/exits the room.")]
-        private Behaviour[] controlledComponents;
+        private List<Behaviour> controlledComponents = new();
         
-        private bool _alreadyShownTitle = false;
+        private bool _alreadyShownTitle;
 
         private void Awake()
         {
-            if (autoCollectBodies)
-                controlledBodies = transform.GetComponentsInChildren<Rigidbody2D>(true);
+            if (bodyCollectionMode != BodyCollectionMode.Manual)
+                updateBodies();
+            
+            if (componentCollectionMode == ComponentCollectionMode.AddSpawners)
+                controlledComponents.AddRange(transform.GetComponentsInChildren<Spawner>(true));
         }
 
         /// Enables the room's camera and its controlled components and sets its controlled bodies to dynamic.
@@ -33,9 +58,11 @@ namespace Nevermind.LevelSystem
         {
             roomCamera.enabled = true;
             
-            foreach (Rigidbody2D body in controlledBodies)
-                if (body != null)
-                    body.bodyType = RigidbodyType2D.Dynamic;
+            if (bodyCollectionMode == BodyCollectionMode.AutomaticOnRoomChange)
+                updateBodies();
+            
+            foreach (Rigidbody2D body in controlledBodies.Where(body => body != null))
+                body.bodyType = RigidbodyType2D.Dynamic;
             
             foreach (Behaviour component in controlledComponents)
                 component.enabled = true;
@@ -51,9 +78,11 @@ namespace Nevermind.LevelSystem
         {
             roomCamera.enabled = false;
             
-            foreach (Rigidbody2D body in controlledBodies)
+            if (bodyCollectionMode == BodyCollectionMode.AutomaticOnRoomChange)
+                updateBodies();
+            
+            foreach (Rigidbody2D body in controlledBodies.Where(body => body != null))
             {
-                if (body == null) continue;
                 body.bodyType = RigidbodyType2D.Kinematic;
                 body.linearVelocity = Vector2.zero;
                 body.angularVelocity = 0f;
@@ -61,6 +90,12 @@ namespace Nevermind.LevelSystem
             
             foreach (Behaviour component in controlledComponents)
                 component.enabled = false;
+        }
+
+        private void updateBodies()
+        {
+            controlledBodies.Clear();
+            controlledBodies.AddRange(transform.GetComponentsInChildren<Rigidbody2D>(true));
         }
     }
 }

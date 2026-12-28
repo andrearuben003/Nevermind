@@ -11,8 +11,9 @@ namespace Nevermind.MemorySystem
         [SerializeField]
         private Memory memory;
         
-        private void OnEnable()
+        protected override void OnEnable()
         {
+            base.OnEnable();
             MemoryManager.Instance.EliminatedMemory += onBubbleLost;
             ThoughtBubble.BubblePopped += onBubbleLost;
         }
@@ -31,11 +32,10 @@ namespace Nevermind.MemorySystem
         
         protected override void spawn()
         {
-            if (transform.childCount > 0) return;
+            base.spawn();
             
-            GameObject bubble = Instantiate(Prefab, transform);
-            bubble.transform.parent = transform;
-            bubble.GetComponent<ThoughtBubble>().Initialize(memory, true);
+            GameObject bubble = transform.GetChild(0)?.gameObject;
+            bubble?.GetComponent<ThoughtBubble>().Initialize(memory, true);
         }
 
 #if UNITY_EDITOR

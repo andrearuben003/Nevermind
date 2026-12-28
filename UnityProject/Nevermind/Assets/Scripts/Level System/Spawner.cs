@@ -12,18 +12,18 @@ namespace Nevermind.LevelSystem
         [SerializeField]
         protected GameObject Prefab;
 
-        private void Awake()
+        protected virtual void OnEnable()
         {
             spawn();
         }
 
         protected virtual void spawn()
         {
-            GameObject gO = Instantiate(Prefab, transform.position, Quaternion.identity);
+            if (!enabled || transform.childCount > 0) return;
+            
+            GameObject gO = Instantiate(Prefab, transform);
             if (gO.TryGetComponent(out Killable killable))
-            {
                 killable.Killed += spawn;
-            }
         }
 
 #if UNITY_EDITOR
