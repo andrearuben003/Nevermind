@@ -11,7 +11,9 @@ namespace Nevermind.UI
         [SerializeField]
         private GameObject timeMemoryIcon;
         [SerializeField]
-        private GameObject settingsMenu;
+        private GameObject menuPanel;
+        [SerializeField]
+        private GameObject settingsMenuPanel;
         [SerializeField]
         private GameObject resumeButton;
 
@@ -20,7 +22,7 @@ namespace Nevermind.UI
         private PlayerInput playerInput;
         private string actionMap;
 
-        private void Start()
+        private void Awake()
         {
             eventSystem = FindFirstObjectByType<EventSystem>();
             playerInput = FindFirstObjectByType<PlayerInput>();
@@ -41,8 +43,8 @@ namespace Nevermind.UI
             Cursor.lockState = gameIsPaused ? CursorLockMode.None : CursorLockMode.Locked;
             Time.timeScale = gameIsPaused ? 0 : 1;
             timeMemoryIcon.SetActive(!gameIsPaused);
-            gameObject.SetActive(gameIsPaused);
-            settingsMenu.SetActive(false);
+            menuPanel.SetActive(gameIsPaused);
+            settingsMenuPanel.SetActive(false);
             
             if (!eventSystem)
                 eventSystem = FindFirstObjectByType<EventSystem>();
@@ -67,8 +69,8 @@ namespace Nevermind.UI
         
         public void ShowSettingsMenu()
         {
-            settingsMenu.SetActive(true);
-            gameObject.SetActive(false);
+            settingsMenuPanel.SetActive(true);
+            menuPanel.SetActive(false);
         }
 
         public void ResetRoom()
@@ -82,7 +84,6 @@ namespace Nevermind.UI
         {
             Time.timeScale = 1;
             Cursor.lockState = CursorLockMode.None;
-            RespawnManager.Instance.DestroySelf();
             SceneManager.LoadScene("Main Menu"); 
         }
     }

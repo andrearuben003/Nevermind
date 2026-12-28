@@ -11,7 +11,7 @@ namespace Nevermind.Interactables
 
         [SerializeField,
          Tooltip("Sprite renderers with the outline material that will have their outlines enabled when the player can interact with the object.")]
-        private SpriteRenderer[] objectSprites;
+        protected SpriteRenderer[] objectSprites;
 
         protected virtual void OnEnable()
         {

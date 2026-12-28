@@ -10,13 +10,10 @@ namespace Nevermind.UI
 {
     public class SettingsMenu : MonoBehaviour
     {
-        private const string MasterVol = "MasterVolume";
-        private const string MusicVol = "MusicVolume";
-        private const string SfxVol = "SfxVolume";
-        private const string ControlScheme = "ControlScheme";
-        
         [SerializeField]
-        private GameObject pauseMenu;
+        private GameObject menuPanel;
+        [SerializeField]
+        private GameObject pauseMenuPanel;
         [SerializeField]
         private Slider masterSlider;
         [SerializeField]
@@ -38,29 +35,29 @@ namespace Nevermind.UI
         {
             playerInput = FindFirstObjectByType<PlayerInput>();
             
-            if (PlayerPrefs.HasKey(MasterVol))
-                SetMasterVolume(PlayerPrefs.GetFloat(MasterVol));
-            if (PlayerPrefs.HasKey(MusicVol))
-                SetMusicVolume(PlayerPrefs.GetFloat(MusicVol));
-            if (PlayerPrefs.HasKey(SfxVol))
-                SetSfxVolume(PlayerPrefs.GetFloat(SfxVol));
-            if (PlayerPrefs.HasKey(ControlScheme))
-                SetInputScheme(PlayerPrefs.GetInt(ControlScheme));
+            if (PlayerPrefs.HasKey(PlayerPrefsKeys.MasterVol))
+                SetMasterVolume(PlayerPrefs.GetFloat(PlayerPrefsKeys.MasterVol));
+            if (PlayerPrefs.HasKey(PlayerPrefsKeys.MusicVol))
+                SetMusicVolume(PlayerPrefs.GetFloat(PlayerPrefsKeys.MusicVol));
+            if (PlayerPrefs.HasKey(PlayerPrefsKeys.SfxVol))
+                SetSfxVolume(PlayerPrefs.GetFloat(PlayerPrefsKeys.SfxVol));
+            if (PlayerPrefs.HasKey(PlayerPrefsKeys.ControlScheme))
+                SetInputScheme(PlayerPrefs.GetInt(PlayerPrefsKeys.ControlScheme));
             
             UpdateControlOptions();
         }
 
         public void Close()
         {
-            gameObject.SetActive(false);
-            pauseMenu.SetActive(true);
+            menuPanel.SetActive(false);
+            pauseMenuPanel.SetActive(true);
         }
         
         public void SetMasterVolume(float volume)
         {
             masterSlider.value = volume;
             masterIF.text = volume.ToString();
-            PlayerPrefs.SetFloat(MasterVol, volume); 
+            PlayerPrefs.SetFloat(PlayerPrefsKeys.MasterVol, volume);
             AudioManager.CheckMusicVolume();
         }
         public void SetMasterVolume(string volume)
@@ -82,8 +79,8 @@ namespace Nevermind.UI
         {
             musicSlider.value = volume;
             musicIF.text = volume.ToString();
-            PlayerPrefs.SetFloat(MusicVol, volume);
-            AudioManager.CheckMusicVolume();  
+            PlayerPrefs.SetFloat(PlayerPrefsKeys.MusicVol, volume);
+            AudioManager.CheckMusicVolume();
         }
         public void SetMusicVolume(string volume)
         {
@@ -104,7 +101,7 @@ namespace Nevermind.UI
         {
             sfxSlider.value = volume;
             sfxIF.text = volume.ToString();
-            PlayerPrefs.SetFloat(SfxVol, volume);
+            PlayerPrefs.SetFloat(PlayerPrefsKeys.SfxVol, volume);
         }
         public void SetSfxVolume(string volume)
         {
@@ -123,10 +120,15 @@ namespace Nevermind.UI
 
         public void SetInputScheme(int schemeInd)
         {
-            InputControlScheme scheme = playerInput.actions.controlSchemes[schemeInd];
-            playerInput.SwitchCurrentControlScheme(scheme.name, schemeInd < 2 ? Keyboard.current : Gamepad.current);
-            PlayerPrefs.SetInt(ControlScheme, schemeInd);
-            Debug.Log("Switched to scheme: " + scheme.name);
+            if (playerInput)
+            {
+                InputControlScheme scheme = playerInput.actions.controlSchemes[schemeInd];
+                playerInput.SwitchCurrentControlScheme(scheme.name, schemeInd < 2 ? Keyboard.current : Gamepad.current);
+                Debug.Log("Switched to scheme: " + scheme.name);
+            }
+
+            PlayerPrefs.SetInt(PlayerPrefsKeys.ControlScheme, schemeInd);
+            
             controlSchemeDropdown.value = schemeInd;
         }
 

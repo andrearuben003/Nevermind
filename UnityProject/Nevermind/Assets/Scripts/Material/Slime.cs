@@ -1,7 +1,5 @@
-using System;
 using Nevermind.Player.Controller;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 namespace Nevermind.Material 
 {
@@ -9,16 +7,12 @@ namespace Nevermind.Material
     {
         [Tooltip("Indicates of much the player get pushed on exiting the slime collider")]
         [SerializeField] private float pushOnExit = 20f;
-
+        
         private TagHandle playerTag;
-        private TagHandle boxTag;
-        private TagHandle bubbleTag;
 
         private void Awake()
         {
             playerTag = TagHandle.GetExistingTag("Player");
-            boxTag = TagHandle.GetExistingTag("Box");
-            bubbleTag = TagHandle.GetExistingTag("Thought Bubble");
         }
 
         private void OnTriggerEnter2D(Collider2D other)
@@ -28,8 +22,7 @@ namespace Nevermind.Material
                 PlayerControllersManager.Instance.ChangeControllerType(ControllerType.Omnidirectional);
                 other.transform.SetParent(transform);
             }
-
-            if (other.CompareTag(boxTag) || other.CompareTag(bubbleTag))
+            else if (other.attachedRigidbody && other.attachedRigidbody.bodyType == RigidbodyType2D.Dynamic)
             {
                 other.attachedRigidbody.gravityScale = 0f;
                 other.attachedRigidbody.linearVelocity = Vector2.zero;
@@ -37,7 +30,7 @@ namespace Nevermind.Material
                 other.transform.SetParent(transform);
             }
 
-            //Setting parenting is needed for slime+moving platform behaviour
+            //Setting parenting is needed for slime+moving platform behavior
         }
 
         private void OnTriggerExit2D(Collider2D other)
@@ -55,8 +48,7 @@ namespace Nevermind.Material
                         other.transform.SetParent(null);
                     }
                 }
-
-                if (other.CompareTag(boxTag) || other.CompareTag(bubbleTag))
+                else if (other.attachedRigidbody && other.attachedRigidbody.bodyType == RigidbodyType2D.Dynamic)
                 {
                     if (other.gameObject.activeInHierarchy) 
                     {

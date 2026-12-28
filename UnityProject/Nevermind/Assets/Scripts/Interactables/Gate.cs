@@ -13,6 +13,8 @@ namespace Nevermind.Interactables
         private Transform gatePivot;
         [SerializeField]
         private Collider2D gateCollider;
+        [SerializeField] 
+        private bool startOpen = false;
 
         private float initialLocalScaleY;
 
@@ -20,7 +22,10 @@ namespace Nevermind.Interactables
         {
             initialLocalScaleY = gatePivot.localScale.y;
 
-            CloseGate();
+            if (startOpen)
+                OpenGate();
+            else
+                CloseGate();
         }
 
         public void OpenGate()

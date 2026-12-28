@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2559044161210033913}
-  - component: {fileID: 5628273081902026944}
+  - component: {fileID: 3205763701939271335}
   m_Layer: 10
   m_Name: Graphics
   m_TagString: Untagged
@@ -33,7 +33,7 @@ Transform:
   - {fileID: 9011739122718527566}
   m_Father: {fileID: 7965153529086502016}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &5628273081902026944
+--- !u!114 &3205763701939271335
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -42,12 +42,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 6405524728176388191}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14878232bd0e178429dcdd415225bafb, type: 3}
+  m_Script: {fileID: 11500000, guid: ce5f83efe4d05cf4bac018cbc09a8080, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.Interactables.InteractableGraphics
+  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.Interactables.GrabbableGraphics
   Interactable: {fileID: 1110498055840438490}
   objectSprites:
   - {fileID: 7493206987517883727}
+  droppableColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  overlappingColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!1 &7704980309683930774
 GameObject:
   m_ObjectHideFlags: 0
@@ -194,6 +196,7 @@ MonoBehaviour:
   carryOffset: {x: 1.5, y: 1.2}
   throwForce: 10
   throwDirection: {x: 0.5, y: 1}
+  IsOverlapping: 0
 --- !u!114 &1082745481477291200
 MonoBehaviour:
   m_ObjectHideFlags: 0

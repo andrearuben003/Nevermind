@@ -6535,6 +6535,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6606718875559367387, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8052305027620668959, guid: d49d31a2017ae69429e24708d34c768f, type: 3}
       propertyPath: m_Name
       value: ---- UI CANVAS ----
@@ -6747,6 +6751,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0fcb9ee960f57a40b76ecd3f559b58d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
+  roomTitle: Add Room Title
   roomCamera: {fileID: 1618924473}
   autoCollectBodies: 1
   controlledBodies: []
@@ -6987,6 +6992,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 678c3432d70f6704b89300853ef0910f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.RoomManager
+  cinemachineBrain: {fileID: 468135425}
   rooms:
   - {fileID: 1261253164}
   - {fileID: 1957051326}
@@ -7821,6 +7827,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.PlatformSurfaces.RubberSurface
   bounceSpeed: 10
+  verticalBouncing: 1
   bounceGravity: 5
   playerMultiplier: 6
   holdJumpMultiplier: 8
@@ -8218,6 +8225,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1132469009}
+        m_TargetAssemblyTypeName: Nevermind.LevelSystem.RespawnManager, Assembly-CSharp
+        m_MethodName: Reload
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
     m_ActionId: 7227bf5b-91e9-4330-b6e3-69b7827552c2
     m_ActionName: 'Global/Reload[/Keyboard/r]'
   - m_PersistentCalls:
@@ -8390,6 +8409,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0fcb9ee960f57a40b76ecd3f559b58d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
+  roomTitle: Add Room Title
   roomCamera: {fileID: 1501545212}
   autoCollectBodies: 1
   controlledBodies: []
@@ -10194,6 +10214,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0fcb9ee960f57a40b76ecd3f559b58d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
+  roomTitle: Add Room Title
   roomCamera: {fileID: 1530205523}
   autoCollectBodies: 1
   controlledBodies: []
@@ -10250,6 +10271,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0fcb9ee960f57a40b76ecd3f559b58d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
+  roomTitle: Add Room Title
   roomCamera: {fileID: 679458134}
   autoCollectBodies: 1
   controlledBodies: []

@@ -49,7 +49,7 @@ namespace Nevermind.Player
             
             Vector2 turnedOffset = new(offsetNorm.x * transform.localScale.x, offsetNorm.y);
             
-            RaycastHit2D hit = Physics2D.CircleCast(transform.position, radius, turnedOffset, offsetMag, interactableLayer);
+            RaycastHit2D hit = Physics2D.CircleCast((Vector2)transform.position + Vector2.up * offset.y, radius, turnedOffset, offsetMag, interactableLayer);
             
             Interactable interactable = hit.collider ? hit.collider.GetComponent<Interactable>() : null;
             

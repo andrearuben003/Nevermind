@@ -22,6 +22,8 @@ namespace Nevermind.MemorySystem
         private List<Memory> rememberedMemories = new();
         [SerializeField]
         private GameObject thoughtBubblePrefab;
+        [SerializeField]
+        private Vector3 bubbleSpawnOffset = new(0, 1.2f, 0);
         
         private void Awake()
         {
@@ -79,15 +81,15 @@ namespace Nevermind.MemorySystem
         
         private void spawnThoughtBubble(Memory memory)
         {
-            GameObject bubble = Instantiate(thoughtBubblePrefab, transform.position, Quaternion.identity);
+            GameObject bubble = Instantiate(thoughtBubblePrefab, transform.position + bubbleSpawnOffset, Quaternion.identity);
             bubble.GetComponent<ThoughtBubble>().Initialize(memory);
         }
         
-        public List<Memory> GetMemories() => rememberedMemories.ToList();
+        public Memory[] GetMemories() => rememberedMemories.ToArray();
 
         /// Makes the player forget all their current memories and replaces them with new ones.
         /// <param name="newMemories">The memories the player should have.</param>
-        public void SetMemories(List<Memory> newMemories)
+        public void SetMemories(Memory[] newMemories)
         {
             foreach (Memory memory in rememberedMemories.ToList())
                 Forget(memory, false);
