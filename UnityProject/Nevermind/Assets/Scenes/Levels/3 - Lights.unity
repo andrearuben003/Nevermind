@@ -81359,7 +81359,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1338468064}
+    m_TransformParent: {fileID: 779314852}
     m_Modifications:
     - target: {fileID: 2498769471299649281, guid: 49a6992e1b049e0408c4fd9ed9b51888, type: 3}
       propertyPath: m_Name
@@ -81367,11 +81367,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5852967331016624668, guid: 49a6992e1b049e0408c4fd9ed9b51888, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -31.350708
+      value: -9.890015
       objectReference: {fileID: 0}
     - target: {fileID: 5852967331016624668, guid: 49a6992e1b049e0408c4fd9ed9b51888, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.567255
+      value: 3.959999
       objectReference: {fileID: 0}
     - target: {fileID: 5852967331016624668, guid: 49a6992e1b049e0408c4fd9ed9b51888, type: 3}
       propertyPath: m_LocalPosition.z
@@ -82161,7 +82161,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1338468064}
+    m_TransformParent: {fileID: 779314852}
     m_Modifications:
     - target: {fileID: 3313356356325395864, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: Prefab
@@ -82173,11 +82173,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -10
+      value: 11.460693
       objectReference: {fileID: 0}
     - target: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 16.030563
+      value: 15.423307
       objectReference: {fileID: 0}
     - target: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -82752,7 +82752,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1338468064}
+    m_TransformParent: {fileID: 779314852}
     m_Modifications:
     - target: {fileID: 3313356356325395864, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: Prefab
@@ -82764,11 +82764,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -27.11
+      value: -5.6493225
       objectReference: {fileID: 0}
     - target: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -7.01
+      value: -7.617256
       objectReference: {fileID: 0}
     - target: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -82780,15 +82780,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -83035,9 +83035,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1339069365}
-  autoCollectBodies: 1
+  bodyCollectionMode: 1
+  controlBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   controlledBodies: []
-  controlledComponents: []
+  componentCollectionMode: 1
+  controlledComponents:
+  - {fileID: 727121996}
 --- !u!4 &312913314
 Transform:
   m_ObjectHideFlags: 0
@@ -83701,8 +83709,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1858626335}
-  autoCollectBodies: 1
+  bodyCollectionMode: 1
+  controlBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   controlledBodies: []
+  componentCollectionMode: 1
   controlledComponents: []
 --- !u!4 &427036714
 Transform:
@@ -95352,8 +95367,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1405703819}
-  autoCollectBodies: 1
+  bodyCollectionMode: 1
+  controlBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   controlledBodies: []
+  componentCollectionMode: 1
   controlledComponents: []
 --- !u!4 &521964136
 Transform:
@@ -96886,6 +96908,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2238501270171639480, guid: 8b567595447b81043bdaf8ca16951fbd, type: 3}
   m_PrefabInstance: {fileID: 424648763}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &727121996 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 367812492182348472, guid: 8b567595447b81043bdaf8ca16951fbd, type: 3}
+  m_PrefabInstance: {fileID: 424648763}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b77946ebeab84c943a9b2a60fd89e066, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.MemorySystem.ThoughtBubbleSpawner
 --- !u!1 &734752399
 GameObject:
   m_ObjectHideFlags: 0
@@ -97415,9 +97448,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 696895908}
-  autoCollectBodies: 0
+  bodyCollectionMode: 2
+  controlBounds:
+    serializedVersion: 2
+    x: 383.7
+    y: 15.3
+    width: 32.59
+    height: 26.2
   controlledBodies: []
-  controlledComponents: []
+  componentCollectionMode: 1
+  controlledComponents:
+  - {fileID: 1670001855}
+  - {fileID: 1378829000}
+  - {fileID: 1507461229}
 --- !u!4 &779314852
 Transform:
   m_ObjectHideFlags: 0
@@ -97433,6 +97476,14 @@ Transform:
   m_Children:
   - {fileID: 696895909}
   - {fileID: 2036349060}
+  - {fileID: 1971102533}
+  - {fileID: 1735938204}
+  - {fileID: 285934017}
+  - {fileID: 835558930}
+  - {fileID: 1378286073}
+  - {fileID: 1131064481}
+  - {fileID: 763211082}
+  - {fileID: 1507461228}
   m_Father: {fileID: 752279038}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &780624560
@@ -97631,7 +97682,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1338468064}
+    m_TransformParent: {fileID: 779314852}
     m_Modifications:
     - target: {fileID: 367812492182348472, guid: 8b567595447b81043bdaf8ca16951fbd, type: 3}
       propertyPath: memory
@@ -97639,11 +97690,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2238501270171639480, guid: 8b567595447b81043bdaf8ca16951fbd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -16.140717
+      value: 5.319977
       objectReference: {fileID: 0}
     - target: {fileID: 2238501270171639480, guid: 8b567595447b81043bdaf8ca16951fbd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.937256
+      value: 4.33
       objectReference: {fileID: 0}
     - target: {fileID: 2238501270171639480, guid: 8b567595447b81043bdaf8ca16951fbd, type: 3}
       propertyPath: m_LocalPosition.z
@@ -99917,15 +99968,15 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1338468064}
+    m_TransformParent: {fileID: 779314852}
     m_Modifications:
     - target: {fileID: 3902438673886083040, guid: 73831bba9bd40f242a48c78c4686a17b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -23.3107
+      value: -1.8500061
       objectReference: {fileID: 0}
     - target: {fileID: 3902438673886083040, guid: 73831bba9bd40f242a48c78c4686a17b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -6.2527447
+      value: -6.8600006
       objectReference: {fileID: 0}
     - target: {fileID: 3902438673886083040, guid: 73831bba9bd40f242a48c78c4686a17b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -105277,8 +105328,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1801275389}
-  autoCollectBodies: 1
+  bodyCollectionMode: 1
+  controlBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   controlledBodies: []
+  componentCollectionMode: 1
   controlledComponents: []
 --- !u!4 &1221954895
 Transform:
@@ -105682,8 +105740,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1501545212}
-  autoCollectBodies: 1
+  bodyCollectionMode: 1
+  controlBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   controlledBodies: []
+  componentCollectionMode: 1
   controlledComponents: []
 --- !u!4 &1261635431 stripped
 Transform:
@@ -106140,8 +106205,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1842855373}
-  autoCollectBodies: 0
+  bodyCollectionMode: 2
+  controlBounds:
+    serializedVersion: 2
+    x: 417.4
+    y: 16.8
+    width: 33.8
+    height: 17.63
   controlledBodies: []
+  componentCollectionMode: 1
   controlledComponents: []
 --- !u!4 &1338468064
 Transform:
@@ -106158,19 +106230,11 @@ Transform:
   m_Children:
   - {fileID: 1842855374}
   - {fileID: 837604633}
-  - {fileID: 1971102533}
   - {fileID: 454732338}
-  - {fileID: 1735938204}
   - {fileID: 300390976}
   - {fileID: 1767613974}
   - {fileID: 1862849998}
-  - {fileID: 285934017}
-  - {fileID: 835558930}
-  - {fileID: 1378286073}
-  - {fileID: 1131064481}
   - {fileID: 1365654327}
-  - {fileID: 763211082}
-  - {fileID: 1507461228}
   m_Father: {fileID: 752279038}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1339069364
@@ -107011,6 +107075,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
   m_PrefabInstance: {fileID: 274582875}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1378829000 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3313356356325395864, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
+  m_PrefabInstance: {fileID: 121801856}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8678745fbee9dd945851e79ceecf4017, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Spawner
 --- !u!1 &1383828156
 GameObject:
   m_ObjectHideFlags: 0
@@ -107553,8 +107628,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 990620160}
-  autoCollectBodies: 1
+  bodyCollectionMode: 0
+  controlBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   controlledBodies: []
+  componentCollectionMode: 1
   controlledComponents: []
 --- !u!4 &1496203990
 Transform:
@@ -107653,6 +107735,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
   m_PrefabInstance: {fileID: 1719301728}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1507461229 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3313356356325395864, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
+  m_PrefabInstance: {fileID: 1719301728}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8678745fbee9dd945851e79ceecf4017, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Spawner
 --- !u!4 &1512256755 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4113093312762431310, guid: ebcedf5c9a635efe7b193420ffa9e7a3, type: 3}
@@ -108380,8 +108473,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1355169474}
-  autoCollectBodies: 1
+  bodyCollectionMode: 1
+  controlBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   controlledBodies: []
+  componentCollectionMode: 1
   controlledComponents: []
 --- !u!1001 &1604670011
 PrefabInstance:
@@ -108807,8 +108907,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Secret
   roomCamera: {fileID: 1257758818}
-  autoCollectBodies: 1
+  bodyCollectionMode: 1
+  controlBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   controlledBodies: []
+  componentCollectionMode: 1
   controlledComponents: []
 --- !u!4 &1654784540
 Transform:
@@ -108858,8 +108965,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 608176954}
-  autoCollectBodies: 1
+  bodyCollectionMode: 1
+  controlBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   controlledBodies: []
+  componentCollectionMode: 1
   controlledComponents: []
 --- !u!4 &1662124588
 Transform:
@@ -108936,8 +109050,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1354253330}
-  autoCollectBodies: 1
+  bodyCollectionMode: 2
+  controlBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   controlledBodies: []
+  componentCollectionMode: 1
   controlledComponents: []
 --- !u!1 &1669911232
 GameObject:
@@ -108997,9 +109118,27 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 394485117}
-  autoCollectBodies: 1
+  bodyCollectionMode: 1
+  controlBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   controlledBodies: []
+  componentCollectionMode: 0
   controlledComponents: []
+--- !u!114 &1670001855 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3313356356325395864, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
+  m_PrefabInstance: {fileID: 274582875}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8678745fbee9dd945851e79ceecf4017, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Spawner
 --- !u!4 &1677106471 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4113093312762431310, guid: ebcedf5c9a635efe7b193420ffa9e7a3, type: 3}
@@ -109288,7 +109427,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1338468064}
+    m_TransformParent: {fileID: 779314852}
     m_Modifications:
     - target: {fileID: 3313356356325395864, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: Prefab
@@ -109300,11 +109439,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -10
+      value: 11.460693
       objectReference: {fileID: 0}
     - target: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 14.3772545
+      value: 13.769999
       objectReference: {fileID: 0}
     - target: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -111001,8 +111140,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 2049152390}
-  autoCollectBodies: 1
+  bodyCollectionMode: 1
+  controlBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   controlledBodies: []
+  componentCollectionMode: 1
   controlledComponents: []
 --- !u!4 &1746328936
 Transform:
@@ -112869,8 +113015,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 40182689}
-  autoCollectBodies: 1
+  bodyCollectionMode: 2
+  controlBounds:
+    serializedVersion: 2
+    x: 270.7
+    y: 15
+    width: 33.35
+    height: 32.3
   controlledBodies: []
+  componentCollectionMode: 1
   controlledComponents: []
 --- !u!4 &1844764386
 Transform:
@@ -113352,7 +113505,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1338468064}
+    m_TransformParent: {fileID: 779314852}
     m_Modifications:
     - target: {fileID: 2498769471299649281, guid: 49a6992e1b049e0408c4fd9ed9b51888, type: 3}
       propertyPath: m_Name
@@ -113360,11 +113513,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5852967331016624668, guid: 49a6992e1b049e0408c4fd9ed9b51888, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -31.370697
+      value: -9.910004
       objectReference: {fileID: 0}
     - target: {fileID: 5852967331016624668, guid: 49a6992e1b049e0408c4fd9ed9b51888, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 8.587254
+      value: 7.9799976
       objectReference: {fileID: 0}
     - target: {fileID: 5852967331016624668, guid: 49a6992e1b049e0408c4fd9ed9b51888, type: 3}
       propertyPath: m_LocalPosition.z
@@ -114999,8 +115152,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 227218089}
-  autoCollectBodies: 1
+  bodyCollectionMode: 1
+  controlBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   controlledBodies: []
+  componentCollectionMode: 1
   controlledComponents: []
 --- !u!1001 &2032431329
 PrefabInstance:
@@ -115440,7 +115600,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1338468064}
+    m_TransformParent: {fileID: 779314852}
     m_Modifications:
     - target: {fileID: 367812492182348472, guid: 8b567595447b81043bdaf8ca16951fbd, type: 3}
       propertyPath: memory
@@ -115448,11 +115608,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2238501270171639480, guid: 8b567595447b81043bdaf8ca16951fbd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -23.55069
+      value: -2.0899963
       objectReference: {fileID: 0}
     - target: {fileID: 2238501270171639480, guid: 8b567595447b81043bdaf8ca16951fbd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.2827454
+      value: -3.8900013
       objectReference: {fileID: 0}
     - target: {fileID: 2238501270171639480, guid: 8b567595447b81043bdaf8ca16951fbd, type: 3}
       propertyPath: m_LocalPosition.z
@@ -115643,8 +115803,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 64900457}
-  autoCollectBodies: 1
+  bodyCollectionMode: 1
+  controlBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   controlledBodies: []
+  componentCollectionMode: 1
   controlledComponents: []
 --- !u!4 &2110356464 stripped
 Transform:
@@ -115912,8 +116079,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 734752401}
-  autoCollectBodies: 1
+  bodyCollectionMode: 1
+  controlBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   controlledBodies: []
+  componentCollectionMode: 1
   controlledComponents: []
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
