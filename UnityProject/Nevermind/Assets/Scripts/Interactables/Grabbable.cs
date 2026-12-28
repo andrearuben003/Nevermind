@@ -1,3 +1,4 @@
+using Nevermind.Audio;
 using UnityEngine;
 
 namespace Nevermind.Interactables
@@ -60,6 +61,8 @@ namespace Nevermind.Interactables
             
             IsGrabbed = !IsGrabbed;
             
+            AudioManager.Play(SFX.BoxGrab);
+            
             if (IsGrabbed)
                 rb.linearVelocity = Vector2.zero;
             
@@ -77,6 +80,7 @@ namespace Nevermind.Interactables
             if (IsOverlapping) return true;
             
             IsGrabbed = false;
+            AudioManager.Play(SFX.BoxThrow);
             rb.linearVelocity = new Vector2(throwDirection.x * playerTransform.localScale.x, throwDirection.y).normalized * throwForce;
             return false;
         }

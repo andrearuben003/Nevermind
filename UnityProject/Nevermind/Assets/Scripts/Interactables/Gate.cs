@@ -16,6 +16,8 @@ namespace Nevermind.Interactables
         [SerializeField] 
         private bool startOpen = false;
 
+        private bool starting = true;
+
         private float initialLocalScaleY;
 
         private void Start()
@@ -47,6 +49,11 @@ namespace Nevermind.Interactables
             {
                 // Trying to solve a bug
                 StartCoroutine(animateGate(initialLocalScaleY));
+                if (starting)
+                {
+                    starting = false;
+                    return;
+                } 
                 AudioManager.Play(SFX.GateClosed);
             } 
         }

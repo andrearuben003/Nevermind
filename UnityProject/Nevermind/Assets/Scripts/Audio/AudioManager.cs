@@ -44,6 +44,7 @@ namespace Nevermind.Audio
             if(audioManager == null) return;
             if(audioManager.soundsSO.AudioClips.TryGetValue(sound, out AudioClip sfx))
             {
+                Debug.Log($"Playing {sound}");
                 audioManager.audioSourceSFX.PlayOneShot(sfx, (PlayerPrefs.GetFloat("SfxVolume")/100) * (PlayerPrefs.GetFloat("MasterVolume")/100));
             }
             else

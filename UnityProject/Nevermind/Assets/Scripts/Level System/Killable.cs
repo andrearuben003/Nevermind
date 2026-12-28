@@ -1,4 +1,5 @@
 using System;
+using Nevermind.Audio;
 using UnityEngine;
 
 namespace Nevermind.LevelSystem
@@ -11,6 +12,7 @@ namespace Nevermind.LevelSystem
         public virtual void Kill()
         {
             Killed?.Invoke();
+            AudioManager.Play(SFX.BoxBreak);
             Destroy(gameObject);
         }
     }

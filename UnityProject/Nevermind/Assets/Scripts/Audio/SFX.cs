@@ -18,6 +18,8 @@ namespace Nevermind.Audio
         PressurePlatePressed,
         PressurePlateReleased,
         GateOpened,
-        GateClosed
+        GateClosed,
+        FinishLevel,
+        SlimeStep
     }
 }
