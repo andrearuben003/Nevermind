@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87486fa7761541fdb1758d0cad289c86, type: 3}
+  m_Name: MusicSO
+  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.Audio.MusicSO
+  audioClips:
+  - Item1: {fileID: 102900000, guid: 3739bbddee9505d4c8e31e0097d073fd, type: 3}
+    Item2: {fileID: 0}
+  - Item1: {fileID: 102900000, guid: d6fd3fcb160b91e009c085fafc4499bc, type: 3}
+    Item2: {fileID: 8300000, guid: 864a62ce7357fd647be26c06e72f373d, type: 3}
+  - Item1: {fileID: 102900000, guid: 6b6eaac3028ecc9419f3ffb91a2c597f, type: 3}
+    Item2: {fileID: 8300000, guid: fc4d3399126707248878f490a38bac13, type: 3}
+  - Item1: {fileID: 102900000, guid: 9c70c12e82ab02344b4c283a5ec19f7e, type: 3}
+    Item2: {fileID: 0}
+  - Item1: {fileID: 102900000, guid: eaccab1cbdd6b1a408d13ba622c33d7d, type: 3}
+    Item2: {fileID: 8300000, guid: 9e510d00b30f5224c836fb32e17e0945, type: 3}
+  - Item1: {fileID: 102900000, guid: 8b5a63b3b881b8938b3b0d7768d11be8, type: 3}
+    Item2: {fileID: 8300000, guid: d3735517720a8984a87ac4b53a1ddf0c, type: 3}
+  - Item1: {fileID: 102900000, guid: 3695a0783b1dc9745bc5bf66d2696f03, type: 3}
+    Item2: {fileID: 8300000, guid: 53113cfbe35014049a1aba84b67b9962, type: 3}

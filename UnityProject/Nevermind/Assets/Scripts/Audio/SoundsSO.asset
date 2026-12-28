@@ -14,18 +14,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.Audio.SoundsSO
   audioClips:
   - Item1: 0
-    Item2: {fileID: 8300000, guid: f08deec46a17c2e45b88301f76e1086f, type: 3}
+    Item2: {fileID: 8300000, guid: e243d62802aaead489d6193c6c1fdf6e, type: 3}
   - Item1: 1
-    Item2: {fileID: 8300000, guid: f4caa40228299744f91eafb7fab4bfac, type: 3}
+    Item2: {fileID: 8300000, guid: ddc1bf4463591e143b7d31917979eb86, type: 3}
   - Item1: 2
-    Item2: {fileID: 8300000, guid: 36ab823dbbd4b0847a336192d3025f9e, type: 3}
+    Item2: {fileID: 8300000, guid: 35fc05e1fe5ebf24ea08c6d106d6a07b, type: 3}
   - Item1: 4
-    Item2: {fileID: 8300000, guid: f960dcfa9d921724fb99f526e31203e3, type: 3}
+    Item2: {fileID: 8300000, guid: fae036e3bad11684c9ea98b1bed57ca9, type: 3}
   - Item1: 3
-    Item2: {fileID: 8300000, guid: 8737643aa45be6941b04846b4b1670e4, type: 3}
+    Item2: {fileID: 8300000, guid: 2db30095d61a3944cad7301694118886, type: 3}
   - Item1: 10
-    Item2: {fileID: 8300000, guid: 36088215b455cef4388e414f5a829a1d, type: 3}
+    Item2: {fileID: 8300000, guid: 93e2732d064a2d4488c2534569278ffb, type: 3}
   - Item1: 11
-    Item2: {fileID: 8300000, guid: 407cb08cc74f8fa4a866fe9b1517b110, type: 3}
+    Item2: {fileID: 8300000, guid: 0b71590c12a2b8f4f9ce0186d208fc30, type: 3}
   - Item1: 9
-    Item2: {fileID: 8300000, guid: 3ab138fdf6554b8498ba221fe23981d0, type: 3}
+    Item2: {fileID: 8300000, guid: b6868ce0735e5154980c21a421e3e60b, type: 3}

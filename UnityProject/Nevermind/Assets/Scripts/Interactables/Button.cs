@@ -24,9 +24,10 @@ namespace Nevermind.Interactables
 
         private IEnumerator pressButton()
         {
-            OnPressed?.Invoke();
-
             AudioManager.Play(SFX.Button);
+            
+            OnPressed?.Invoke();
+            
 
             float timeRemaining = activeDurationSeconds;
             
