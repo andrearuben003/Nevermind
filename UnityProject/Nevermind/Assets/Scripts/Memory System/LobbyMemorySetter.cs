@@ -1,4 +1,5 @@
 using System.Linq;
+using Nevermind.SaveSystem;
 using UnityEngine;
 
 namespace Nevermind.MemorySystem
@@ -16,12 +17,7 @@ namespace Nevermind.MemorySystem
 
         private void Start()
         {
-            if (!PlayerPrefs.HasKey(PlayerPrefsKeys.Completed)) return;
-
-            int completedLevels = PlayerPrefs.GetInt(PlayerPrefsKeys.Completed);
-            
-            Debug.Log(completedLevels);
-            MemoryManager.Instance.SetMemories(memoryOrder.Take(completedLevels + 1).ToArray());
+            MemoryManager.Instance.SetMemories(memoryOrder.Take(SaveManager.CompletedLevelCount + 1).ToArray());
         }
     }
 }

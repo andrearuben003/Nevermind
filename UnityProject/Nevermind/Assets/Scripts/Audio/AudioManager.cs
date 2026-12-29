@@ -1,4 +1,5 @@
 using System;
+using Nevermind.SaveSystem;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -44,8 +45,8 @@ namespace Nevermind.Audio
             if(audioManager == null) return;
             if(audioManager.soundsSO.AudioClips.TryGetValue(sound, out AudioClip sfx))
             {
-                Debug.Log($"Playing {sound}");
-                audioManager.audioSourceSFX.PlayOneShot(sfx, (PlayerPrefs.GetFloat("SfxVolume")/100) * (PlayerPrefs.GetFloat("MasterVolume")/100));
+                //Debug.Log($"Playing {sound}");
+                audioManager.audioSourceSFX.PlayOneShot(sfx, (SaveManager.SfxVolume/100) * (SaveManager.MasterVolume/100));
             }
             else
             {
@@ -71,7 +72,7 @@ namespace Nevermind.Audio
         
         public static void CheckMusicVolume()
         {
-            audioManager.audioSourceBGM.volume = PlayerPrefs.GetFloat("MusicVolume")/100 * PlayerPrefs.GetFloat("MasterVolume")/100;
+            audioManager.audioSourceBGM.volume = SaveManager.MusicVolume/100 * SaveManager.MusicVolume/100;
         }
 
         void OnSceneLoaded(Scene scene, LoadSceneMode mode)

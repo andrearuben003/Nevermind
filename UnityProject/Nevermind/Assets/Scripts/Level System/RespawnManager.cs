@@ -1,5 +1,6 @@
 using System.Linq;
 using Nevermind.MemorySystem;
+using Nevermind.SaveSystem;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -23,18 +24,25 @@ namespace Nevermind.LevelSystem
 
         private void Start()
         {
-            if (!PlayerPrefs.HasKey(PlayerPrefsKeys.Checkpoint)) return;
+            if (!SaveManager.CheckpointExists()) return;
             
-            CheckpointRecording recording = JsonUtility.FromJson<CheckpointRecording>(PlayerPrefs.GetString(PlayerPrefsKeys.Checkpoint));
+            CheckpointRecording recording = SaveManager.RecordedCheckpoint;
 
             if (recording.LevelName != SceneManager.GetActiveScene().name)
             {
                 Debug.LogWarning("Checkpoint recording has different level name: " + recording.LevelName);
                 return;
             }
-                
+            
+            Checkpoint cp = GameObject.Find($"Checkpoint {recording.CameraIndex}")?.GetComponent<Checkpoint>();
+            if (cp == null)
+            {
+                Debug.LogError("Couldn't find checkpoint object");
+                return;
+            }
+            
             RoomManager.Instance.CutToRoom(recording.CameraIndex);
-            MemoryManager.Instance.transform.position = recording.Position;
+            MemoryManager.Instance.transform.position = cp.GetRespawnPosition();
             MemoryManager.Instance.SetMemories(recording.Memories);
         }
 
@@ -54,18 +62,17 @@ namespace Nevermind.LevelSystem
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         }
 
-        public void RecordPlayer(Vector3 respawnPosition)
+        public void RecordPlayer()
         {
             CheckpointRecording recording = new()
             {
                 LevelName = SceneManager.GetActiveScene().name,
                 CameraIndex = RoomManager.Instance.CurrentRoomIndex,
-                Position = respawnPosition,
                 Memories = MemoryManager.Instance.GetMemories()
             };
-            PlayerPrefs.SetString(PlayerPrefsKeys.Checkpoint, JsonUtility.ToJson(recording, true));
+            SaveManager.RecordedCheckpoint = recording;
             
-            Debug.Log($"Player recorded as: CamIndex: {recording.CameraIndex}, Position: {recording.Position}, Memories: " +
+            Debug.Log($"Player recorded as: CamIndex: {recording.CameraIndex}, Memories: " +
                       $"[{recording.Memories.Select(m => m.ToString()).Aggregate("", (m1, m2) => m1 + ", " + m2)}]");
         }
     }
@@ -75,7 +82,6 @@ namespace Nevermind.LevelSystem
     {
         public string LevelName;
         public int CameraIndex;
-        public Vector3 Position;
         public Memory[] Memories;
     }
 }

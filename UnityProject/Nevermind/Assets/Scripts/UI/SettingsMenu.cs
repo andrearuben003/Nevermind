@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using Nevermind.Audio;
+using Nevermind.SaveSystem;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -35,14 +36,10 @@ namespace Nevermind.UI
         {
             playerInput = FindFirstObjectByType<PlayerInput>();
             
-            if (PlayerPrefs.HasKey(PlayerPrefsKeys.MasterVol))
-                SetMasterVolume(PlayerPrefs.GetFloat(PlayerPrefsKeys.MasterVol));
-            if (PlayerPrefs.HasKey(PlayerPrefsKeys.MusicVol))
-                SetMusicVolume(PlayerPrefs.GetFloat(PlayerPrefsKeys.MusicVol));
-            if (PlayerPrefs.HasKey(PlayerPrefsKeys.SfxVol))
-                SetSfxVolume(PlayerPrefs.GetFloat(PlayerPrefsKeys.SfxVol));
-            if (PlayerPrefs.HasKey(PlayerPrefsKeys.ControlScheme))
-                SetInputScheme(PlayerPrefs.GetInt(PlayerPrefsKeys.ControlScheme));
+            SetMasterVolume(SaveManager.MasterVolume);
+            SetMusicVolume(SaveManager.MusicVolume);
+            SetSfxVolume(SaveManager.SfxVolume);
+            SetInputScheme(SaveManager.ControlScheme);
             
             UpdateControlOptions();
         }
@@ -57,7 +54,7 @@ namespace Nevermind.UI
         {
             masterSlider.value = volume;
             masterIF.text = volume.ToString();
-            PlayerPrefs.SetFloat(PlayerPrefsKeys.MasterVol, volume);
+            SaveManager.MasterVolume = volume;
             AudioManager.CheckMusicVolume();
         }
         public void SetMasterVolume(string volume)
@@ -79,7 +76,7 @@ namespace Nevermind.UI
         {
             musicSlider.value = volume;
             musicIF.text = volume.ToString();
-            PlayerPrefs.SetFloat(PlayerPrefsKeys.MusicVol, volume);
+            SaveManager.MusicVolume = volume;
             AudioManager.CheckMusicVolume();
         }
         public void SetMusicVolume(string volume)
@@ -101,7 +98,7 @@ namespace Nevermind.UI
         {
             sfxSlider.value = volume;
             sfxIF.text = volume.ToString();
-            PlayerPrefs.SetFloat(PlayerPrefsKeys.SfxVol, volume);
+            SaveManager.SfxVolume = volume;
         }
         public void SetSfxVolume(string volume)
         {
@@ -127,7 +124,7 @@ namespace Nevermind.UI
                 Debug.Log("Switched to scheme: " + scheme.name);
             }
 
-            PlayerPrefs.SetInt(PlayerPrefsKeys.ControlScheme, schemeInd);
+            SaveManager.ControlScheme = schemeInd;
             
             controlSchemeDropdown.value = schemeInd;
         }

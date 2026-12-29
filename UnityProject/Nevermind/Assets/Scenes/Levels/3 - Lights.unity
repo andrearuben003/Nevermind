@@ -81327,6 +81327,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0}
 --- !u!61 &57728358
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -81566,6 +81567,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0}
 --- !u!61 &70388853
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -82008,6 +82010,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0}
 --- !u!61 &102218238
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -84371,6 +84374,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0}
 --- !u!61 &495874445
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -97391,6 +97395,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0}
 --- !u!61 &768095081
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -97869,6 +97874,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0}
 --- !u!61 &837604635
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -98297,6 +98303,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0}
 --- !u!61 &920992061
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -106173,6 +106180,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0}
 --- !u!61 &1301873437
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -106439,6 +106447,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0}
 --- !u!61 &1345890724
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -106902,6 +106911,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0}
 --- !u!61 &1358530580
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -107306,6 +107316,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0}
 --- !u!61 &1391653984
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -107534,6 +107545,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0}
 --- !u!61 &1439620262
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -108912,6 +108924,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0}
 --- !u!61 &1653582036
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -113987,6 +114000,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0}
 --- !u!61 &1959342253
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -114135,6 +114149,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0}
 --- !u!61 &1966631253
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -115133,6 +115148,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0.28}
 --- !u!61 &2028485599
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -115346,6 +115362,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
+  respawnOffset: {x: 0, y: 0.87}
 --- !u!61 &2036349062
 BoxCollider2D:
   m_ObjectHideFlags: 0

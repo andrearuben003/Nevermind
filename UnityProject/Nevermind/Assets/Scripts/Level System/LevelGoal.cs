@@ -1,4 +1,5 @@
 using Nevermind.Audio;
+using Nevermind.SaveSystem;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -20,13 +21,8 @@ namespace Nevermind.LevelSystem
         {
             if (!other.CompareTag(playerTag)) return;
 
-            int completion = -1;
-            if (PlayerPrefs.HasKey(PlayerPrefsKeys.Completed))
-                completion = PlayerPrefs.GetInt(PlayerPrefsKeys.Completed);
-            completion = Mathf.Max(completion, SceneManager.GetActiveScene().buildIndex);
-            
-            PlayerPrefs.SetInt(PlayerPrefsKeys.Completed, completion);
-            PlayerPrefs.DeleteKey(PlayerPrefsKeys.Checkpoint);
+            SaveManager.CompletedLevelCount = Mathf.Max(SaveManager.CompletedLevelCount, SceneManager.GetActiveScene().buildIndex);
+            SaveManager.RecordedCheckpoint = null;
             
             AudioManager.Play(SFX.FinishLevel);
             SceneManager.LoadScene(LobbySceneIndex);
