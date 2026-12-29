@@ -82010,7 +82010,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
-  respawnOffset: {x: 0, y: 0}
+  respawnOffset: {x: 0, y: 1.03}
 --- !u!61 &102218238
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -83058,7 +83058,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1339069365}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 0
@@ -83732,7 +83732,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1858626335}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 2
   controlBounds:
     serializedVersion: 2
     x: 0
@@ -95391,7 +95391,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1405703819}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 0
@@ -97395,7 +97395,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
-  respawnOffset: {x: 0, y: 0}
+  respawnOffset: {x: 0, y: 1.13}
 --- !u!61 &768095081
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -97473,7 +97473,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 696895908}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 383.7
@@ -97482,10 +97482,7 @@ MonoBehaviour:
     height: 26.2
   controlledBodies: []
   componentCollectionMode: 0
-  controlledComponents:
-  - {fileID: 1670001855}
-  - {fileID: 1378829000}
-  - {fileID: 1507461229}
+  controlledComponents: []
 --- !u!4 &779314852
 Transform:
   m_ObjectHideFlags: 0
@@ -105417,7 +105414,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1801275389}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 0
@@ -105829,7 +105826,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1501545212}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 0
@@ -106180,7 +106177,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
-  respawnOffset: {x: 0, y: 0}
+  respawnOffset: {x: 0, y: 1.16}
 --- !u!61 &1301873437
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -106295,7 +106292,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1842855373}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 417.4
@@ -106911,7 +106908,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
-  respawnOffset: {x: 0, y: 0}
+  respawnOffset: {x: 0, y: 1.22}
 --- !u!61 &1358530580
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -107167,17 +107164,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
   m_PrefabInstance: {fileID: 274582875}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1378829000 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3313356356325395864, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
-  m_PrefabInstance: {fileID: 121801856}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8678745fbee9dd945851e79ceecf4017, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Spawner
 --- !u!1 &1383828156
 GameObject:
   m_ObjectHideFlags: 0
@@ -107316,7 +107302,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
-  respawnOffset: {x: 0, y: 0}
+  respawnOffset: {x: 0, y: 1.2}
 --- !u!61 &1391653984
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -107545,7 +107531,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
-  respawnOffset: {x: 0, y: 0}
+  respawnOffset: {x: 0, y: -1.32}
 --- !u!61 &1439620262
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -107722,7 +107708,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 990620160}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 0
@@ -107829,17 +107815,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7510529523891864050, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
   m_PrefabInstance: {fileID: 1719301728}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1507461229 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3313356356325395864, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
-  m_PrefabInstance: {fileID: 1719301728}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8678745fbee9dd945851e79ceecf4017, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Spawner
 --- !u!4 &1512256755 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4113093312762431310, guid: ebcedf5c9a635efe7b193420ffa9e7a3, type: 3}
@@ -108567,7 +108542,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1355169474}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 0
@@ -108924,7 +108899,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
-  respawnOffset: {x: 0, y: 0}
+  respawnOffset: {x: 0, y: 1.05}
 --- !u!61 &1653582036
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -109002,7 +108977,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Secret
   roomCamera: {fileID: 1257758818}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 0
@@ -109060,7 +109035,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 608176954}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 0
@@ -109145,7 +109120,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 1354253330}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 0
@@ -109213,7 +109188,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 394485117}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 0
@@ -109223,17 +109198,6 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
---- !u!114 &1670001855 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3313356356325395864, guid: 7bb7e9911db22dc40b74c2fd8e48499a, type: 3}
-  m_PrefabInstance: {fileID: 274582875}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8678745fbee9dd945851e79ceecf4017, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Spawner
 --- !u!4 &1677106471 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4113093312762431310, guid: ebcedf5c9a635efe7b193420ffa9e7a3, type: 3}
@@ -111235,7 +111199,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 2049152390}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 0
@@ -113110,7 +113074,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 40182689}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 2
   controlBounds:
     serializedVersion: 2
     x: 270.7
@@ -114000,7 +113964,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
-  respawnOffset: {x: 0, y: 0}
+  respawnOffset: {x: 0, y: 1}
 --- !u!61 &1959342253
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -114149,7 +114113,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
-  respawnOffset: {x: 0, y: 0}
+  respawnOffset: {x: 0, y: 1.12}
 --- !u!61 &1966631253
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -115250,7 +115214,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 227218089}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 0
@@ -115362,7 +115326,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6f920489646fe46bc3eac14e84019c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Checkpoint
-  respawnOffset: {x: 0, y: 0.87}
+  respawnOffset: {x: 0, y: 1.5}
 --- !u!61 &2036349062
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -115902,7 +115866,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 64900457}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 0
@@ -116178,7 +116142,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.Room
   roomTitle: Add Room Title
   roomCamera: {fileID: 734752401}
-  bodyCollectionMode: 0
+  bodyCollectionMode: 1
   controlBounds:
     serializedVersion: 2
     x: 0
