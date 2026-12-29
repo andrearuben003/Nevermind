@@ -29,7 +29,7 @@ namespace Nevermind.LevelSystem
         {
             SpawnedObject = Instantiate(Prefab, transform);
             if (SpawnedObject.TryGetComponent(out Killable killable))
-                killable.Killed += spawn;
+                killable.Killed.AddListener(spawn);
         }
 
 #if UNITY_EDITOR
