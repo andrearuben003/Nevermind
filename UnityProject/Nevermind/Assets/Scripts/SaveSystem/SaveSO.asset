@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.SaveSystem.SaveSO
   CompletedLevelCount: 0
   RecordedCheckpoint:
-    LevelName: 
-    CameraIndex: 0
+    LevelName: 3 - Lights
+    CameraIndex: 14
     Memories: 
   MasterVolume: 20
   MusicVolume: 20
