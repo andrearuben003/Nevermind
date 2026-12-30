@@ -1,5 +1,8 @@
+using System;
+using System.Collections;
 using System.Linq;
 using Nevermind.MemorySystem;
+using Nevermind.Player;
 using Nevermind.SaveSystem;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -10,9 +13,13 @@ namespace Nevermind.LevelSystem
     public class RespawnManager : MonoBehaviour
     {
         public static RespawnManager Instance;
-
+        
         [SerializeField, Min(1)]
         private float reloadPressSeconds = 2f;
+
+        private Transform player;
+        private PlayerAnimations playerAnimations;
+        private Checkpoint[] checkpoints;
         
         private void Awake()
         {
@@ -20,6 +27,15 @@ namespace Nevermind.LevelSystem
                 Instance = this;
             else
                 Destroy(gameObject);
+            
+            player = GameObject.FindWithTag("Player").transform;
+            playerAnimations = player.GetComponentInChildren<PlayerAnimations>();
+
+            checkpoints = FindObjectsByType<Checkpoint>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+            foreach (Checkpoint checkpoint in checkpoints)
+            {
+                Debug.Log(checkpoint.name);
+            }
         }
 
         private void Start()
@@ -34,7 +50,7 @@ namespace Nevermind.LevelSystem
                 return;
             }
             
-            Checkpoint cp = GameObject.Find($"Checkpoint {recording.CameraIndex}")?.GetComponent<Checkpoint>();
+            Checkpoint cp = checkpoints.First(cp => cp.gameObject.name == $"Checkpoint {recording.CameraIndex}");
             if (cp == null)
             {
                 Debug.LogError("Couldn't find checkpoint object");
@@ -42,7 +58,7 @@ namespace Nevermind.LevelSystem
             }
             
             RoomManager.Instance.CutToRoom(recording.CameraIndex);
-            MemoryManager.Instance.transform.position = cp.GetRespawnPosition();
+            player.position = cp.GetRespawnPosition();
             MemoryManager.Instance.SetMemories(recording.Memories);
         }
 
@@ -58,6 +74,28 @@ namespace Nevermind.LevelSystem
         public void Reload()
         {
             Debug.Log("Reloading Scene");
+
+            StartCoroutine(delayedReload());
+        }
+
+        private IEnumerator delayedReload()
+        {
+            Vector3 respawnPosition = Vector3.zero;
+            if (SaveManager.CheckpointExists())
+            {
+                Checkpoint cp = checkpoints.First(cp => cp.gameObject.name == $"Checkpoint {SaveManager.RecordedCheckpoint.CameraIndex}");;
+                if (cp == null)
+                {
+                    Debug.LogError("Couldn't find checkpoint object");
+                    yield break;
+                }
+                respawnPosition = cp.GetRespawnPosition();
+            }
+
+            Vector3 offset = Vector3.up * 1.2f;
+            float delay = playerAnimations.PlayDeathAnimation(respawnPosition + offset);
+            
+            yield return new WaitForSeconds(delay);
             
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         }
@@ -77,7 +115,7 @@ namespace Nevermind.LevelSystem
         }
     }
     
-    [System.Serializable]
+    [Serializable]
     public class CheckpointRecording
     {
         public string LevelName;
