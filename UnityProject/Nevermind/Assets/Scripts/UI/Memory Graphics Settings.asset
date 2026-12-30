@@ -13,17 +13,20 @@ MonoBehaviour:
   m_Name: Memory Graphics Settings
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.UI.MemoryGraphicsSettingsSO
   memoryIcons:
-  - Item1: 0
-    Item2: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
-  - Item1: 6
-    Item2: {fileID: 21300000, guid: 5b1edfa57f5894944b67c92938645ec5, type: 3}
-  - Item1: 1
-    Item2: {fileID: 21300000, guid: a6a29d0a72c5ad0419bc226e305e670d, type: 3}
-  - Item1: 2
-    Item2: {fileID: 21300000, guid: 935b03b126f1904468cde8e3a224491e, type: 3}
-  - Item1: 3
-    Item2: {fileID: 21300000, guid: e7378436ec4ce864fbb00ff427e97809, type: 3}
-  - Item1: 4
-    Item2: {fileID: 21300000, guid: 39be9f1a8eb027548aac1c9ef2777b0c, type: 3}
-  - Item1: 5
-    Item2: {fileID: 21300000, guid: d324d5898390cd04a9f51cc468ab8373, type: 3}
+  - Memory: 6
+    Sprite: {fileID: 21300000, guid: 5b1edfa57f5894944b67c92938645ec5, type: 3}
+    Description: Platforms, walls, other hard things, you name it, you can build
+      it out of stone as long as you remember what it is!
+  - Memory: 5
+    Sprite: {fileID: 21300000, guid: d324d5898390cd04a9f51cc468ab8373, type: 3}
+    Description: Bounce up, down and all around on these springy surfaces, but be
+      careful not to jump too high!
+  - Memory: 3
+    Sprite: {fileID: 21300000, guid: e7378436ec4ce864fbb00ff427e97809, type: 3}
+    Description: Slimy slimy slime slime slime sticky oooooooooooooo
+  - Memory: 1
+    Sprite: {fileID: 21300000, guid: a6a29d0a72c5ad0419bc226e305e670d, type: 3}
+    Description: Something about not pointing it towards your one gigantic eyeball
+  - Memory: 2
+    Sprite: {fileID: 21300000, guid: 301e7a8187107964096df12b534c1bb6, type: 3}
+    Description: Stand users are attracted to each other like it.

@@ -83,8 +83,13 @@ namespace Nevermind.Player.Controller {
             //The value will read -1 when pressing left, 0 when idle, and 1 when pressing right.
             if (movementLimiter.CanMove)
             {
-                movement.directionX = context.ReadValue<float>();
+                SetMovement(context.ReadValue<float>());
             }
+        }
+
+        public void SetMovement(float x)
+        {
+            movement.directionX = x;
         }
 
         public void OnJump(InputAction.CallbackContext context)

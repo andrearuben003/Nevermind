@@ -9,32 +9,29 @@ namespace Nevermind.UI
     public class MemoryGraphicsSettingsSO : ScriptableObject
     {
         [SerializeField]
-        private List<SerTuple<Memory, Sprite>> memoryIcons = new ();
+        private List<MemoryEntry> memoryIcons = new ();
         
         public readonly Dictionary<Memory, Sprite> MemoryIcons = new Dictionary<Memory, Sprite>();
-        
+        public readonly Dictionary<Memory, string> MemoryDescriptions = new Dictionary<Memory, string>();
 
         private void OnEnable()
         {
             MemoryIcons.Clear();
-            foreach (var memoryIcon in memoryIcons)
-                MemoryIcons.Add(memoryIcon.Item1, memoryIcon.Item2);
+            MemoryDescriptions.Clear();
+            foreach (MemoryEntry entry in memoryIcons)
+            {
+                MemoryIcons.Add(entry.Memory, entry.Sprite);
+                MemoryDescriptions.Add(entry.Memory, entry.Description);
+            }
         }
 
-        /*
-        //This won't work on build mode :(
-        private void OnValidate()
-        {
-            MemoryIcons.Clear();
-            foreach (var memoryIcon in memoryIcons)
-                MemoryIcons.Add(memoryIcon.Item1, memoryIcon.Item2);
-        }*/
-
         [Serializable]
-        private class SerTuple<T1, T2>
+        private class MemoryEntry
         {
-            public T1 Item1;
-            public T2 Item2;
+            public Memory Memory;
+            public Sprite Sprite;
+            [TextArea]
+            public string Description;
         }
     }
 }
