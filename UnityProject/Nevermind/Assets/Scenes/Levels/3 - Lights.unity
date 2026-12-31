@@ -85906,6 +85906,7 @@ MonoBehaviour:
   componentCollectionMode: 0
   controlledComponents:
   - {fileID: 727121996}
+  isSecret: 0
 --- !u!4 &312913314
 Transform:
   m_ObjectHideFlags: 0
@@ -86579,6 +86580,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &427036714
 Transform:
   m_ObjectHideFlags: 0
@@ -98329,6 +98331,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &521964136
 Transform:
   m_ObjectHideFlags: 0
@@ -100583,6 +100586,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &779314852
 Transform:
   m_ObjectHideFlags: 0
@@ -108709,6 +108713,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1221954895
 Transform:
   m_ObjectHideFlags: 0
@@ -109121,6 +109126,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1261635431 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5852967331016624668, guid: 49a6992e1b049e0408c4fd9ed9b51888, type: 3}
@@ -109587,6 +109593,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1338468064
 Transform:
   m_ObjectHideFlags: 0
@@ -111094,6 +111101,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1496203990
 Transform:
   m_ObjectHideFlags: 0
@@ -112109,6 +112117,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!1 &1604156105
 GameObject:
   m_ObjectHideFlags: 0
@@ -112635,6 +112644,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 1
 --- !u!4 &1654784540
 Transform:
   m_ObjectHideFlags: 0
@@ -112694,6 +112704,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1662124588
 Transform:
   m_ObjectHideFlags: 0
@@ -112779,6 +112790,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!1 &1669911232
 GameObject:
   m_ObjectHideFlags: 0
@@ -112847,6 +112859,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1677106471 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4113093312762431310, guid: ebcedf5c9a635efe7b193420ffa9e7a3, type: 3}
@@ -113170,6 +113183,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 1
   controlledComponents: []
+  isSecret: 1
 --- !u!4 &1716678271
 Transform:
   m_ObjectHideFlags: 0
@@ -114917,6 +114931,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1746328936
 Transform:
   m_ObjectHideFlags: 0
@@ -116975,6 +116990,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1844764386
 Transform:
   m_ObjectHideFlags: 0
@@ -118034,6 +118050,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 1
   controlledComponents: []
+  isSecret: 1
 --- !u!4 &1953866446
 Transform:
   m_ObjectHideFlags: 0
@@ -119357,6 +119374,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!1001 &2032431329
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -120102,6 +120120,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &2110356464 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8026397827477692140, guid: c6473c2b3e0ee114d9ddcbf355addf5a, type: 3}
@@ -124129,6 +124148,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

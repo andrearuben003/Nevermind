@@ -46041,6 +46041,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 1
   controlledComponents: []
+  isSecret: 1
 --- !u!4 &97399501
 Transform:
   m_ObjectHideFlags: 0
@@ -46374,6 +46375,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 1
   controlledComponents: []
+  isSecret: 1
 --- !u!4 &117506470
 Transform:
   m_ObjectHideFlags: 0
@@ -51389,6 +51391,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &466722305
 Transform:
   m_ObjectHideFlags: 0
@@ -51759,6 +51762,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &515363881
 Transform:
   m_ObjectHideFlags: 0
@@ -52291,6 +52295,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &679609401
 Transform:
   m_ObjectHideFlags: 0
@@ -52540,6 +52545,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &776948846
 Transform:
   m_ObjectHideFlags: 0
@@ -54917,6 +54923,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &972488259
 Transform:
   m_ObjectHideFlags: 0
@@ -55071,6 +55078,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1004300607
 Transform:
   m_ObjectHideFlags: 0
@@ -56224,6 +56232,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1131842281
 Transform:
   m_ObjectHideFlags: 0
@@ -57063,6 +57072,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1217138885
 Transform:
   m_ObjectHideFlags: 0
@@ -57218,6 +57228,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1238137698
 Transform:
   m_ObjectHideFlags: 0
@@ -57571,6 +57582,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1316822043 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2238501270171639480, guid: 8b567595447b81043bdaf8ca16951fbd, type: 3}
@@ -58770,6 +58782,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1490649000
 Transform:
   m_ObjectHideFlags: 0
@@ -61625,6 +61638,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1819261235
 Transform:
   m_ObjectHideFlags: 0
@@ -75230,6 +75244,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 1
   controlledComponents: []
+  isSecret: 1
 --- !u!4 &2120365656
 Transform:
   m_ObjectHideFlags: 0
@@ -75456,6 +75471,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &2136266423
 Transform:
   m_ObjectHideFlags: 0

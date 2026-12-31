@@ -8,7 +8,7 @@ namespace Nevermind.LevelSystem
 {
     public class Room : MonoBehaviour
     {
-        public static event Action<int, string> RoomActivated;
+        public static event Action<int, string, bool> RoomActivated;
 
         private enum BodyCollectionMode
         {
@@ -43,6 +43,9 @@ namespace Nevermind.LevelSystem
         private ComponentCollectionMode componentCollectionMode = ComponentCollectionMode.AddSpawners;
         [SerializeField, Tooltip("Components that will be enabled/disabled when player enters/exits the room.")]
         private List<Behaviour> controlledComponents = new();
+
+        [SerializeField] 
+        private bool isSecret = false;
         
         private bool _alreadyShownTitle;
 
@@ -72,7 +75,7 @@ namespace Nevermind.LevelSystem
 
             // Do not spam title in multi-screen rooms
             if (_alreadyShownTitle) return;
-            RoomActivated?.Invoke((transform.GetSiblingIndex() + 1) / 2, roomTitle);
+            RoomActivated?.Invoke((transform.GetSiblingIndex() + 1) / 2, roomTitle, isSecret);
             _alreadyShownTitle = true;
         }
 

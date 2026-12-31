@@ -49,11 +49,11 @@ namespace Nevermind.UI
             Room.RoomActivated -= onRoomActivated;
         }
         
-        private void onRoomActivated(int roomNum, string title)
+        private void onRoomActivated(int roomNum, string title, bool isSecret)
         {
             StopAllCoroutines();
             
-            titleText.text = (ignoreRoomNum ? levelChar : $"{levelChar}-{roomNum}") + "  " + title;
+            titleText.text = (ignoreRoomNum ? levelChar : $"{levelChar}-{(isSecret ? "S" : roomNum)}") + "  " + title;
             titleText.ForceMeshUpdate();
             
             rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, titleText.preferredWidth + titleText.rectTransform.offsetMin.x + rightOffset);

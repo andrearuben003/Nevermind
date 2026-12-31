@@ -19110,6 +19110,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 1
   controlledComponents: []
+  isSecret: 1
 --- !u!4 &8611140
 Transform:
   m_ObjectHideFlags: 0
@@ -19199,6 +19200,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 1
   controlledComponents: []
+  isSecret: 1
 --- !u!4 &15482869
 Transform:
   m_ObjectHideFlags: 0
@@ -28329,7 +28331,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac18278ce66329b47a4e36dde5129b02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nevermind.LevelSystem.RoomBoundary
-  leftRoom: {fileID: 876633066}
+  leftRoom: {fileID: 840089583}
   rightRoom: {fileID: 8611139}
 --- !u!61 &136602953
 BoxCollider2D:
@@ -31894,6 +31896,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &834518698
 Transform:
   m_ObjectHideFlags: 0
@@ -31966,6 +31969,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &840089584
 Transform:
   m_ObjectHideFlags: 0
@@ -32094,6 +32098,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 1
   controlledComponents: []
+  isSecret: 1
 --- !u!4 &876633067
 Transform:
   m_ObjectHideFlags: 0
@@ -34201,6 +34206,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!1 &1271638562
 GameObject:
   m_ObjectHideFlags: 0
@@ -34242,6 +34248,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1271638564
 Transform:
   m_ObjectHideFlags: 0
@@ -37962,6 +37969,7 @@ MonoBehaviour:
   controlledBodies: []
   componentCollectionMode: 0
   controlledComponents: []
+  isSecret: 0
 --- !u!4 &1962769618
 Transform:
   m_ObjectHideFlags: 0
