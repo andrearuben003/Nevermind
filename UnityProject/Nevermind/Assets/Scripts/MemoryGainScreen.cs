@@ -21,6 +21,10 @@ namespace Nevermind
         [SerializeField]
         private float titleDropDelay = 0.5f;
         [SerializeField]
+        private float imageFadeTime = 0.75f;
+        [SerializeField]
+        private float textFadeTime = 0.5f;
+        [SerializeField]
         private float blinkTime = 0.4f;
         
         [Space]
@@ -74,7 +78,7 @@ namespace Nevermind
             StartCoroutine(fadeIn(panel, fadeInTime, dropTitle()));
         }
 
-        private IEnumerator fadeIn(MaskableGraphic image, float duration, IEnumerator followup = null)
+        private IEnumerator fadeIn(MaskableGraphic image, float duration, params IEnumerator[] followup)
         {
             image.gameObject.SetActive(true);
             Color color = image.color;
@@ -90,9 +94,9 @@ namespace Nevermind
             }
             color.a = 1;
             image.color = color;
-            
-            if (followup != null)
-                StartCoroutine(followup);
+
+            foreach (IEnumerator e in followup)
+                StartCoroutine(e);
         }
 
         private IEnumerator dropTitle()
@@ -115,9 +119,10 @@ namespace Nevermind
                 t.localScale = Vector3.one;
             }
             
-            StartCoroutine(fadeIn(headImage, fadeInTime, fadeIn(memoryIcon, fadeInTime)));
-            yield return new WaitForSeconds(fadeInTime);
-            StartCoroutine(fadeIn(nameText, fadeInTime, fadeIn(descriptionText, fadeInTime, blinkContinue())));
+            StartCoroutine(fadeIn(headImage, imageFadeTime, 
+                fadeIn(memoryIcon, imageFadeTime), 
+                fadeIn(nameText, textFadeTime, 
+                    fadeIn(descriptionText, textFadeTime, blinkContinue()))));
         }
 
         private IEnumerator blinkContinue()

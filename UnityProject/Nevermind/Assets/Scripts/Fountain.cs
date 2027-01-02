@@ -167,6 +167,8 @@ namespace Nevermind
             }
             bubble.SetActive(false);
             
+            MemoryManager.Instance.Remember(memory);
+            
             memoryGainScreen.ShowMemoryGain(memory, loadLobbyAfterwards);
             cutsceneCam.SetActive(false);
         }
