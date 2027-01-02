@@ -1,4 +1,3 @@
-using System.Collections.Generic;
 using Nevermind.Audio;
 using System;
 using UnityEngine;
@@ -10,6 +9,9 @@ namespace Nevermind.MemorySystem
     {
         private TagHandle playerTag;
 
+        [SerializeField]
+        private MemoryScreenGraphics graphics;
+        
         private void Awake()
         {
             playerTag = TagHandle.GetExistingTag("Player");
@@ -21,6 +23,15 @@ namespace Nevermind.MemorySystem
 
             MemoryManager.Instance.SetMemories(Array.Empty<Memory>());
             AudioManager.Play(SFX.MemoryScreen);
+            graphics?.ScrunchOn();
+        }
+        
+        private void OnTriggerExit2D(Collider2D other)
+        {
+            if (!other.CompareTag(playerTag)) return;
+
+            MemoryManager.Instance.SetMemories(Array.Empty<Memory>());
+            graphics?.ScrunchOff();
         }
     }
 }
